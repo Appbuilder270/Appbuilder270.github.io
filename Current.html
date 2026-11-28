@@ -254,7 +254,7 @@
                             </div>
 
                             <div class="card" style="margin-top:1rem;">
-                                <h4>Coming days</h4>
+                                <h4>Today &amp; next 6 days</h4>
                                 <div class="mini-forecast" id="daily-forecast"></div>
                             </div>
                         </div>
@@ -321,7 +321,7 @@
             function renderWeather(data, locationLabel) {
                 const current = data.current || {};
                 const hourly = Array.isArray(data.hourly) ? data.hourly : [];
-                const daily = Array.isArray(data.daily) ? data.daily.slice(0, 4) : [];
+                const daily = Array.isArray(data.daily) ? data.daily.slice(0, 7) : []; // today + next 6 days
                 const tenAMByDate = buildTenAmLookup(hourly);
 
                 const now = toCT(current.dt);
@@ -376,8 +376,8 @@
             function renderDaily(days, tenAMByDate) {
                 const container = document.getElementById('daily-forecast');
                 container.innerHTML = '';
-                days.forEach(item => {
-                    const day = toCT(item.dt).toFormat('ccc');
+                days.forEach((item, idx) => {
+                    const day = idx === 0 ? 'Today' : toCT(item.dt).toFormat('ccc, MMM d');
                     const hi = formatTemp(item.temp?.max);
                     const lo = formatTemp(item.temp?.min);
                     const pop = item.pop != null ? Math.round(item.pop * 100) + '%' : '—';
