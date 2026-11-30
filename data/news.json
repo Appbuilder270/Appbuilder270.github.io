@@ -12,228 +12,459 @@
  ],
  "headlines": [
   {
-   "title": "Millions under alerts as harsh weather impacts last of Thanksgiving travel",
-   "url": "https://www.cbsnews.com/news/post-thanksgiving-travel-weather-wind-alerts/",
-   "summary": "Millions were under weather alerts across the United States on Sunday, as difficult weather threatened to snarl the last of Thanksgiving travel.",
-   "published": "2026-11-30T00:22:51Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "U.S. sees busiest travel day after Thanksgiving: \"I've never seen this many people at the airport\"",
-   "url": "https://www.cbsnews.com/video/us-sees-busiest-travel-day-after-thanksgiving-never-seen-people/",
-   "summary": "Sunday is expected to be the busiest travel day of the year. Roads and airports across the U.S. are moving millions after the Thanksgiving holiday. Shanelle Kaul reports and Andrew Kozak has the forecast.",
-   "published": "2026-11-30T00:15:38Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+   "title": "Nasdaq futures rise led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
    "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
    "summary": "The Nasdaq Composite surged 6.7% last week.",
-   "published": "2026-11-30T00:10:09Z",
+   "published": "2026-11-30T13:56:20Z",
    "source": "CNBC"
   },
   {
-   "title": "Thousands of stolen Ukrainian children face Russian indoctrination | 60 Minutes",
-   "url": "https://www.cbsnews.com/video/ukraine-stolen-children-60-minutes-video-2026-11-29/",
-   "summary": "Russia is estimated to have taken or forcibly relocated at least 35,000 Ukrainian children. Some are put up for adoption in Russia. Others are sent to camps for military training and re-education.",
-   "published": "2026-11-30T00:00:21Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Ex-motocross racer finds ways to push himself after being paralyzed from the neck down | 60 Minutes",
-   "url": "https://www.cbsnews.com/video/aaron-baker-spinal-cord-injury-60-minutes-video-2026-11-29/",
-   "summary": "A doctor gave Aaron Baker a one in a million chance of ever feeding himself again after he broke his neck in a motocross accident. Baker beat the odds, inspiring others along the way.",
-   "published": "2026-11-30T00:00:17Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Lessons a motocross racer has learned after a devastating accident",
-   "url": "https://www.cbsnews.com/news/aaron-baker-beating-the-odds-60-minutes/",
-   "summary": "A motocross racer was paralyzed from the neck down in an accident. He shares his powerful story of beating the odds after initially being diagnosed as a complete quadriplegic.",
-   "published": "2026-11-30T00:00:16Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "60 Minutes Transcript: Moving forward after a spinal cord injury",
-   "url": "https://www.cbsnews.com/news/aaron-baker-beating-odds-after-being-diagnosed-complete-quadriplegic-60-minutes-transcript/",
-   "summary": "A doctor gave Aaron Baker a one in a million chance of ever feeding himself again after he broke his neck in a motocross accident. Baker beat the odds, inspiring others along the way.",
-   "published": "2026-11-30T00:00:14Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Lainey Wilson says one country star jumped off golf cart to chase armadillos at her wedding",
-   "url": "https://www.foxnews.com/entertainment/lainey-wilson-says-one-country-star-jumped-off-golf-cart-chase-armadillos-her-wedding",
-   "summary": "Lainey Wilson says one country star was the last guest on the dance floor at her wedding to Devlin Hodges, even \"chasing armadillos\" and jumping off a golf cart that night.",
-   "published": "2026-11-30T00:00:14Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Jensen Huang back at Nvidia and set to testify before Congress | 60 Minutes",
-   "url": "https://www.cbsnews.com/video/jensen-huang-return-60-minutes-video-2026-11-29/",
-   "summary": "Jensen Huang is back as Nvidia's CEO. But wild stock market swings since his saga began have raised questions about whether the company and Huang are too big to fail. More, next Sunday on 60 Minutes.",
-   "published": "2026-11-30T00:00:12Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Dave Chappelle defends Charlie Kirk joke, calls show leakers 'real' enemies of free speech",
-   "url": "https://www.foxnews.com/media/dave-chappelle-defends-charlie-kirk-joke-calls-show-leakers-real-enemies-free-speech",
-   "summary": "Dave Chappelle defended his Charlie Kirk assassination joke, claiming leakers of his \"Karmageddon\" show footage are the true enemies of free speech.",
-   "published": "2026-11-30T00:00:10Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "What's happening to Ukraine's stolen children",
-   "url": "https://www.cbsnews.com/news/ukraine-stolen-children-indoctrination-russia-60-minutes/",
-   "summary": "Tens of thousands of Ukrainian children have been carried off to Russia since 2022. Investigators fear some children — forced into re-education programs or military camps — may never make it home.",
-   "published": "2026-11-30T00:00:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-   "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-   "summary": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
-   "published": "2026-11-29T23:56:59Z",
+   "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+   "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+   "summary": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
+   "published": "2026-11-30T13:55:29Z",
    "source": "New York Times"
+  },
+  {
+   "title": "Iran threatens to inflict \"greatest economic crisis\" of century",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/",
+   "summary": "A top Iranian security official has threatened retaliation for any new U.S. strikes that he says would financially impact every American family.",
+   "published": "2026-11-30T13:53:32Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Reddit users reveal the telltale signs your coworker is secretly rich and just working for fun",
+   "url": "https://www.foxnews.com/outkick-culture/reddit-users-reveal-telltale-signs-coworker-secretly-rich-working-fun",
+   "summary": "Reddit users reveal the telltale signs of a secretly rich coworker, from trust fund babies to private jet trips and estates no salary could explain.",
+   "published": "2026-11-30T13:50:51Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Best term life insurance companies of 2026: Compare coverage and costs",
+   "url": "https://www.cbsnews.com/moneywatch/insurance/term-life-insurance/",
+   "summary": "Compare top term life insurers, coverage options and costs to find protection that fits your budget.",
+   "published": "2026-11-30T13:48:04Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "When is it too late to buy pet insurance?",
+   "url": "https://www.cbsnews.com/news/when-is-it-too-late-to-buy-pet-insurance/",
+   "summary": "Waiting too long to insure your pet could leave you facing expensive veterinary bills without coverage.",
+   "published": "2026-11-30T13:44:14Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Mike Love, co-founder of the Beach Boys, dies at 85",
+   "url": "https://www.cbsnews.com/news/mike-love-co-founder-beach-boys-dies-age-85/",
+   "summary": "Mike Love, who co-founded the Beach Boys, whose powerful harmonies and intoxicating melodies became a staple of Southern California culture, has died at age 85.",
+   "published": "2026-11-30T13:40:55Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+   "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
+   "summary": "Here's why Pershing Square's Bill Ackman sees a strong finish to end the year",
+   "published": "2026-11-30T13:39:19Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "The Supreme Court case that could change America's gun laws",
+   "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+   "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+   "published": "2026-11-30T13:38:52Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Remembering The Beach Boys' beloved and controversial Mike Love",
+   "url": "https://www.cbsnews.com/video/remembering-the-beach-boys-beloved-and-controversial-mike-love/",
+   "summary": "Mike Love, one of the founding members of The Beach Boys, died on Saturday at 85 surrounded by family, according to his publicist. Anthony Mason reports on his life and legacy.",
+   "published": "2026-11-30T13:36:43Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "SpaceX denies Iran's claim it used Starlink to attack U.S. forces",
+   "url": "https://www.cbsnews.com/video/spacex-denies-irans-claim-it-used-starlink-to-attack-us-forces/",
+   "summary": "SpaceX is denying Iran's recent claim that it used Starlink technology to attack U.S. forces earlier this year. Aaron MacLean has more.",
+   "published": "2026-11-30T13:30:21Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+   "url": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+   "summary": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.",
+   "published": "2026-11-30T13:26:40Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Anthony Kim opens up about his change in appearance and the autoimmune disease that has taken his eyesight",
+   "url": "https://www.foxnews.com/outkick-sports/anthony-kim-opens-change-appearance-autoimmune-disease-taken-eyesight",
+   "summary": "Anthony Kim revealed on \"The Joe Rogan Experience\" that drug use caused his vasculitis, leading to bone loss on the right side of his face and vision loss.",
+   "published": "2026-11-30T13:25:33Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Airports packed with travelers as storms, earthquakes rattle U.S.",
+   "url": "https://www.cbsnews.com/video/airports-packed-with-travelers-as-storms-earthquakes-rattle-us/",
+   "summary": "Severe weather, including storms and earthquakes in California, is causing major travel delays for people heading home from Thanksgiving. Kris Van Cleave reports.",
+   "published": "2026-11-30T13:23:29Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
+   "url": "https://www.cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
+   "summary": "Here are Monday's biggest calls on Wall Street.",
+   "published": "2026-11-30T13:21:54Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "WHAT DO YOU THINK? Spain ousts socialist PM in key election",
+   "url": "https://www.foxnews.com/world/what-do-you-think-spain-ousts-socialist-pm-key-election",
+   "summary": "Voters in Spain ousted socialist Prime Minister Pedro Sánchez as conservatives gained a parliamentary majority. Give us your thoughts on the results and its impact on Europe.",
+   "published": "2026-11-30T13:20:16Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Earthquakes wreak havoc on L.A. homes, local businesses",
+   "url": "https://www.cbsnews.com/video/earthquakes-wreak-havoc-on-la-homes-local-businesses/",
+   "summary": "A wave of earthquakes hit Los Angeles over the weekend. At least one home has been condemned in Manhattan Beach, and local businesses saw damage amid more than 100 aftershocks. Matt Gutman reports.",
+   "published": "2026-11-30T13:18:21Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+   "summary": "Lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial’s WLFI token tumbled more than 50%.",
+   "published": "2026-11-30T13:10:12Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Spain’s Far Right Weighs Joining Coalition as Sánchez Quits as Socialist Chief",
+   "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+   "summary": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+   "published": "2026-11-30T13:10:10Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Texas homeowner wins HOA war over backyard dispute, leaving board with six-figure bill",
+   "url": "https://www.foxnews.com/us/texas-homeowner-wins-hoa-war-backyard-dispute-leaving-board-six-figure-bill",
+   "summary": "Masha Davis says her Texas HOA must pay $153,000 in attorney fees after a six-year backyard shed legal battle — with interest growing daily.",
+   "published": "2026-11-30T13:00:57Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Record deportations, deadly clashes and Noem's ouster: The biggest immigration stories of 2026",
+   "url": "https://www.foxnews.com/politics/record-deportations-deadly-clashes-noems-ouster-biggest-immigration-stories-2026",
+   "summary": "ICE and DHS broke their own records with more than 483,000 deportations in fiscal year 2026, a total the agency said dwarfs any year under Biden.",
+   "published": "2026-11-30T13:00:47Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Blue states’ fight with ICE has put local versus national control on a collision course, experts explain",
+   "url": "https://www.foxnews.com/politics/blue-states-fight-ice-local-versus-national-control-collision-course-experts-explain",
+   "summary": "From police cooperation to courthouse arrests, blue states’ ICE limits are testing a constitutional boundary with stakes that reach beyond immigration.",
+   "published": "2026-11-30T13:00:14Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "U.S.-Sanctioned International Court Puts an Ex-President on Trial for First Time",
+   "url": "https://www.wsj.com/world/europe/u-s-sanctioned-international-court-puts-an-ex-president-on-trial-for-first-time-2157a302?mod=rss_worldnews",
+   "summary": "The ICC was set up to hold the world’s most powerful to account, but the Philippines’ Rodrigo Duterte is the first former leader to face its judges.",
+   "published": "2026-11-30T12:59:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "SpaceX denies 'patently false' Wash Post report claiming Iran used Starlink in attacks against US",
+   "url": "https://www.foxnews.com/media/spacex-denies-patently-false-wash-post-report-claiming-iran-used-starlink-attacks-us",
+   "summary": "SpaceX called The Washington Post's report that Iran used Starlink against the U.S. military \"patently false,\" as CEO Elon Musk mocked the story on X.",
+   "published": "2026-11-30T12:45:40Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
+   "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
+   "summary": "The move follows days of disruption to digital payments through banks and payment platforms.",
+   "published": "2026-11-30T12:45:13Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Kate Middleton Reveals What Inspired Her Through Cancer Recovery",
+   "url": "https://www.today.com/video/kate-middleton-doc-heal-pulls-back-curtain-on-recovery-journey-274340933626",
+   "summary": "In Kate Middleton’s new deeply personal documentary, “Heal,” the Princess of Wales is sharing a look into her private life like never before, reflecting on her cancer battle, saying it forced her to face her own mortality. She says it also brought new clarity and purpose as she inspires hope for…",
+   "published": "2026-11-30T12:37:37Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+   "summary": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+   "published": "2026-11-30T12:37:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+   "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
+   "published": "2026-11-30T12:36:13Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Browns' Deshaun Watson reportedly hospitalized after suffering 'significant' knee injury in loss to Raiders",
+   "url": "https://www.foxnews.com/outkick-sports/browns-deshaun-watson-hospitalized-significant-knee-injury-loss-raiders",
+   "summary": "Deshaun Watson was reportedly hospitalized after a knee injury on the final drive of the Cleveland Browns' 16-13 loss to the Las Vegas Raiders.",
+   "published": "2026-11-30T12:30:41Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+   "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+   "published": "2026-11-30T12:29:59Z",
+   "source": "NPR"
+  },
+  {
+   "title": "WATCH: Women set skydiving record on Thanksgiving Day",
+   "url": "https://abcnews.com/video/138526937/",
+   "summary": "ABC News' Danny New has the story of how women from 12 countries gathered in Arizona to become the most women upright skydiving in formation.",
+   "published": "2026-11-30T12:26:05Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Saudi Arabia Announces $136 Billion in Energy, Industry and Mining Deals",
+   "url": "https://www.wsj.com/world/middle-east/saudi-arabia-announces-136-billion-in-energy-industry-and-mining-deals-d5847b97?mod=rss_worldnews",
+   "summary": "The agreements include binding contracts for products and services, as well as export and re-export deals, Prince Abdulaziz bin Salman said Monday.",
+   "published": "2026-11-30T12:25:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+   "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
+   "summary": "Spain's current prime minister conceded shortly after polls closed and called Alberto Núñez Feijóo to congratulate him. And, Congress returns with less than two weeks to avoid a government shutdown.",
+   "published": "2026-11-30T12:20:11Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
+   "published": "2026-11-30T12:15:33Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Iran live updates: CENTCOM claims strike on Iranian minelaying drone",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+   "summary": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+   "published": "2026-11-30T12:12:28Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Pregnant prisoner captured after escape in New Mexico, officials say",
+   "url": "https://abcnews.com/US/pregnant-prisoner-captured-after-escape-new-mexico-officials/story?id=138525805",
+   "summary": "Rebecca Taylor allegedly bolted following a neonatal medical appointment.",
+   "published": "2026-11-30T11:59:01Z",
+   "source": "ABC News"
   },
   {
    "title": "Conservatives Win Spanish Elections, Clearing Path to Government With Hard-Right",
    "url": "https://www.wsj.com/world/europe/conservatives-take-lead-in-spanish-elections-2e80d09b?mod=rss_worldnews",
    "summary": "The Popular Party is expected to form a government with the hard-right Vox party.",
-   "published": "2026-11-29T23:53:00Z",
+   "published": "2026-11-30T11:28:00Z",
    "source": "Wall Street Journal"
   },
   {
-   "title": "Yankees sign Luis Arraez, 3-time batting champion, to $45M deal before likely MLB lockout",
-   "url": "https://www.foxnews.com/outkick-sports/yankees-sign-luis-arraez-3-time-batting-champion-45m-deal-before-likely-mlb-lockout",
-   "summary": "Luis Arraez reportedly agreed to a three-year, $45 million deal with the New York Yankees, bringing a three-time batting champion ahead of the MLB lockout.",
-   "published": "2026-11-29T23:51:07Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-   "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
-   "published": "2026-11-29T23:43:42Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Orange County weighs renaming John Wayne Airport after famed actor's Hall of Fame rejection",
-   "url": "https://www.foxnews.com/media/orange-county-weighs-renaming-john-wayne-airport-after-famed-actors-hall-fame-rejection",
-   "summary": "John Wayne Airport could revert to its former Orange County Airport name under a new proposal, weeks after the actor's failed Hall of Fame nomination.",
-   "published": "2026-11-29T23:15:31Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Tiny Caribbean island turns to Bitcoin tycoon to help save its economy",
-   "url": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
-   "summary": "Nevis leaders mull a $1 billion deal that with a private developer.",
-   "published": "2026-11-29T23:06:18Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Russell Brand is 'praying' daily and reading Bible to birds in prison, wife Laura reveals",
-   "url": "https://www.foxnews.com/entertainment/russell-brand-praying-daily-reading-bible-birds-prison-wife-laura-reveals",
-   "summary": "Russell Brand is \"praying every day\" from prison, wife Laura Brand reveals, as he reads the Bible aloud to birds during his 10-year sentence.",
-   "published": "2026-11-29T23:05:37Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-   "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-   "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
-   "published": "2026-11-29T23:03:44Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Jets rookie David Bailey makes franchise history, but limps off field in win over Dolphins",
-   "url": "https://www.foxnews.com/outkick-sports/jets-rookie-david-bailey-makes-nfl-franchise-history-limps-off-field-win-dolphins",
-   "summary": "David Bailey broke the Jets' rookie sack record and ties an NFL mark for most sacks through 11 games, but a late limp against the Dolphins raises concern.",
-   "published": "2026-11-29T23:02:54Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Here’s the biggest news you missed this weekend",
-   "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671",
-   "summary": "Rep. Ro Khanna, D-Calif., said that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week.",
-   "published": "2026-11-29T23:00:40Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Here’s the biggest news you missed this weekend",
-   "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-november-29-rcna611671",
-   "summary": "Rep. Ro Khanna, D-Calif., said that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees this week.",
-   "published": "2026-11-29T23:00:40Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
-   "url": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-   "summary": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
-   "published": "2026-11-29T22:46:03Z",
+   "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+   "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+   "summary": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
+   "published": "2026-11-30T11:12:41Z",
    "source": "New York Times"
   },
   {
-   "title": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
-   "url": "https://www.foxnews.com/world/spanish-pm-pedro-sanchez-concedes-defeat-conservatives-secure-majority-parliamentary-election",
-   "summary": "Spain's conservative People's Party won 134 seats and right-wing Vox captured 53, securing an absolute majority as Prime Minister Pedro Sánchez concedes.",
-   "published": "2026-11-29T22:38:29Z",
-   "source": "Fox News"
+   "title": "NFL Week 12: A playoff hopeful stays alive, and the 49ers make a massive comeback",
+   "url": "https://www.nbcnews.com/sports/nfl/nfl-week-12-recap-result-san-francisco-49ers-new-york-giants-rcna611875",
+   "summary": "Week 12 of the NFL season featured a massive showdown in the NFC West between the San Francisco 49ers and Seattle Seahawks, plus multiple comebacks came down to the wire.",
+   "published": "2026-11-30T11:02:42Z",
+   "source": "NBC News"
   },
   {
-   "title": "Donny Osmond saves neighbor's home from blazing barbecue fire while still in his church suit",
-   "url": "https://www.foxnews.com/entertainment/donny-osmond-saves-neighbors-home-blazing-barbecue-fire-church-suit",
-   "summary": "Donny Osmond, 68, doused a neighbor's barbecue fire in Utah while still in his Sunday best, joking he can now add singing fireman to his credentials.",
-   "published": "2026-11-29T22:32:10Z",
-   "source": "Fox News"
+   "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
+   "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+   "summary": "Hailed by the White House and the global right, the triumph of conservative and far-right parties in Spain’s elections sent shock waves across Europe on Monday.",
+   "published": "2026-11-30T11:02:37Z",
+   "source": "NBC News"
   },
   {
-   "title": "Turnout reaches levels rarely seen in 50 years.",
-   "url": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
-   "summary": "",
-   "published": "2026-11-29T22:29:19Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-   "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-   "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-   "published": "2026-11-29T22:26:45Z",
+   "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+   "url": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+   "summary": "A $38.7 billion hemp industry faces extinction as marijuana and alcohol giants battle hemp businesses for influence in Trump's Washington.",
+   "published": "2026-11-30T11:00:01Z",
    "source": "CNBC"
   },
   {
-   "title": "Voters in Spain cast ballots in hotly contested elections",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6054932/spain-elections",
-   "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
-   "published": "2026-11-29T22:23:49Z",
+   "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
+   "url": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
+   "published": "2026-11-30T10:37:42Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Kim Jong Un’s First State Visit to China Signals His Growing Clout",
+   "url": "https://www.wsj.com/world/asia/kim-jong-uns-first-state-visit-to-china-signals-his-growing-clout-8bce96c8?mod=rss_worldnews",
+   "summary": "Xi Jinping appears likely to host his North Korean counterpart in the coming days, at a time when the dictator is being courted by the U.S. and Russia.",
+   "published": "2026-11-30T10:36:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+   "summary": "Now that Jensen Huang has been reinstated as Nvidia CEO at President Donald Trump's urging, he likely faces an even more hostile Congress.",
+   "published": "2026-11-30T10:30:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Modi revives bill to dramatically redraw India's political map",
+   "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+   "published": "2026-11-30T10:07:27Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+   "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+   "summary": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
+   "published": "2026-11-30T10:04:20Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Our 2026 Cookie Week Recipes Are Here",
+   "url": "https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes",
+   "summary": "Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.",
+   "published": "2026-11-30T10:02:06Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+   "summary": "Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
+   "published": "2026-11-30T10:00:00Z",
    "source": "NPR"
   },
   {
-   "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-   "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-   "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-   "published": "2026-11-29T21:25:49Z",
+   "title": "A simple sleep hack could improve your health",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+   "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
+   "published": "2026-11-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+   "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+   "published": "2026-11-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Who will clean up when AI data centers become obsolete?",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+   "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+   "published": "2026-11-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Bus on a school trip crashes in Myanmar ravine, killing 24 students and staff",
+   "url": "https://abcnews.com/International/wireStory/bus-school-trip-crashes-myanmar-ravine-killing-24-138525744",
+   "summary": "Rescuers and local media say a bus carrying students and staff from a private school veered off a mountain road and plunged into a ravine in Myanmar, killing 24 people",
+   "published": "2026-11-30T09:54:21Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Kim Jong Un to visit China, says state media",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+   "published": "2026-11-30T09:53:36Z",
    "source": "BBC World"
   },
   {
-   "title": "Harry Styles fan injured after falling from balcony at concert",
-   "url": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
-   "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-   "published": "2026-11-29T21:00:57Z",
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+   "summary": "Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.",
+   "published": "2026-11-30T09:39:27Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Interpol Meets in Hong Kong Despite Pushback Over City’s Pursuit of Dissidents",
+   "url": "https://www.wsj.com/world/china/interpol-meets-in-hong-kong-despite-pushback-over-citys-pursuit-of-dissidents-3535fe4c?mod=rss_worldnews",
+   "summary": "The Chinese territory’s officials have taken hosting the crime-fighting event as a sign of international confidence in their work.",
+   "published": "2026-11-30T09:39:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Spain’s People Party’s supporters celebrate win over incumbent Socialists",
+   "url": "https://www.nbcnews.com/video/spain-s-people-party-s-supporters-celebrate-win-over-incumbent-socialists-274336837861",
+   "summary": "Supporters of Spain’s opposition People’s Party celebrated after their party defeated the incumbent Socialists in Spain’s general election. The center-right PP is expected to form a majority coalition with hard-right Vox, bringing the far right into government for the first time in over 50 years.",
+   "published": "2026-11-30T09:33:48Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Live updates: 221+ best Cyber Monday deals from Walmart, Apple, Amazon and more",
+   "url": "https://www.nbcnews.com/select/shopping/best-cyber-monday-deals-11-30-2026-rcna611892",
+   "summary": "The best Cyber Monday deals are finally here. Browse trending products and sales from Walmart, Apple, Amazon and more, updated live.",
+   "published": "2026-11-30T08:06:53Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "summary": "Amazon announces alternatives to Microsoft's Word, Excel and PowerPoint as Microsoft's Azure has gained ground on Amazon Web Services.",
+   "published": "2026-11-30T08:01:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+   "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+   "published": "2026-11-30T06:29:34Z",
    "source": "BBC World"
   },
   {
-   "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
-   "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
-   "summary": "The Nvidia CEO is heading to Washington.",
-   "published": "2026-11-29T20:22:01Z",
-   "source": "CNBC"
+   "title": "49ers’ Kyle Juszczyk says Nick Emmanwori ‘crossed the line’ in comments about wife",
+   "url": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
+   "summary": "Amid a postgame scuffle between the San Francisco 49ers and Seattle Seahawks, 49ers fullback Kyle Juszczyk accused Seahawks defensive back Nick Emmanwori of making derogatory comments about his wife.",
+   "published": "2026-11-30T03:46:11Z",
+   "source": "NBC News"
   },
   {
-   "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-   "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-   "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak.",
-   "published": "2026-11-29T19:55:37Z",
-   "source": "CNBC"
+   "title": "49ers’ Kyle Juszczyk says Nick Emmanwori ‘crossed the line’ in comments about wife",
+   "url": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
+   "summary": "Amid a postgame scuffle between the San Francisco 49ers and Seattle Seahawks, 49ers fullback Kyle Juszczyk accused Seahawks defensive back Nick Emmanwori of making derogatory comments about his wife.",
+   "published": "2026-11-30T03:46:11Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Xi Jinping Has Made His Government Afraid to Govern",
+   "url": "https://www.wsj.com/world/china/xi-jinping-purges-china-government-c6c7bd6d?mod=rss_worldnews",
+   "summary": "The leader’s purges have struck so much fear into Chinese officials that they’re reluctant to act, even on the most pressing issues.",
+   "published": "2026-11-30T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
+   "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+   "summary": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
+   "published": "2026-11-30T01:53:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "WATCH: Princess Catherine opens up like never before",
+   "url": "https://abcnews.com/video/138521194/",
+   "summary": "Her new documentary is an emotional and deeply personal account of her cancer journey.",
+   "published": "2026-11-30T01:28:02Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Musetti leads Italy to fourth straight Davis Cup",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+   "published": "2026-11-29T23:53:23Z",
+   "source": "BBC World"
   },
   {
    "title": "Venezuelans Sour on Trump’s Post-Maduro Strategy",
@@ -243,60 +474,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "2 earthquakes, aftershocks shake Los Angeles",
-   "url": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
-   "summary": "Magnitude 5 and 4.6 earthquakes were reported near Manhattan Beach, California, on Saturday.",
-   "published": "2026-11-29T18:52:39Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-   "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-   "published": "2026-11-29T18:18:29Z",
-   "source": "NPR"
-  },
-  {
-   "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-   "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-   "summary": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
-   "published": "2026-11-29T18:03:31Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-   "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=rss_worldnews",
-   "summary": "The conflict is testing the group’s cohesion over sustainable production as members face diverging economic priorities and uneven production capacity.",
-   "published": "2026-11-29T17:58:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
    "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
    "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
    "published": "2026-11-29T17:36:28Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
-   "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-   "summary": "A fight is escalating over the direction of the political movement that President Trump started.",
-   "published": "2026-11-29T17:09:20Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "College Board says hackers likely used AI to access student accounts",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-   "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-   "published": "2026-11-29T16:32:50Z",
-   "source": "NPR"
-  },
-  {
-   "title": "House Republican says Trump intervening to get Huang reinstated not appropriate",
-   "url": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
-   "summary": "House Foreign Affairs Committee member Rep. Michael McCaul, R-Texas, joined \"This Week\" Sunday to discuss Jensen Huang's reinstatement as Nvidia's chief executive.",
-   "published": "2026-11-29T16:32:21Z",
-   "source": "ABC News"
   },
   {
    "title": "WATCH: Christians and Catholics around the world celebrate the first Sunday of Advent",
@@ -313,179 +495,11 @@
    "source": "ABC News"
   },
   {
-   "title": "Ro Khanna says ‘of course’ there’s a lane for him in 2028 if AOC runs",
-   "url": "https://www.nbcnews.com/meet-the-press/video/ro-khanna-says-of-course-there-s-a-lane-for-him-in-2028-if-aoc-runs-274314309818",
-   "summary": "In an exclusive interview with Meet the Press, Rep. Ro Khanna (D-Calif.) demands “anyone running or thinking about running” should refuse to self-fund their campaign after the Democratic National Committee added a new requirement mandating candidates reject super PAC money.",
-   "published": "2026-11-29T14:48:48Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-   "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-   "published": "2026-11-29T14:47:03Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Switzerland votes to ease strict arms export rules",
-   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-   "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-   "published": "2026-11-29T14:09:46Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
-   "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
-   "published": "2026-11-29T13:31:15Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-   "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-   "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-   "published": "2026-11-29T13:00:01Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Gov. Gavin Newsom took on homelessness. As he exits, California's crisis remains",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6053126/gov-gavin-newsom-homelessness-californias-crisis",
-   "summary": "The Democratic governor of California — and likely White House hopeful — tried to tackle homelessness. His ambitious agenda moved thousands of people indoors, yet the crisis has gotten worse.",
-   "published": "2026-11-29T12:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
-   "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
-   "published": "2026-11-29T11:46:08Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-   "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
-   "published": "2026-11-29T11:29:44Z",
-   "source": "NPR"
-  },
-  {
-   "title": "The Beach Boys co-founder Mike Love dies aged 85",
-   "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-   "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-   "published": "2026-11-29T10:50:34Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "How Drug Lords Transformed the Amazon Into an Underworld Crossroads",
-   "url": "https://www.wsj.com/world/americas/how-drug-lords-transformed-the-amazon-into-an-underworld-crossroads-d6a4dd56?mod=rss_worldnews",
-   "summary": "From cocaine to illegal gold and timber, criminal gangs are exploiting the rain forest’s vast, lawless frontiers to build a booming illicit economy.",
-   "published": "2026-11-29T10:30:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
-   "url": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
-   "summary": "The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.",
-   "published": "2026-11-29T10:00:40Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "5 ways states could expand voting access after Democrats' election gains",
-   "url": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
-   "summary": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
-   "published": "2026-11-29T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader?",
-   "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-   "summary": "Polls project that Spain’s right-wing opposition is likely to win a national election on Sunday. That makes Mr. Feijóo, a mainstream conservative, the favorite to lead the next government.",
-   "published": "2026-11-29T08:49:36Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "WATCH: The benefits of puppy yoga",
-   "url": "https://abcnews.com/video/138497708/",
-   "summary": "Francesca Albo and Lea Burbidge, the co-founders of the wellness company Puppy Sphere, join \"GMA\" with a few furry friends to discuss the benefits of combining canine cuddles with mindful movement.",
-   "published": "2026-11-29T08:34:39Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Mike Love, Beach Boys co-founder, dies at 85",
-   "url": "https://www.nbcnews.com/news/us-news/mike-love-beach-boys-co-founder-dies-85-rcna611740",
-   "summary": "Mike Love, a founding member and frontman of the Beach Boys who helped shape many of the band’s biggest hits and who would later wrest control of the group, died Saturday.",
-   "published": "2026-11-29T04:36:23Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "India’s Caste Census Spurs Political Reckoning Over Affirmative Action",
-   "url": "https://www.wsj.com/world/india/indias-caste-census-spurs-political-reckoning-over-affirmative-action-f5c22f5e?mod=rss_worldnews",
-   "summary": "The government is embarking on a massive count of the country’s castes, an effort that is stirring friction over quotas for jobs and schooling.",
-   "published": "2026-11-29T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-   "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-   "published": "2026-11-29T02:17:31Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "As Russia Seizes More Private Assets, Even Loyalists Are No Longer Safe",
-   "url": "https://www.wsj.com/world/russia/as-russia-seizes-more-private-assets-even-loyalists-are-no-longer-safe-6e22ba2b?mod=rss_worldnews",
-   "summary": "Moscow’s accelerating push to nationalize businesses is helping to fund the war and reward Putin’s inner circle.",
-   "published": "2026-11-29T01:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Millions gear up for race home from Thanksgiving",
-   "url": "https://www.nbcnews.com/nightly-news/video/millions-gear-up-for-race-home-from-thanksgiving-274303557956",
-   "summary": "As the Thanksgiving holiday weekend winds down, millions of travelers across the country are gearing up for a busy travel rush before the start of the work week. NBC News’ George Solis reports.",
-   "published": "2026-11-28T23:51:20Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-   "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-   "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-   "published": "2026-11-28T23:14:55Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
-   "url": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-   "summary": "The Federal Deposit Insurance Corp. said First Citizens Bank would take over all deposits and assets of Evansville, Indiana-based United Fidelity.",
-   "published": "2026-11-28T22:28:03Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "WATCH: Elderly DoorDasher goes viral",
-   "url": "https://abcnews.com/video/138497069/",
-   "summary": "Seventy-nine-year-old driver Brian Patrick drives for the company seven days a week for social interaction and to make ends meet because Social Security doesn’t cover his expenses.",
-   "published": "2026-11-28T16:05:31Z",
-   "source": "ABC News"
-  },
-  {
    "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
    "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=rss_worldnews",
    "summary": "Oil futures settled lower with traders weighing renewed threats to Middle Eastern supplies and awaiting a weekend meeting of the Organization of the Petroleum Exporting Countries and its allies to discuss output policy for 2027.",
    "published": "2026-11-27T20:31:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "U.S. Strikes Vessel Attempting Blockade Run Near Iran",
-   "url": "https://www.wsj.com/world/middle-east/u-s-strikes-vessel-attempting-blockade-run-near-iran-338439e4?mod=rss_worldnews",
-   "summary": "President Trump is pressuring Tehran’s economy as diplomatic talks hit a wall.",
-   "published": "2026-11-27T19:07:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "The best Black Friday deals still live up to 70% off, handpicked by a shopping expert",
-   "url": "https://www.nbcnews.com/select/shopping/best-black-friday-deals-11-27-2026-rcna611358",
-   "summary": "We found the top trending Black Friday 2026 deals still live across Amazon, Target, Walmart and more. Don’t miss these worthwhile steals before they sell out.",
-   "published": "2026-11-27T08:38:20Z",
-   "source": "NBC News"
   },
   {
    "title": "LIVE: ABC News Live",
@@ -495,20 +509,6 @@
    "source": "ABC News"
   },
   {
-   "title": "How are you affording the holidays?",
-   "url": "https://www.nbcnews.com/news/us-news/holidays-affording-presents-spending-rcna610963",
-   "summary": "After a year of high gas prices, inflation ticking back up and a lot of Americans feeling pessimistic about the economy, we want to know how people are affording the annual wave of holiday gifts, travel and entertainment costs.",
-   "published": "2026-11-25T12:00:00Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "How Six Americans Under 40 Are Saving for Retirement",
-   "url": "https://www.nytimes.com/2026/11/22/business/retirement-millennials-gen-z.html",
-   "summary": "Whether they take a traditional path or go their own way, some younger workers are managing to build a nest egg while juggling other financial challenges.",
-   "published": "2026-11-22T14:35:24Z",
-   "source": "New York Times"
-  },
-  {
    "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
    "url": "https://www.today.com/video/2026-rockefeller-center-christmas-tree-arrives-in-new-york-city-273069125683",
    "summary": "A magnificent Norway spruce has made its journey from West Edmeston, New York, to Rockefeller Center. The tree will undergo a glow-up ahead of the lighting ceremony on Dec. 2.",
@@ -516,5 +516,5 @@
    "source": "NBC News"
   }
  ],
- "updated": "2026-11-30T00:27:54Z"
+ "updated": "2026-11-30T13:58:54Z"
 }
