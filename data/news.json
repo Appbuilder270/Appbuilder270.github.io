@@ -12,18 +12,466 @@
  ],
  "headlines": [
   {
-   "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-   "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-   "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony.",
-   "published": "2026-12-02T03:00:55Z",
+   "title": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
+   "url": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+   "summary": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
+   "published": "2026-12-03T02:36:17Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Nvidia lawyer contradicted Huang in interview, GOP chairman says",
+   "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/",
+   "summary": "Nvidia general counsel Tim Teter testified that CEO Jensen Huang's alleged paramour — an accused Chinese intelligence asset — asked Huang for a job at the company, a House Democrat said.",
+   "published": "2026-12-03T02:34:25Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Mamdani faces scrutiny for plan to expand program paying families to house released inmates",
+   "url": "https://www.foxnews.com/us/mamdani-faces-scrutiny-plan-expand-program-paying-families-house-released-inmates",
+   "summary": "Zohran Mamdani wants to expand the Kinship Reentry Housing Program, which pays families $500 a month, as critics say money should go to crime victims.",
+   "published": "2026-12-03T02:30:21Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "summary": "Huang, the embattled CEO of the company at the forefront of the global AI race, is scheduled to publicly testify before the Senate banking committee Thursday.",
+   "published": "2026-12-03T02:27:22Z",
    "source": "CNBC"
   },
   {
-   "title": "Live Updates: Jensen Huang testifies; Schumer wins leadership vote",
-   "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/",
-   "summary": "Sen. Chuck Schumer emerged victorious in Senate Democrats' leadership battle, winning another term. Follow live updates.",
-   "published": "2026-12-02T03:00:15Z",
+   "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
+   "url": "https://www.foxnews.com/politics/flock-safety-slashes-28-percent-workforce-backlash-surveillance-cameras-mounts",
+   "summary": "Flock Safety is slashing 28% of its workforce while doubling down on drones, its fastest-growing product line, even as some cities move to sever ties.",
+   "published": "2026-12-03T02:22:28Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
+   "url": "https://www.foxnews.com/politics/lawmaker-compares-ilhan-omar-raid-nvidia-probe-accuses-white-house-interference",
+   "summary": "House Republican chairmen questioned Nvidia's AI chip safeguards after seven hours of closed-door testimony, as Democrats pledge new subpoenas.",
+   "published": "2026-12-03T02:19:58Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
+   "url": "https://www.foxnews.com/politics/mike-johnson-takes-jab-protesters-heckled-us-capitol-christmas-tree-lighting",
+   "summary": "House Speaker Mike Johnson jabbed at protesters' Christmas spirit when they interrupted the Capitol Christmas tree lighting, shouting about Iran.",
+   "published": "2026-12-03T02:18:12Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Read Nvidia CEO Jensen Huang's opening statement to the Senate tomorrow",
+   "url": "https://www.cbsnews.com/news/nvidia-ceo-jensen-huang-opening-statement-senate-banking-committee/",
+   "summary": "Nvidia CEO Jensen Huang is planning to tell senators Thursday that the firm didn't knowingly sell advanced AI chips to any companies that diverted them to China, while vowing to \"get to the bottom of\" the scandal.",
+   "published": "2026-12-03T02:15:24Z",
    "source": "CBS News"
+  },
+  {
+   "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+   "url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
+   "summary": "The bill, if enacted, would bar Chinese automakers from entering the world's second-largest auto market, as tensions with Beijing rise.",
+   "published": "2026-12-03T02:09:52Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "What to know as Jensen Huang prepares for public Senate testimony",
+   "url": "https://www.cbsnews.com/video/what-to-know-as-jensen-huang-prepares-for-public-senate-testimony/",
+   "summary": "Nvidia CEO Jensen Huang on Thursday will testify publicly before the Senate Banking Committee about his affair with an alleged Chinese spy. CBS News' Major Garrett and Nikole Killion report and Lee Holmes, former chief counsel for the Senate Judiciary Committee, joins with his thoughts.",
+   "published": "2026-12-03T02:02:55Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "What we learned from 2026's Spotify Wrapped",
+   "url": "https://www.cbsnews.com/video/what-we-learned-from-the-2026-spotify-wrapped/",
+   "summary": "Spotify Wrapped 2026 is here and Bad Bunny has topped global rankings for the fifth time. SiriusXM radio host Lamar Dawson joins \"The Daily Report\" to break down what we learned from this year's Wrapped.",
+   "published": "2026-12-03T02:00:16Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Supreme Court Seems Skeptical of Bans on AR-15-Style Rifles",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html",
+   "summary": "A pair of major Second Amendment cases test the constitutionality of state and local laws, including a Connecticut law passed after the mass shooting at Sandy Hook Elementary School.",
+   "published": "2026-12-03T01:59:41Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "A look ahead to the 2028 presidential election",
+   "url": "https://www.cbsnews.com/video/a-look-ahead-to-the-2028-presidential-election/",
+   "summary": "CBS News political director Fin Gómez takes a look at some of the possible 2028 presidential candidates from both parties.",
+   "published": "2026-12-03T01:59:14Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Fort Hood shooter's execution by firing squad can move forward, court rules",
+   "url": "https://www.cbsnews.com/video/fort-hood-shooters-execution-firing-squad-can-move-forward-court-rules/",
+   "summary": "A federal appeals court cleared the way for Fort Hood shooter Nidal Hasan to be executed by firing squad as early as Thursday. Hasan killed 13 people, including a dozen fellow U.S. soldiers, in 2009. Nancy Cordes reports.",
+   "published": "2026-12-03T01:56:35Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Will Ospreay relinquishes AEW World Championship due to injury, blames MJF and vows revenge",
+   "url": "https://www.foxnews.com/outkick-sports/will-ospreay-relinquishes-aew-world-championship-injury-blames-mjf-vows-revenge",
+   "summary": "Will Ospreay revealed he spent two weeks trying to regain vision in his left eye after MJF's brutal Full Gear attack, passing just 2 of 10 checklist items.",
+   "published": "2026-12-03T01:52:29Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
+   "url": "https://www.foxnews.com/politics/mamdani-touts-crime-progress-response-brutal-nyc-subway-beating-left-chef-life-support",
+   "summary": "New York City Mayor Zohran Mamdani broke his silence on the Thanksgiving Eve subway beating that left Brooklyn chef Jie Cai Liang on life support.",
+   "published": "2026-12-03T01:51:05Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Supreme Court appears split on AR-15 bans",
+   "url": "https://www.cbsnews.com/video/supreme-court-appears-split-on-ar-15-bans/",
+   "summary": "The Supreme Court appeared split on Wednesday as it weighed arguments on the constitutionality of bans against AR-15-style rifles. CBS News legal contributor Jessica Levinson explains.",
+   "published": "2026-12-03T01:50:02Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push to prevent restricting chip sales to China",
+   "url": "https://www.cbsnews.com/video/nvidias-bulldog-lawyer-ran-10-million-lobbying-push-to-prevent-restricting-chip-sales-to-china/",
+   "summary": "Tim Teter, Nvidia's \"bulldog\" lawyer who testified on Capitol Hill in a closed-door hearing Wednesday, helped run a $10 million lobbying push to prevent restrictions on AI chip sales to China, CBS News has learned. Josh Bowell reports.",
+   "published": "2026-12-03T01:49:12Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "BBC is in 'retreat mode' as Trump's $10B defamation lawsuit moves forward, his lawyer says",
+   "url": "https://www.foxnews.com/media/bbc-retreat-mode-trumps-10b-defamation-lawsuit-moves-forward-lawyer-says",
+   "summary": "President Donald Trump's lawyer, Alejandro Brito, said the BBC is in \"retreat mode\" after an appeals court denied the network's bid to toss his $10 billion defamation lawsuit.",
+   "published": "2026-12-03T01:48:25Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
+   "url": "https://www.foxnews.com/politics/blackmail-threat-lawmakers-urge-us-preparedness-huang-like-scandals-amid-mounting-security-concerns",
+   "summary": "Lawmakers say Nvidia CEO Jensen Huang received no counterintelligence training before trips to China, raising alarms over CCP espionage threats.",
+   "published": "2026-12-03T01:30:22Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Democrats Cool to Shutdown Fight Over Defunding the Iran War",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+   "summary": "While the party is united around ending the conflict, many Democratic senators appear reluctant to force a government shutdown over a proposal to cut off war funds.",
+   "published": "2026-12-03T01:20:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "The Elite Soldiers Chasing Mexico’s Most Dangerous Cartel Kingpins",
+   "url": "https://www.wsj.com/world/americas/the-elite-soldiers-chasing-mexicos-most-dangerous-cartel-kingpins-62515cda?mod=rss_worldnews",
+   "summary": "‘The Bats,’ an elite special-forces unit behind stealth raids, are Mexico’s best defense against U.S. military intervention.",
+   "published": "2026-12-03T01:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+   "url": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "summary": "November's highly anticipated jobs report is due on Friday.",
+   "published": "2026-12-03T00:59:26Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+   "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+   "summary": "HHS and USDA proposed the first uniform federal research definition for ultraprocessed food.",
+   "published": "2026-12-03T00:39:07Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Prince Harry and Meghan are denied special police protection",
+   "url": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+   "summary": "The British government has decided not to provide Prince Harry and Meghan with special police protection at this time, according to several media reports in the United Kingdom.",
+   "published": "2026-12-03T00:32:48Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Major new school lunch changes",
+   "url": "https://www.nbcnews.com/nightly-news/video/major-new-school-lunch-changes-274545733617",
+   "summary": "The Trump administration proposed changes to school meal requirements. The plan recommends more protein and less sugar. NBC News’ Anne Thompson has the story.",
+   "published": "2026-12-03T00:18:54Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+   "published": "2026-12-03T00:15:42Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+   "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
+   "published": "2026-12-02T23:53:57Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Rubio warns Ukraine war risks spreading into other countries",
+   "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+   "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+   "published": "2026-12-02T23:41:16Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "summary": "Commerce Secretary Howard Lutnick is scheduled to appear before the Senate banking committee Dec. 17 about Nvidia chip exports and potential diversion to China.",
+   "published": "2026-12-02T23:16:08Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast for the current quarter.",
+   "published": "2026-12-02T23:09:21Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Appeals court clears the way for Nidal Hasan's execution",
+   "url": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+   "summary": "The 10th Circuit Court of Appeals has vacated the stay on the execution of Fort Hood shooter Nidal Hasan, clearing the way for his execution on Thursday.",
+   "published": "2026-12-02T23:02:51Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Appeals court rules firing squad execution of Nidal Hasan is back on",
+   "url": "https://www.nbcnews.com/video/appeals-court-rules-firing-squad-execution-of-nidal-hasan-is-back-on-274539589831",
+   "summary": "A federal appeals court has ruled that the firing squad execution of Fort Hood shooter Nidal Hasan can proceed. Hasan was convicted of opening fire in a building that was crowded with soldiers, killing 13 people and injuring more than 30 in 2009.",
+   "published": "2026-12-02T22:55:34Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "On Trump and Nvidia, Rubio Walks a Delicate Line",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/nvidia-rubio-china.html",
+   "summary": "Secretary of State Marco Rubio has been an outspoken critic of China’s government. But he has mostly sidestepped questions about the scandal involving the chipmaker.",
+   "published": "2026-12-02T22:44:26Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
+   "summary": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
+   "published": "2026-12-02T22:32:14Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Fugitive wanted on sex crime charges in Michigan is dead, brother is arrested",
+   "url": "https://abcnews.com/US/brother-fugitive-facing-sex-crime-charges-michigan-arrested/story?id=138602220",
+   "summary": "The elderly brother of a fugitive facing sex crime charges in Michigan was arrested Wednesday, with authorities revealing that his fugitive brother is dead.",
+   "published": "2026-12-02T22:16:44Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "7 Takeaways From the Supreme Court Arguments Over AR-15-Style Rifles",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+   "summary": "The justices struggled to find a suitable legal test for determining whether state and local bans of the weapons violate the Second Amendment.",
+   "published": "2026-12-02T21:52:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Iran Strikes Ships and U.S. Drones in Hormuz as Trump Weighs Next Move",
+   "url": "https://www.nytimes.com/2026/12/02/us/politics/iran-trump-iran-war-hormuz.html",
+   "summary": "American officials have described the situation in the Strait of Hormuz as under control and have said little about the drone losses.",
+   "published": "2026-12-02T21:42:18Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
+   "summary": "Follow live updates on Warren Buffett’s death at 96, tributes to the legendary investor and what comes next for Berkshire Hathaway and Wall Street.",
+   "published": "2026-12-02T20:50:59Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+   "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+   "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+   "published": "2026-12-02T20:42:41Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Supreme Court appears likely to strike bans on AR-15 assault-style guns",
+   "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992",
+   "summary": "The court heard more than two hours of arguments on Wednesday.",
+   "published": "2026-12-02T20:36:34Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+   "url": "https://www.cnbc.com/2026/12/02/sandisk-has-fallen-hard-heres-why-im-betting-on-a-bounce.html",
+   "summary": "Sandisk shares have fallen more than 70% from their June peak, but signs of improving momentum suggest the stock could be poised for a rebound.",
+   "published": "2026-12-02T20:06:40Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+   "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
+   "published": "2026-12-02T19:11:42Z",
+   "source": "NPR"
+  },
+  {
+   "title": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
+   "url": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+   "summary": "Three died when a fishing boat sank in churning North Atlantic waves last week, the country’s deadliest maritime disaster in nearly 15 years.",
+   "published": "2026-12-02T18:56:34Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
+   "url": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+   "summary": "In an interlude between meetings and testimony on Capitol Hill, Mr. Huang spoke about his company’s products, just like old times.",
+   "published": "2026-12-02T18:55:01Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "How Russia Is Trying to Split Kyiv by Targeting Its Bridges",
+   "url": "https://www.wsj.com/world/how-russia-is-trying-to-split-kyiv-by-targeting-its-bridges-91a44d34?mod=rss_worldnews",
+   "summary": "Watch as WSJ breaks down Moscow’s strategy behind its attacks on the Ukrainian capital’s infrastructure.",
+   "published": "2026-12-02T18:42:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: Trial underway in death of college gymnast",
+   "url": "https://abcnews.com/video/138607873/",
+   "summary": "A Wisconsin man is standing trial in the killing of college gymnast Kara Welsh who was shot multiple times at an off-campus apartment.",
+   "published": "2026-12-02T18:32:14Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Trump condemns decision to strip John Wayne's name from California airport",
+   "url": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+   "published": "2026-12-02T17:59:24Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+   "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
+   "summary": "Jensen Huang made a surprise appearance Wednesday at Nvidia’s GTC conference as members of Congress interviewed the company’s top lawyer, Tim Teter.",
+   "published": "2026-12-02T17:22:57Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
+   "summary": "60 Minutes producers Michael Rey and Oriana Zill de Granados explain how foreign operatives used specialized energy weapons to inflict permanent injuries on U.S. personnel around the world.",
+   "published": "2026-12-02T17:16:12Z",
+   "source": "NPR"
+  },
+  {
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "url": "https://www.wsj.com/world/europe/nato-split-on-countering-russian-hybrid-attacks-as-war-creeps-toward-its-borders-bbc1f1dc?mod=rss_worldnews",
+   "summary": "Secretary of State Marco Rubio endorsed a Polish bid to intercept Russian missiles or drones over Ukraine—before they reach alliance territory.",
+   "published": "2026-12-02T17:02:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: Disney hosts holiday celebrations",
+   "url": "https://abcnews.com/video/138597164/",
+   "summary": "The Walt Disney Company is making the holidays magic for families across the globe.",
+   "published": "2026-12-02T16:59:16Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+   "published": "2026-12-02T16:57:18Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "LIVE: ABC News Live",
+   "url": "https://abcnews.com/video/41463246/",
+   "summary": "24/7 coverage of breaking news and live events",
+   "published": "2026-12-02T16:33:35Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: Young women inspire others to pursue careers in skilled trades",
+   "url": "https://abcnews.com/video/138597162/",
+   "summary": "A look at how women are finding new career opportunities in the skilled trades amid a complicated job market.",
+   "published": "2026-12-02T16:30:03Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: Michael Strahan's 15th anniversary with St. Jude",
+   "url": "https://abcnews.com/video/138596577/",
+   "summary": "The GMA co-host has supported St. Jude Children's Research Hospital for the past 15 years, participating in the nonprofit's Thanks and Giving campaign.",
+   "published": "2026-12-02T16:29:48Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Photos: A deluge of rain triggers flooding and mudslides in Southern California",
+   "url": "https://www.npr.org/sections/the-picture-show/2026/12/02/nx-s1-6061788/photos-southern-california-storm",
+   "summary": "A slow-moving storm swamped Southern California with several inches of rain on Tuesday, triggering flooding and mudslides.",
+   "published": "2026-12-02T16:07:21Z",
+   "source": "NPR"
+  },
+  {
+   "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+   "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+   "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+   "published": "2026-12-02T14:53:53Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+   "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+   "summary": "The expansion could further shift political influence toward populous northern states, raising concerns about unequal representation.",
+   "published": "2026-12-02T12:59:13Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+   "url": "https://www.today.com/video/warren-buffett-legendary-billionaire-investor-dies-at-96-274488901589",
+   "summary": "Warren Buffett, legendary businessman, philanthropist and one of the most successful and respected investors of all time, died on Tuesday at the age of 96. NBC’s Christine Romans reports for TODAY.",
+   "published": "2026-12-02T12:18:26Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+   "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+   "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+   "published": "2026-12-02T12:06:30Z",
+   "source": "NPR"
+  },
+  {
+   "title": "How Warren Buffett Changed Wall Street—and Why His Lessons Still Matter",
+   "url": "https://www.wsj.com/world/how-warren-buffett-changed-wall-streetand-why-his-lessons-still-matter-bd2984ab?mod=rss_worldnews",
+   "summary": "Plus, the NYSE and Nasdaq rivalry shifts to a new battleground, and MLB’s lockout threatens the coming season—here is what to know.",
+   "published": "2026-12-02T11:02:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+   "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
+   "published": "2026-12-02T10:22:26Z",
+   "source": "NPR"
+  },
+  {
+   "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+   "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+   "published": "2026-12-02T10:18:44Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+   "published": "2026-12-02T05:04:02Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Russian Experts Are Helping Iran With ICBM Technologies",
+   "url": "https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66?mod=rss_worldnews",
+   "summary": "Moscow’s assistance could eventually put the U.S. and all of Europe within range of Tehran’s arsenal.",
+   "published": "2026-12-02T05:00:00Z",
+   "source": "Wall Street Journal"
   },
   {
    "title": "The Political Odd Couple Poised to Govern Spain",
@@ -33,291 +481,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-   "url": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
-   "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies and donating much of his wealth to charitable causes.",
-   "published": "2026-12-02T02:56:36Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Professor on preparing for earthquake disasters",
-   "url": "https://www.cbsnews.com/video/professor-preparing-earthquake-disasters/",
-   "summary": "An earthquake in Los Angeles rattled residents and unleashed about 150 aftershocks. The event raised concerns about seismic activity along the Pacific coast. Professor emeritus of geology at Portland State University, Scott Burns, joins \"The Daily Report\" to discuss.",
-   "published": "2026-12-02T02:55:49Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
-   "url": "https://www.foxnews.com/politics/trump-scores-major-bipartisan-win-congress-passes-sweeping-energy-jobs-bill",
-   "summary": "President Donald Trump claims a major bipartisan win as the energy bill heads to his desk, promising lower electric bills and faster permits.",
-   "published": "2026-12-02T02:55:12Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
-   "url": "https://www.foxnews.com/politics/rep-ayanna-pressley-hospitalized-suffering-debilitating-head-pain-capitol",
-   "summary": "Rep. Ayanna Pressley's office confirmed to Fox News Digital she was taken to a hospital after experiencing severe head pain during evening votes at the Capitol Tuesday.",
-   "published": "2026-12-02T02:49:01Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "The son Warren Buffett chose to succeed him at Berkshire Hathaway | 60 Minutes Archive",
-   "url": "https://www.cbsnews.com/video/son-warren-buffett-chose-succeed-him-berkshire-hathaway-60-minutes-archive/",
-   "summary": "In 2011, Berkshire Hathaway founder Warren Buffett said he wanted his son Howard, a farmer with no college degree, to succeed him as non-executive chairman of the company. Warren Buffett has died at age 96.",
-   "published": "2026-12-02T02:48:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Huang showed \"willful blindness\" over national security risks, lawmaker says",
-   "url": "https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/",
-   "summary": "The top Republicans on two key House committees suggested Tuesday they weren't satisfied with Nvidia CEO Jensen Huang's marathon closed-door interview on Capitol Hill.",
-   "published": "2026-12-02T02:42:31Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
-   "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "summary": "The three major averages rose in Tuesday's trading as stocks linked to artificial intelligence climbed to start the new month.",
-   "published": "2026-12-02T02:40:24Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Lakers star Luka Doncic reportedly intervenes to spare Spurs fan from ban after courtside shoving incident",
-   "url": "https://www.foxnews.com/outkick-sports/lakers-star-luka-doncic-reportedly-intervenes-spare-spurs-fan-ban-courtside-shoving-incident",
-   "summary": "Luka Doncic asked the NBA and San Antonio Spurs not to ban the fan who shoved him after a wristband toss following the Lakers' NBA Cup loss.",
-   "published": "2026-12-02T02:33:54Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
-   "url": "https://www.foxnews.com/world/christmas-markets-holiday-crowds-terror-targets-europe-uk-officials-warn",
-   "summary": "The U.K. Foreign Office added a terrorism warning to travel advice for France, Germany, Spain and more, urging visitors to stay alert at Christmas markets.",
-   "published": "2026-12-02T02:21:39Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Nvidia’s Jensen Huang Tells Congress He Doesn’t Think He Revealed Secrets During Affair",
-   "url": "https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html",
-   "summary": "The Nvidia chief also said he did not believe he gave any sensitive information to a woman with whom he had an affair who U.S. officials believe was spying for China.",
-   "published": "2026-12-02T02:10:44Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Nvidia's Jensen Huang says he made \"serious mistakes\" in personal life",
-   "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/",
-   "summary": "The reinstalled CEO appeared before the House Foreign Affairs Committee and the House China Committee.",
-   "published": "2026-12-02T02:04:03Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "California Dem running for US Senate uses profanity against councilwoman, county party chair",
-   "url": "https://www.foxnews.com/media/ca-dem-running-us-senate-uses-profanity-against-councilwoman-county-party-chair",
-   "summary": "Democratic Senate candidate Shonique Williams cursed at a Westminster councilwoman and an Orange County Democratic chair who called her remarks antisemitic and hateful.",
-   "published": "2026-12-02T02:00:38Z",
-   "source": "Fox News"
-  },
-  {
    "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz",
    "url": "https://www.wsj.com/world/middle-east/iranian-oil-is-trickling-through-the-u-s-blockade-of-hormuz-34b7a863?mod=rss_worldnews",
    "summary": "Cargoes that slip through via land and sea routes are helping fund Tehran’s war effort and support its allies.",
    "published": "2026-12-02T02:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "China tested space weapon in October: Sources",
-   "url": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735",
-   "summary": "China carried out a space weapons test in late October in low-Earth orbit, according to two sources familiar with the test.",
-   "published": "2026-12-02T01:58:16Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Rams star Myles Garrett says Patrick Mahomes has a 'dad bod,' yet means it as a compliment",
-   "url": "https://www.foxnews.com/outkick-sports/rams-star-myles-garrett-says-patrick-mahomes-dad-bod-compliment",
-   "summary": "Myles Garrett said Patrick Mahomes' dad bod makes him elusive, calling the Kansas City Chiefs quarterback sturdier than expected ahead of their Thursday matchup.",
-   "published": "2026-12-02T01:58:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Billionaire investor Warren Buffett dies at 96",
-   "url": "https://www.cbsnews.com/video/billionaire-investor-warren-buffett-dies-96/",
-   "summary": "American business icon Warren Buffett has died at 96. He transformed Berkshire Hathaway from a textile manufacturer into a trillion-dollar holding company. Anthony Mason takes a look at his successful, though never flashy, life.",
-   "published": "2026-12-02T01:53:28Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "From the archives: Warren Buffett",
-   "url": "https://www.cbsnews.com/video/from-the-archives-warren-buffett/",
-   "summary": "Warren Buffett, the billionaire investor who was praised as the \"Oracle of Omaha,\" died on Wed., Dec. 1, 2026 at age 96. In this Dec. 3, 2017 \"Sunday Morning\" profile, Jane Pauley talked with Buffett – the chairman of the board, president and CEO of Berkshire Hathaway, then the world's…",
-   "published": "2026-12-02T01:53:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way toward trial",
-   "url": "https://www.foxnews.com/media/appeals-court-rejects-bbc-bid-dismiss-trump-10b-lawsuit-paving-way-trial",
-   "summary": "The 11th Circuit Court of Appeals denied the BBC's effort to toss President Donald Trump's $10 billion defamation suit against the British broadcaster.",
-   "published": "2026-12-02T01:49:34Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
-   "url": "https://www.foxnews.com/us/tennessee-agrees-move-killer-christa-pike-out-isolation-after-survived-execution",
-   "summary": "Tennessee death row killer Christa Pike will leave a prison infirmary for housing with inmate contact, two months after surviving a botched lethal injection.",
-   "published": "2026-12-02T01:33:53Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
-   "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
-   "summary": "Warren Buffett was celebrated for providing a homespun model to generations of business leaders and investors.",
-   "published": "2026-12-02T01:29:14Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Lutnick Refuses to Testify Before Senate Committee Investigating Nvidia",
-   "url": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
-   "summary": "The commerce secretary was supposed to appear before lawmakers about chip sales to China.",
-   "published": "2026-12-02T01:25:23Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-   "published": "2026-12-02T01:10:27Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
-   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html",
-   "summary": "Warren Buffett taught generations how to follow \"your dreams to great wealth through the stock market,\" CNBC's Jim Cramer wrote Tuesday.",
-   "published": "2026-12-02T01:08:02Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-   "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
-   "summary": "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
-   "published": "2026-12-02T01:04:04Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
-   "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758",
-   "summary": "Warren Buffett died on Tuesday, Berkshire Hathaway confirmed.",
-   "published": "2026-12-02T01:03:43Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang",
-   "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
-   "summary": "Corporate filings show that nearly 400 servers equipped with some of Nvidia’s most powerful A.I. chips ended up at companies tied to Alice Huang and her family.",
-   "published": "2026-12-02T00:50:42Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Warren Buffett Wanted Most People Investing in Index Funds",
-   "url": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html",
-   "summary": "Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.",
-   "published": "2026-12-02T00:31:48Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "MLB owners to lock out players in move that could threaten 2027 season",
-   "url": "https://www.nbcnews.com/sports/mlb/mlb-owners-lock-players-move-threaten-2027-season-rcna611906",
-   "summary": "MLB owners decided Tuesday to enact a lockout, initiating a work stoppage that threatens the 2027 season as the league seeks to impose the first salary cap in the sport’s history.",
-   "published": "2026-12-02T00:24:14Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "FAA head details causes behind November national ground stop",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
-   "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
-   "published": "2026-12-02T00:05:37Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Global Warming Has Crossed an Ominous Line. For a Few Days, at Least.",
-   "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
-   "summary": "Average global temperatures have topped 2 degrees Celsius above preindustrial levels for nearly two weeks, a streak with no modern precedent.",
-   "published": "2026-12-02T00:00:05Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
-   "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
-   "summary": "The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying. President Trump is expected to sign it.",
-   "published": "2026-12-01T23:51:35Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-   "summary": "The Supreme Court heard arguments Tuesday over whether confiscating a plane was an excessive fine for bringing alcohol to a dry village in Alaska.",
-   "published": "2026-12-01T23:33:52Z",
-   "source": "NPR"
-  },
-  {
-   "title": "LIVE: ABC News Live",
-   "url": "https://abcnews.com/video/41463246/",
-   "summary": "24/7 coverage of breaking news and live events",
-   "published": "2026-12-01T23:27:19Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Warren Buffett, founder of Berkshire Hathaway, dies at 96",
-   "url": "https://www.nbcnews.com/video/warren-buffett-founder-of-berkshire-hathaway-dies-at-96-274458181806",
-   "summary": "Warren Buffett, the former chairman and CEO of Berkshire Hathaway who was dubbed the \"Oracle of Omaha\" for his ability to predict the movement of financial markets, has died at 96. Buffett was the world’s eighth wealthiest person. NBC News' Allie Canal reports.",
-   "published": "2026-12-01T23:22:03Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Legendary investor Warren Buffett dies",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
-   "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
-   "published": "2026-12-01T23:20:45Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-   "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
-   "published": "2026-12-01T23:14:12Z",
-   "source": "NPR"
-  },
-  {
-   "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-   "summary": "The bill sets out to cut red tape to help speed construction of both clean energy and fossil fuel projects. To do so, it weakens several bedrock environmental and historic preservation laws.",
-   "published": "2026-12-01T23:06:41Z",
-   "source": "NPR"
-  },
-  {
-   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-   "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html",
-   "summary": "The bill is highly sought by the energy and technology industries, whose fortunes are linked by the emergence of artificial intelligence.",
-   "published": "2026-12-01T23:04:20Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "House passes major bill to make it easier to build energy projects, sending it to Trump",
-   "url": "https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247",
-   "summary": "The House voted to pass a sweeping overhaul of permitting rules aimed at simplifying the process of building energy and infrastructure projects.",
-   "published": "2026-12-01T22:56:25Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-   "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-   "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-   "published": "2026-12-01T22:32:29Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
-   "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the big stock market moves of the day.",
-   "published": "2026-12-01T22:23:53Z",
-   "source": "CNBC"
   },
   {
    "title": "Authorities Probe Suspicious Package at U.K. Air Base After Positive Test",
@@ -327,97 +495,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "John Wayne’s name stripped from California airport over actor’s racist comments",
-   "url": "https://abcnews.com/US/wireStory/officials-removing-john-waynes-california-airport-actors-racist-138555334",
-   "summary": "California county officials dropped his name because of his racist comments.",
-   "published": "2026-12-01T22:05:48Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "published": "2026-12-01T21:10:26Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Vance urges Republicans to stop 'skulking' after midterm election losses",
-   "url": "https://www.nbcnews.com/video/vance-urges-republicans-to-stop-skulking-after-midterm-election-losses-274451525724",
-   "summary": "During his remarks in Alabama, Vice President JD Vance admitted he and other Republicans had been \"skulking\" after the results of the midterm elections, but that voters did not want the party to \"fight amongst ourselves.\"",
-   "published": "2026-12-01T21:06:38Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Gas prices fall below $3.50 for the first time since early days of Iran war",
-   "url": "https://www.nbcnews.com/business/energy/gas-prices-below-350-early-iran-war-rcna612233",
-   "summary": "For the first time since the earliest days of the Iran war, U.S. gas prices have fallen below $3.50, a welcome relief for drivers across the country.",
-   "published": "2026-12-01T20:42:16Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Southern California hit by heavy rains and flash flooding",
-   "url": "https://www.nbcnews.com/now/video/southern-california-hit-by-heavy-rains-and-flash-flooding-274447429675",
-   "summary": "Large parts of Southern California were hit by heavy rains and flash flooding as severe storms moved across the region. The slow-moving storm system could bring five to ten inches of rain to some areas around Los Angeles.",
-   "published": "2026-12-01T20:28:45Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "U.N. Maritime Group Delays Green Shipping Rules, Again",
-   "url": "https://www.wsj.com/logistics-report/u-n-maritime-group-delays-green-shipping-rules-again-e356700e?mod=rss_worldnews",
-   "summary": "Some 80 countries wanted to adopt a net-zero emissions framework for ships at a special International Maritime Organization meeting, but it wasn’t enough.",
-   "published": "2026-12-01T20:26:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-   "summary": "Huang's opening statement came before his closed-door testimony before the heads of the House Foreign Affairs and China Select Committees.",
-   "published": "2026-12-01T19:51:17Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Michael Caine has died at 93. The British star beguiled audiences for decades",
-   "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead",
-   "summary": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
-   "published": "2026-12-01T19:23:43Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
-   "url": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
-   "summary": "Regeneron’s Dupixent profits surged as Eylea HD and Libtayo grew. New approvals and pipeline readouts could add potential catalysts.",
-   "published": "2026-12-01T19:05:09Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-   "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
-   "published": "2026-12-01T18:10:24Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Trump Says Turkey Giving Up Russian Missile System to Get F-35",
-   "url": "https://www.wsj.com/politics/national-security/turkey-trump-f-35-russia-s-400-fd42a185?mod=rss_worldnews",
-   "summary": "The announcement could end a long-running dispute between the NATO allies.",
-   "published": "2026-12-01T17:58:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-   "published": "2026-12-01T17:47:29Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-   "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-   "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-   "published": "2026-12-01T17:24:49Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Michael Caine, Oscar-winning film icon beloved for roguish charisma, dies at 93",
    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/michael-caine-oscar-winning-actor-alfie-batman-dies-rcna260657",
    "summary": "Michael Caine, the working-class Londoner who rose to the heights of international film stardom with a distinct blend of grit, wit and Cockney-accented charm, died Tuesday, according to his manager.",
@@ -425,96 +502,19 @@
    "source": "NBC News"
   },
   {
-   "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
-   "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
-   "published": "2026-12-01T16:44:17Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Relationship at Heart of Postwar Europe Is Being Tested Like Never Before",
-   "url": "https://www.wsj.com/world/europe/the-relationship-at-the-heart-of-europe-is-being-tested-like-never-before-9c281fe8?mod=rss_worldnews",
-   "summary": "The front-runners in France’s presidential race are challenging the Franco-German ties that have formed the foundation of the European Union.",
-   "published": "2026-12-01T16:43:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "WATCH: Who’s taking the stage for 'New Year’s Rockin’ Eve?'",
-   "url": "https://abcnews.com/video/138560289/",
-   "summary": "ABC News’ Lara Spencer has all the details on the “New Year’s Rockin’ Eve” lineup.",
-   "published": "2026-12-01T16:26:55Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "WATCH: Flu surges across states",
-   "url": "https://abcnews.com/video/138559996/",
-   "summary": "Medical correspondent and emergency room physician Dr. Darien Sutton has what you need to know about the illness now surging across the U.S.",
-   "published": "2026-12-01T16:26:41Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-   "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-   "published": "2026-12-01T15:36:57Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-   "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-   "published": "2026-12-01T14:11:21Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-   "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-   "published": "2026-12-01T13:46:27Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "WATCH: The 'Minion House' is back again for the holidays",
-   "url": "https://abcnews.com/video/138558140/",
-   "summary": "Millions of Americans are decking the halls and stringing the lights, and in one suburb just east of Pittsburgh, one themed Christmas display is back and bigger than ever.",
-   "published": "2026-12-01T12:27:56Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
-   "url": "https://www.npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
-   "summary": "Sen. Chuck Schumer has more public support than Sen. Chris Van Hollen ahead of today's secret ballot vote. And, SCOTUS weighs a case on states' rights regarding decisions on semi-automatic weapons.",
-   "published": "2026-12-01T12:12:59Z",
-   "source": "NPR"
-  },
-  {
-   "title": "WATCH: Real-life 'Truman Show' sparks uproar",
-   "url": "https://abcnews.com/video/138558594/",
-   "summary": "Danish broadcaster TV 2 has pulled the Truman Show-style reality series \"Everybody Loves Rasmus\" after intense backlash over deceiving comedian Rasmus Wallbridge for four months.",
-   "published": "2026-12-01T11:52:03Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Jensen Huang’s devices were ‘left alone’ with alleged Chinese asset, lawmakers say",
-   "url": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061",
-   "summary": "Nvidia CEO Jensen Huang is answering questions from the House Foreign Affairs Committee and the China Select Committee in a closed-door, transcribed interview.",
-   "published": "2026-12-01T10:00:42Z",
+   "title": "Spain’s right triumphs, cheering Trump and sending shock waves across Europe",
+   "url": "https://www.nbcnews.com/world/spain/spain-election-win-right-trump-europe-pp-vox-sanchez-rcna611928",
+   "summary": "Hailed by the White House and the global right, the triumph of conservative and far-right parties in Spain’s elections sent shock waves across Europe on Monday.",
+   "published": "2026-11-30T11:02:37Z",
    "source": "NBC News"
   },
   {
-   "title": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open",
-   "url": "https://www.wsj.com/world/middle-east/iran-is-now-attacking-the-fleet-of-tugboats-keeping-hormuz-open-c0027cbd?mod=rss_worldnews",
-   "summary": "Tehran is broadening its set of targets beyond tankers and cargo vessels to go after the nuts and bolts of the operation.",
-   "published": "2026-12-01T01:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Israel Agrees to Let Trump’s International Force Into Gaza",
-   "url": "https://www.wsj.com/world/middle-east/israel-agrees-to-let-trumps-international-force-into-gaza-307ae8c9?mod=rss_worldnews",
-   "summary": "The move clears one hurdle—but progress on the president’s peace plan has been halting.",
-   "published": "2026-11-30T17:47:00Z",
-   "source": "Wall Street Journal"
+   "title": "2026 Rockefeller Center Christmas Tree Arrives in New York City",
+   "url": "https://www.today.com/video/2026-rockefeller-center-christmas-tree-arrives-in-new-york-city-273069125683",
+   "summary": "A magnificent Norway spruce has made its journey from West Edmeston, New York, to Rockefeller Center. The tree will undergo a glow-up ahead of the lighting ceremony on Dec. 2.",
+   "published": "2026-11-07T16:04:48Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-02T03:03:08Z"
+ "updated": "2026-12-03T02:40:08Z"
 }
