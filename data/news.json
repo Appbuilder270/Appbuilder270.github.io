@@ -12,340 +12,494 @@
  ],
  "headlines": [
   {
-   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+   "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+   "summary": "The AI lab and OpenAI previously disclosed that their models had found weaknesses in some of the cryptography that protects the internet.",
+   "published": "2026-12-08T18:46:38Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Anthropic bans using Claude to break encryption",
+   "url": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+   "summary": "The change comes amid concerns that AI's growing mathematical skills could threaten widely used encryption.",
+   "published": "2026-12-08T18:45:51Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "summary": "The criminal case in the Southern District of New York is the first known prosecution related to the diversion of Nvidia's GPUs to China.",
+   "published": "2026-12-08T18:44:42Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Biden won more votes than any US president — now his legacy is set to share a century-old library branch",
+   "url": "https://www.foxnews.com/politics/biden-won-more-votes-than-any-us-president-legacy-set-share-century-old-library-branch",
+   "summary": "The Joe & Jill Biden Presidential Center will rise inside Wilmington's 1923 Rodney Square library, a $100 million project amid sluggish early fundraising.",
+   "published": "2026-12-08T18:43:19Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Executive charged with diverting Nvidia tech to China",
+   "url": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+   "summary": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+   "published": "2026-12-08T18:41:47Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "NIL, transfer portal killed the magic of Signing Day, says former Rivals recruiting expert Josh Newberg",
+   "url": "https://www.foxnews.com/outkick-sports/nil-transfer-portal-killed-magic-signing-day-former-rivals-recruiting-expert-josh-newberg",
+   "summary": "Early National Signing Day has lost its luster, and veteran recruiting reporter Josh Newberg says the transfer portal and NIL are now to blame.",
+   "published": "2026-12-08T18:32:34Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+   "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
+   "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
+   "published": "2026-12-08T18:32:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "House releases short-term bill to avert a holiday shutdown",
+   "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+   "summary": "House Republicans released legislation to keep the federal government funded until March 19 and prevent a shutdown this weekend when money runs out.",
+   "published": "2026-12-08T18:31:23Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment",
+   "summary": "For six decades, the Equal Employment Opportunity Commission used employers' demographic data to look for signs of job discrimination. Now the commission has voted 2-1 to end the data collection.",
+   "published": "2026-12-08T18:31:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "How many satellites have your home in their sights?",
+   "url": "https://www.foxnews.com/tech/how-many-satellites-home-sights",
+   "summary": "A free site called Watched goes beyond Google Earth, showing which of roughly 400 satellites could have photographed your home in the past seven days.",
+   "published": "2026-12-08T18:28:26Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
+   "url": "https://www.foxnews.com/politics/reporters-notebook-nvidia-probe-ruffles-feathers-congress-subpoenas-lutnick",
+   "summary": "Jensen Huang faces a closed House Intelligence Committee session as Congress probes how NVIDIA's AI chips surfaced in China and eyes Howard Lutnick.",
+   "published": "2026-12-08T18:28:22Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Cindy Crawford gives emotional statement months after son's death",
+   "url": "https://www.cbsnews.com/losangeles/news/cindy-crawford-emotional-statement-presley-gerber/",
+   "summary": "\"If you see me out in the world, please don't ask me how I'm doing,\" she said. \"I'm not okay and being out in the world doesn't mean that I am.\"",
+   "published": "2026-12-08T18:27:55Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+   "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Best known for his acclaimed works, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+   "published": "2026-12-08T18:23:44Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating",
+   "url": "https://abcnews.com/US/trump-joins-national-outcry-justice-2-boys-charged/story?id=138752700",
+   "summary": "Charges were upgraded to murder against two young suspects in the fatal beating of chef Liang Jie Cai in the New York City subway system.",
+   "published": "2026-12-08T18:21:19Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "House unveils bill to avoid shutdown as Senate eyes broader deal",
+   "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/",
+   "summary": "House leaders unveiled a short-term measure to keep the government funded beyond Friday's shutdown deadline, taking a narrower approach than the Senate.",
+   "published": "2026-12-08T18:20:24Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
    "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
-   "published": "2026-12-08T04:27:48Z",
+   "summary": "U.S. stocks rose on Tuesday as the major averages tried to recover some of their recent losses.",
+   "published": "2026-12-08T18:17:56Z",
    "source": "CNBC"
   },
   {
-   "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-   "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-   "published": "2026-12-08T04:22:53Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "DHS says suspect in killing of Minnesota police chief in U.S. illegally",
-   "url": "https://www.cbsnews.com/news/homeland-security-elko-new-market-minnesota-police-chief-craig-bell-alleged-killer-undocumented-immigrant/",
-   "summary": "The U.S. Department of Homeland Security alleges one of the suspects in Friday's killing of a Minnesota police chief in his Minneapolis neighborhood is in the country illegally.",
-   "published": "2026-12-08T04:21:54Z",
+   "title": "Judge tosses murder case for man who spent decades on death row",
+   "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+   "summary": "A judge dismissed a murder charge Tuesday against a 71-year-old man who spent decades on death row for a 1985 killing.",
+   "published": "2026-12-08T18:16:03Z",
    "source": "CBS News"
   },
   {
-   "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-   "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-   "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-   "published": "2026-12-08T04:08:35Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Australia charges man who allegedly hired private investigator to spy for China",
-   "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "published": "2026-12-08T04:02:20Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
-   "summary": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-   "published": "2026-12-08T03:45:42Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Exclusive photos show French man charged with murdering Nebraska woman Lauren Becker",
-   "url": "https://www.cbsnews.com/video/exclusive-photos-show-french-man-charged-murdering-nebraska-woman-lauren-becker/",
-   "summary": "The Department of Homeland Security has exclusively shared with CBS News photos of the French national accused of murdering Nebraska woman Lauren Becker last month. CBS News national correspondent Lana Zak has more details.",
-   "published": "2026-12-08T03:20:53Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
-   "url": "https://www.foxnews.com/politics/trump-demands-retribution-after-fatal-nyc-subway-attack-chef-this-kid-animal",
-   "summary": "Speaking at the Kennedy Center Honors, President Trump demanded \"retribution\" after prosecutors upgraded charges to murder in the fatal NYC subway beating of chef Jie Cai \"Jacky\" Liang.",
-   "published": "2026-12-08T03:06:44Z",
+   "title": "GOP civil war brewing as Senate, House clash while shutdown deadline looms",
+   "url": "https://www.foxnews.com/politics/gop-civil-war-brewing-over-senate-house-clash-while-shutdown-deadline-looms",
+   "summary": "House Republicans in Washington, D.C., plan a slim continuing resolution until March 19 to dodge a shutdown, bucking the Senate's packed funding agenda.",
+   "published": "2026-12-08T18:15:14Z",
    "source": "Fox News"
   },
   {
-   "title": "Former Amazon employee admits to bilking company out of $24M in major embezzlement scheme",
-   "url": "https://www.foxnews.com/us/former-amazon-employee-admits-bilking-company-24m-major-embezzlement-scheme",
-   "summary": "Federal prosecutors say Brian Flanagan of Redondo Beach, California, used shell companies to defraud Amazon and spent the proceeds on gambling and options trading.",
-   "published": "2026-12-08T03:01:06Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "The West Bank’s Last All-Christian Town Fears for Its Future",
-   "url": "https://www.wsj.com/world/middle-east/the-west-banks-last-all-christian-town-fears-for-its-future-1315c7f8?mod=rss_worldnews",
-   "summary": "Taybeh has become the target of an intensifying campaign of harassment and violence by Israeli settlers.",
-   "published": "2026-12-08T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit",
-   "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=rss_worldnews",
-   "summary": "Large paydays for braving fire in the Strait of Hormuz draw out older vessels that once ran sanctioned oil.",
-   "published": "2026-12-08T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-   "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-   "summary": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-   "published": "2026-12-08T02:57:18Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
-   "url": "https://www.foxnews.com/world/woman-convicted-murdering-ex-husband-reportedly-walks-out-prison-teen-daughters-clothes",
-   "summary": "Convicted murderer Jessica Lancini escaped Haren prison in Belgium by swapping clothes with her 15-year-old daughter during a family visit, police said.",
-   "published": "2026-12-08T02:53:54Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
-   "summary": "The Michigan representative, who angered her party with a late endorsement of the Republican in her state’s Senate race, said she expected to visit the president this week at the White House.",
-   "published": "2026-12-08T02:43:35Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Unpacking the Golden Globe nominations as \"The Odyssey\" leads with 9",
-   "url": "https://www.cbsnews.com/video/unpacking-golden-globe-nominations-odyssey-leads-nods/",
-   "summary": "\"The Odyssey\" led this year's Golden Globe nominations with nine nods, including Best Drama. Also up for the award are \"All of a Sudden,\" \"Club Kid,\" \"Fjord,\" \"La Bola Negra\" and \"Possible Love.\" Clayton Davis, the chief awards editor at Variety, joins \"The Daily Report\" to discuss.",
-   "published": "2026-12-08T02:42:42Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Latest on government funding negotiations with deadline set for Friday",
-   "url": "https://www.cbsnews.com/video/latest-government-funding-negotiations/",
-   "summary": "New York Sen. Chuck Schumer will not seek reelection in 2028 after service in elected office for over 50 years. Meanwhile, Congress is facing the looming threat of a government shutdown this week, with funding set to expire on Friday. CBS News congressional correspondent Nikole Killion has more.",
-   "published": "2026-12-08T02:40:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Suspects appear in court over deadly subway beating of Chinese immigrant",
-   "url": "https://www.cbsnews.com/video/suspects-appear-court-alleged-deadly-subway-beating-chinese-immigrant/",
-   "summary": "Demands for justice grew around the U.S. this week after three young suspects allegedly beat a Chinese immigrant to death on a New York City subway platform. Two of the three suspects appeared in court on Monday; one was 12 years old at the time of the alleged attack. CBS News' Shanelle Kaul and…",
-   "published": "2026-12-08T02:38:12Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump threatens removal of US troops from around the world if government shuts down",
-   "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
-   "summary": "Congress already kicked the can down the road on funding once this fiscal year.",
-   "published": "2026-12-08T02:36:08Z",
+   "title": "WATCH: Waymo mix-up sends fleet of cars to Miami home",
+   "url": "https://abcnews.com/video/138759246/",
+   "summary": "Nearly 30 Waymo self-driving cars were lined up outside a woman's home in Miami-Dade, Florida, after the rideshare app directed passengers to the address.",
+   "published": "2026-12-08T18:14:28Z",
    "source": "ABC News"
   },
   {
-   "title": "Judge faces mounting calls to step aside after reportedly comforting teen suspect in fatal Jacky Liang beating",
-   "url": "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
-   "summary": "More than 34,000 signed a Change.org petition seeking Justice Craig Walker's removal after reports he reassured the teen charged in Jie Cai \"Jacky\" Liang's subway beating death.",
-   "published": "2026-12-08T02:33:55Z",
-   "source": "Fox News"
+   "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+   "summary": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charge since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+   "published": "2026-12-08T18:10:40Z",
+   "source": "New York Times"
   },
   {
-   "title": "U.S. State Department payment system hacked, shut down: NBC",
-   "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-   "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-   "published": "2026-12-08T02:33:29Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "James Carville dismisses 'Medicare for All' as impractical, 'nothing but a slogan' for progressives",
-   "url": "https://www.foxnews.com/media/james-carville-dismisses-medicare-all-impractical-nothing-slogan-progressives",
-   "summary": "James Carville said \"Medicare for All\" is more slogan than policy, questioning how Democrats would transition millions out of private health insurance.",
-   "published": "2026-12-08T02:26:43Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
-   "url": "https://www.foxnews.com/world/south-africa-scrambles-restore-operations-major-port-cyberattack-terminals",
-   "summary": "Transnet Port Terminals began restoring operations at Durban's five container terminals after a cyberattack shut down South Africa's busiest port.",
-   "published": "2026-12-08T02:26:11Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-   "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-   "summary": "Binance moved $15 billion in bitcoin to fresh wallets to quantum-computing concerns put older bitcoin addresses under scrutiny.",
-   "published": "2026-12-08T02:14:58Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award",
-   "url": "https://www.foxnews.com/outkick-sports/jeremiah-smith-leads-heisman-trophy-finalists-alongside-3-quarterbacks-2026-award",
-   "summary": "Utah's Devon Dampier, Miami's Darian Mensah and Wake Forest's Gio Lopez join Ohio State star Jeremiah Smith as Heisman Trophy finalists for 2026.",
-   "published": "2026-12-08T02:07:22Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Takeaways from Nvidia general counsel Tim Teter's House interview",
-   "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
-   "summary": "Two House committees have released a transcript of their hourslong interview with Nvidia general counsel Tim Teter.",
-   "published": "2026-12-08T02:04:00Z",
+   "title": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+   "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
+   "summary": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+   "published": "2026-12-08T18:06:33Z",
    "source": "CBS News"
   },
   {
-   "title": "Rare Pearl Harbor telegram discovered 85 years after attack",
-   "url": "https://www.cbsnews.com/video/rare-pearl-harbor-telegram-discovered-85-years-after-attack/",
-   "summary": "The National Archives Museum is displaying a rare telegram from 85 years ago alerting that the Japanese had begun their attack on Pearl Harbor. U.S. National Archives specialist Mitchell Yockelson and National Archives special agent David Stupar join CBS News to discuss.",
-   "published": "2026-12-08T01:55:08Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-   "url": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-   "summary": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
-   "published": "2026-12-08T01:53:29Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Dr. Oz sounds alarm: Key Medicare fund could run dry in just six years without reform",
-   "url": "https://www.foxnews.com/us/dr-oz-sounds-alarm-key-medicare-fund-could-run-dry-six-years-reform",
-   "summary": "Dr. Mehmet Oz says Medicare Part A could go bankrupt in about six years, warning that Medicare for All would add $47 trillion in costs over a decade.",
-   "published": "2026-12-08T01:47:55Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Ruby Franke tells parole board she treated her kids like prisoners",
-   "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/",
-   "summary": "A Utah parole board is considering the release date for Ruby Franke, who dispensed online parenting advice before being convicted of abusing her children.",
-   "published": "2026-12-08T01:47:38Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Common Ground: Working together across the aisle",
-   "url": "https://www.nbcnews.com/now/video/common-ground-working-together-across-the-aisle-274824773601",
-   "summary": "Watch the full conversation as NBC News brings together voices from both sides of the aisle as a new Congress prepares to take office, to explore how they can work together to address the issues that matter most to Americans. Common Ground is sponsored by Comcast.",
-   "published": "2026-12-08T01:45:17Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
-   "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616",
-   "summary": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
-   "published": "2026-12-08T01:00:16Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "WATCH: What stands out most in new space images",
-   "url": "https://abcnews.com/video/138735802/",
-   "summary": "Saul Perlmutter, professor of physics at UC Berkeley, shares more on what he learned from the new images and what he's most excited about as NASA continues to release new images.",
-   "published": "2026-12-08T00:52:10Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-   "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "summary": "Two House committees released the transcript of their interview with Nvidia general counsel Tim Teter, who spoke with them Tuesday about CEO Jensen Huang.",
-   "published": "2026-12-08T00:00:31Z",
+   "title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
+   "url": "https://www.cnbc.com/2026/12/08/stocks-moving-the-most-today-live-updates.html",
+   "summary": "Follow along as CNBC covers the biggest stock moves of the day.",
+   "published": "2026-12-08T18:04:46Z",
    "source": "CNBC"
   },
   {
-   "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
-   "summary": "Over a half-billion was raised in 2025 for the Trump political operation, money that he largely spent on his failed midterms campaign.",
-   "published": "2026-12-07T23:38:32Z",
-   "source": "New York Times"
+   "title": "Iran war has cost the typical household $2,340, economist estimates",
+   "url": "https://www.cbsnews.com/news/iran-war-cost-per-family-mark-zandi-moodys/",
+   "summary": "The Middle East conflict amounts to a \"direct hit\" on household budgets, according to Moody's Analytics chief economist Mark Zandi.",
+   "published": "2026-12-08T18:01:54Z",
+   "source": "CBS News"
   },
   {
-   "title": "WATCH: Tools to help you take control back from doomscrolling",
-   "url": "https://abcnews.com/video/138738054/",
-   "summary": "Maxi Heitmayer, assistant professor of human-computer interaction, shares the reason behind doomscrolling and Brick co-founder TJ Driver has tips for cutting down on screen time.",
-   "published": "2026-12-07T23:02:10Z",
-   "source": "ABC News"
+   "title": "CFP Title Odds and Best Bets: Why Georgia Is Worth a Sprinkle and Three Sleepers Are Worth a Ticket",
+   "url": "https://www.foxnews.com/outkick-betting/cfp-title-odds-best-bets-why-georgia-worth-sprinkle-three-sleepers-worth-ticket",
+   "summary": "College Football Playoff national championship odds, full CFP schedule and bracket, plus futures on Georgia, Texas Tech, Tennessee and BYU.",
+   "published": "2026-12-08T17:56:13Z",
+   "source": "Fox News"
   },
   {
-   "title": "Federal court blocks Trump administration's posting of unredacted 'USAID files'",
-   "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid",
-   "summary": "That's how the Trump administration refers to unredacted emails and other USAID communications posted, including the names of agency employees and partners. The court ruling came on Monday.",
-   "published": "2026-12-07T22:59:54Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Trump Threatens to Halt Ukraine Aid if Government Shuts Down",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-government-shutdown-ukraine-aid.html",
-   "summary": "President Trump issued his threat on social media just days before funding is set to expire.",
-   "published": "2026-12-07T22:59:26Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
-   "summary": "Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.",
-   "published": "2026-12-07T22:16:39Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "The College Football Playoff bracket is set. And once again there’s controversy.",
-   "url": "https://www.nbcnews.com/sports/college-football/college-football-playoff-bracket-curt-cignetti-indiana-hoosiers-rcna613333",
-   "summary": "The ever-expanding College Football Playoff — which grew from four teams in 2014 to 12 in 2023 to a whopping 24 beginning next season — was meant to quell the constant chaos and hurt feelings surrounding how the sport crowned its national champion. Once again, that did not happen.",
-   "published": "2026-12-07T22:09:16Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Schumer's exit sparks Senate succession battle as AOC and others weigh bids",
-   "url": "https://abcnews.com/Politics/schumers-exit-sparks-senate-succession-battle-aoc-weigh/story?id=138734099",
-   "summary": "Rep. Alexandria Ocasio-Cortez is widely seen as the front-runner.",
-   "published": "2026-12-07T22:03:25Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-   "summary": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-   "published": "2026-12-07T21:57:52Z",
-   "source": "NPR"
-  },
-  {
-   "title": "WATCH: Roscoe’s House of Chicken and Waffles closes all locations after 51 years",
-   "url": "https://abcnews.com/video/138730993/",
-   "summary": "The iconic Los Angeles soul food staple that welcomed former President Barack Obama, Snoop Dogg and Larry King announced it is suspending all business operations until further notice.",
-   "published": "2026-12-07T21:41:44Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
-   "summary": "The White House has confirmed reports that it plans to fund President Trump's D.C. arch with $300 million from a recent settlement with TikTok over children's privacy violations.",
-   "published": "2026-12-07T21:38:10Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Nvidia’s top lawyer told lawmakers he can’t explain why Jensen Huang took personal devices to China",
-   "url": "https://www.nbcnews.com/business/corporations/nvidias-top-lawyer-dont-know-jensen-was-thinking-taking-devices-china-rcna613331",
-   "summary": "Nvidia’s top lawyer, Tim Teter, told House lawmakers in hours of closed-door testimony that he didn’t “know what Jensen was thinking” in taking his personal devices to China, according to a transcript released Monday.",
-   "published": "2026-12-07T21:28:13Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-   "published": "2026-12-07T21:16:30Z",
+   "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "published": "2026-12-08T17:54:28Z",
    "source": "BBC World"
   },
   {
-   "title": "How 23/5 stock trading could change the markets",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6068031/how-23-5-stock-trading-could-change-the-markets",
-   "summary": "NPR's Sacha Pfeiffer speaks with Bidisha Chakrabarty, chair of the department of finance at Iowa State University, about the new extended trading hours in U.S. stock exchanges.",
-   "published": "2026-12-07T21:13:50Z",
-   "source": "NPR"
+   "title": "3 charged by federal prosecutors for allegedly diverting Nvidia tech to China",
+   "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
+   "summary": "Three men were charged by federal prosecutors on Tuesday for allegedly diverting computer servers that contained Nvidia technology to China.",
+   "published": "2026-12-08T17:50:33Z",
+   "source": "ABC News"
   },
   {
-   "title": "Record-Breaking El Niño Unleashes Floods, Drought and Wildfires Across the Americas",
-   "url": "https://www.wsj.com/world/americas/record-breaking-el-nino-unleashes-floods-drought-and-wildfires-across-the-americas-6f6a500b?mod=rss_worldnews",
-   "summary": "The rapidly intensifying climate event is inundating towns near the Pacific while causing forest fires in the Amazon—and it has yet to peak.",
-   "published": "2026-12-07T21:00:00Z",
+   "title": "Supreme Court hears fight over Arizona voting laws",
+   "url": "https://www.cbsnews.com/news/supreme-court-to-hear-fight-over-arizona-voting-laws/",
+   "summary": "The Supreme Court on Tuesday is hearing arguments in a dispute over Arizona voting laws, including one that requires residents to show proof of citizenship when they register to vote using a state form.",
+   "published": "2026-12-08T17:49:39Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "published": "2026-12-08T17:47:05Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Frank Miller, comic writer of landmark Batman and Daredevil stories, dies at 69",
+   "url": "https://abcnews.com/GMA/Culture/frank-miller-comic-writer-landmark-batman-daredevil-stories/story?id=138757413",
+   "summary": "Frank Miller, the influential artist, creator and writer behind hit comics \"Batman: The Dark Knight Returns,\" \"Daredevil,\" \"Sin City,\" and \"300,\" has died at age 69.",
+   "published": "2026-12-08T17:43:46Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Pop-Tarts Bowl goes beyond its team trophy with a functioning toaster as the new MVP award",
+   "url": "https://www.foxnews.com/outkick-sports/pop-tarts-bowl-goes-beyond-team-trophy-functioning-toaster-new-mvp-award",
+   "summary": "The Pop-Tarts Bowl is unveiling a new MVP trophy this season at Orlando's Camping World Stadium, and it's a genuine, functioning toaster for the MVP.",
+   "published": "2026-12-08T17:31:48Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Jalen Hurts' future with the Eagles uncertain as he consults lawyers who won malpractice suit vs team doctors",
+   "url": "https://www.foxnews.com/outkick-sports/jalen-hurts-future-eagles-uncertain-consults-lawyers-won-malpractice-suit-team-doctors",
+   "summary": "Jalen Hurts shows progress in his recovery from blood clots, but the Philadelphia Eagles quarterback is now consulting lawyers amid offseason talks.",
+   "published": "2026-12-08T17:30:56Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Justice Department accuses three people of conspiring to smuggle AI chips to China",
+   "url": "https://www.nbcnews.com/now/video/justice-department-accuses-three-people-of-conspiring-to-smuggle-ai-chips-to-china-274872901640",
+   "summary": "The Department of Justice has accused three individuals of violating export control laws by allegedly conspiring to smuggle Nvidia chips to China on behalf of Megaspeed.",
+   "published": "2026-12-08T17:18:51Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+   "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+   "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+   "published": "2026-12-08T17:18:43Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+   "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+   "summary": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
+   "published": "2026-12-08T17:18:32Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "How Amanda Seyfried Decided to Play Elizabeth Holmes Again",
+   "url": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
+   "summary": "The actor spoke with us about the scene in “You Can See Everything” that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.",
+   "published": "2026-12-08T17:12:21Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+   "summary": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm within the Trump administration.",
+   "published": "2026-12-08T17:08:51Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
+   "url": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
+   "summary": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
+   "published": "2026-12-08T17:08:22Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+   "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+   "summary": "The company is benefiting from AI data-center and defense demand, while debt, acquisitions and customer delays weigh on the stock.",
+   "published": "2026-12-08T17:01:00Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "I Went to the High Arctic as Russia’s War With Ukraine Hits the Region",
+   "url": "https://www.wsj.com/world/i-went-to-the-high-arctic-as-russias-war-with-ukraine-hits-the-region-09b4bad2?mod=rss_worldnews",
+   "summary": "Watch WSJ’s Matthew Luxmoore travel to Svalbard, the Norwegian archipelago now caught up in a legal campaign to make Moscow pay for its invasion.",
+   "published": "2026-12-08T17:01:00Z",
    "source": "Wall Street Journal"
   },
   {
-   "title": "White House uses $300m in settlement funds for Trump's DC projects",
-   "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-   "published": "2026-12-07T20:59:09Z",
+   "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+   "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+   "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+   "published": "2026-12-08T16:58:06Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Far right takes power in German state for first time since World War Two",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+   "published": "2026-12-08T16:56:50Z",
    "source": "BBC World"
+  },
+  {
+   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+   "url": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+   "summary": "The Labor Department issued a final rule aiming to boost uptake of alts like private equity and venture capital in 401(k) plans.",
+   "published": "2026-12-08T16:55:04Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
+   "summary": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, has died, his family announced Tuesday.",
+   "published": "2026-12-08T16:45:34Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "WATCH: Dolly Parton’s musical receives standing ovation on Broadway",
+   "url": "https://abcnews.com/video/138752779/",
+   "summary": "The stars of “Dolly Parton: The Musical” celebrated the show’s preview opening night in New York City ahead of its official opening on Jan. 19.",
+   "published": "2026-12-08T16:36:56Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "What’s at Stake for Ukraine in Trump’s Battle With Democrats",
+   "url": "https://www.wsj.com/world/whats-at-stake-for-ukraine-in-trumps-battle-with-democrats-e337a74c?mod=rss_worldnews",
+   "summary": "Tensions between the White House and Ukraine are flaring as the president’s standoff with Democratic lawmakers threatens to leave Kyiv as collateral damage.",
+   "published": "2026-12-08T16:23:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Peterson: Why this could be the last boring Fed meeting",
+   "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "summary": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+   "published": "2026-12-08T16:05:05Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+   "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+   "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+   "published": "2026-12-08T15:59:24Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+   "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+   "summary": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
+   "published": "2026-12-08T15:48:09Z",
+   "source": "NPR"
+  },
+  {
+   "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+   "url": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+   "summary": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+   "published": "2026-12-08T15:32:12Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Iran Will Soon Be Unable to Sell Any Oil Because of Blockade, U.S. Officials Say",
+   "url": "https://www.wsj.com/world/middle-east/iran-will-soon-be-unable-to-sell-any-oil-because-of-blockade-u-s-officials-say-068b6884?mod=rss_worldnews",
+   "summary": "Trump administration officials predict Tehran will be forced to negotiate an end to its nuclear ambitions or risk collapse.",
+   "published": "2026-12-08T15:30:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field",
+   "url": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
+   "summary": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and explains what it means for the presidential field.",
+   "published": "2026-12-08T15:28:21Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "A German State Has a Far-Right Government for the First Time Since World War II",
+   "url": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
+   "summary": "Lawmakers in Saxony-Anhalt voted to make Alternative for Germany politician, Ulrich Siegmund, head of the government.",
+   "published": "2026-12-08T15:28:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
+   "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+   "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+   "published": "2026-12-08T15:16:32Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+   "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+   "summary": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
+   "published": "2026-12-08T14:48:19Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
+   "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=rss_worldnews",
+   "summary": "Oil prices rebounded—with Brent crude climbing back above $90 a barrel—as traders weighed continued threats to energy shipments from the Middle East against expectations of a growing global supply surplus.",
+   "published": "2026-12-08T14:12:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount",
+   "url": "https://www.wsj.com/world/middle-east/qatar-blames-iran-for-lng-tanker-attack-as-gulf-shipping-risks-mount-1369036b?mod=rss_worldnews",
+   "summary": "Qatar called the incident a serious escalation as persistent attacks on commercial vessels in the Persian Gulf put the region’s export recovery at risk.",
+   "published": "2026-12-08T14:05:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+   "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+   "published": "2026-12-08T13:59:29Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+   "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+   "published": "2026-12-08T13:58:43Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
+   "url": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
+   "summary": "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.",
+   "published": "2026-12-08T13:52:31Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "A far-right party will lead a German state for the first time since the Nazi era",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+   "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
+   "published": "2026-12-08T12:29:28Z",
+   "source": "NPR"
+  },
+  {
+   "title": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+   "url": "https://www.today.com/video/2-teens-face-upgraded-murder-charges-for-deadly-subway-attack-274848325917",
+   "summary": "Two teens involved in the beating death of New York City chef and Chinese immigrant “Jacky” Jie Cai Liang on a subway, are facing second-degree murder charges. If convicted, the 13-year-old suspect may only face a maximum sentence of 18 months because he didn’t turn 13 until a few days after the…",
+   "published": "2026-12-08T12:27:40Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "WATCH: Mister Mmmmm the horse goes viral after big win",
+   "url": "https://abcnews.com/video/138748055/",
+   "summary": "An 8-year-old thoroughbred racehorse is going viral for his name after winning a four-horse race at Churchill Downs in late November at 16-1 odds.",
+   "published": "2026-12-08T12:24:33Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "SCOTUS weighs voter registration case. And, Trump to use TikTok settlement for arch",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158048/up-first-newsltter-tiktok-trump-arch-scotus-nvra-kennedy-center-honors",
+   "summary": "The Supreme Court will hear a case focused on two provisions of Arizona's voting law. And, the White House said Trump's arch is expected to be funded with $300 million from a TikTok settlement.",
+   "published": "2026-12-08T11:57:52Z",
+   "source": "NPR"
+  },
+  {
+   "title": "China’s Industrial Spending Is Stoking a Costly ‘Arms Race’ for Everyone",
+   "url": "https://www.wsj.com/world/china/chinas-industrial-spending-is-stoking-a-costly-arms-race-for-everyone-410ac546?mod=rss_worldnews",
+   "summary": "Plus, Taiwan is betting on a high-tech swarm of weapons to thwart a Chinese invasion and Beijing’s manufacturing drive is stoking trade tensions.",
+   "published": "2026-12-08T11:55:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+   "summary": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democrats call it illegal. The arch is currently blocked by courts.",
+   "published": "2026-12-08T11:52:40Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+   "summary": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come January.",
+   "published": "2026-12-08T11:52:35Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Far right takes power in a German state for first time since World War II",
+   "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
+   "summary": "A far-right politician will lead a German state for the first time since World War II after he was voted in by lawmakers in Saxony-Anhalt on Tuesday.",
+   "published": "2026-12-08T10:57:59Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Supreme Court wrestles with Arizona law targeting alleged noncitizen voters",
+   "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-weighs-proof-citizenship-register-vote-arizona-rcna610229",
+   "summary": "This year’s elections may be over, but legal fights over voting rules continue at the Supreme Court on Tuesday as the justices tackle two restrictions imposed by Republicans in Arizona.",
+   "published": "2026-12-08T10:00:41Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "North Koreans told to use app to donate for warships",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+   "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+   "published": "2026-12-08T04:19:33Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "WATCH: Veterans gather in Hawaii to mark 85 years since Pearl Harbor attack",
+   "url": "https://abcnews.com/video/138741284/",
+   "summary": "World War II veterans and Rosie the Riveters aged 97 to 105 reflect on the day - and what they hope will always be remembered. Martha Raddatz reports.",
+   "published": "2026-12-08T02:05:16Z",
+   "source": "ABC News"
   },
   {
    "title": "See the long-awaited first images from NASA’s Nancy Grace Roman Space Telescope",
@@ -355,160 +509,6 @@
    "source": "NBC News"
   },
   {
-   "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-   "summary": "Raising rates might be the easiest decision the Fed will have to make for a while.",
-   "published": "2026-12-07T20:42:19Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-   "published": "2026-12-07T20:04:54Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Charges against 17-year-old in subway attack of NYC chef upgraded to murder",
-   "url": "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
-   "summary": "Charges were upgraded Monday against a 17-year-old accused in the fatal subway beating of a New York City chef, and it was revealed in court that a 13-year-old also accused has another open case of attempted murder for a different assault.",
-   "published": "2026-12-07T19:43:23Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "WATCH: Army vet gifted with mortgage-free home thanks to Homes for Our Troops",
-   "url": "https://abcnews.com/video/138730810/",
-   "summary": "Retired Capt. Mark Little received the keys to his new, mortgage-free, specially adapted custom home from the nonprofit organization.",
-   "published": "2026-12-07T19:03:30Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-   "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-   "summary": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
-   "published": "2026-12-07T18:24:16Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Belgian murderer swaps clothes with daughter to escape prison",
-   "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-   "published": "2026-12-07T17:08:23Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Israeli Opposition Leader Gambles on a High-Stakes Vote to Oust Netanyahu",
-   "url": "https://www.wsj.com/world/middle-east/israeli-opposition-leader-gambles-on-a-high-stakes-vote-to-oust-netanyahu-0ea12245?mod=rss_worldnews",
-   "summary": "Gadi Eisenkot has set the clock ticking on a make-or-break parliamentary vote for his minority coalition to take power.",
-   "published": "2026-12-07T16:24:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "White House tapping $300 million TikTok settlement to fund Trump’s arch and other projects",
-   "url": "https://www.nbcnews.com/politics/trump-administration/white-house-tiktok-settlement-trump-arch-rcna613292",
-   "summary": "A White House official confirmed cash from a settlement over TikTok’s alleged violations of children’s privacy is being used for construction of Trump’s arch.",
-   "published": "2026-12-07T16:19:06Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "'The Odyssey' leads Golden Globe nominations",
-   "url": "https://www.nbcnews.com/video/golden-globes-nominations-announced-with-the-odyssey-leading-274777157644",
-   "summary": "The nominations for the 2027 Golden Globes have been announced and \"The Odyssey\" leads with nine nominations. NBC News' Chloe Melas reports on the early frontrunner buzz and who was snubbed.",
-   "published": "2026-12-07T16:18:39Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Tesla and SpaceX call off a merger — at least for now",
-   "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off",
-   "summary": "A merger between the two companies would have consolidated Elon Musk's power over both.",
-   "published": "2026-12-07T15:38:23Z",
-   "source": "NPR"
-  },
-  {
-   "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-   "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-   "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-   "published": "2026-12-07T15:38:13Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-   "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-   "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-   "published": "2026-12-07T15:21:07Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Malaysia deports 1,450 Myanmar nationals, including children, despite safety fears",
-   "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears",
-   "summary": "Malaysia's home ministry said the move aims to address overcrowding in detention centers and reduce costs. The United Nations and rights groups have criticized the decision, citing safety concerns in Myanmar.",
-   "published": "2026-12-07T13:51:42Z",
-   "source": "NPR"
-  },
-  {
-   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-   "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-   "published": "2026-12-07T13:43:25Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-   "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-   "published": "2026-12-07T13:10:26Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
-   "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=rss_worldnews",
-   "summary": "Oil prices pared earlier gains as traders weighed renewed threats to Middle Eastern oil exports against signs of improving global supplies.",
-   "published": "2026-12-07T12:56:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-   "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-   "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
-   "published": "2026-12-07T12:09:08Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-   "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-   "published": "2026-12-07T11:28:46Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Brits Confront a Future Without Their Beloved Guide to Society’s Elite",
-   "url": "https://www.wsj.com/world/uk/brits-confront-a-future-without-their-beloved-guide-to-societys-elite-3d1853cc?mod=rss_worldnews",
-   "summary": "Winston Churchill, social climbers and researchers have relied on the annual “Who’s Who.” Plans to sell it have sent ripples of consternation across the U.K.",
-   "published": "2026-12-07T10:30:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "‘Hunger Games’ leads slow post-holiday box office weekend",
-   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/hunger-games-leads-slow-post-holiday-box-office-weekend-rcna613236",
-   "summary": "North American movie theaters felt a post-holiday slump this weekend.",
-   "published": "2026-12-07T08:19:29Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "A Third of Everything Is Now Made in China. It’s a Huge Problem for Everyone Else.",
-   "url": "https://www.wsj.com/world/china/china-manufacturing-dumping-tariffs-72e9794c?mod=rss_worldnews",
-   "summary": "China’s stranglehold on global manufacturing is squeezing factories around the world. “This is a crucial strategic vulnerability.”",
-   "published": "2026-12-07T02:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "A Wartime Middle East Is Learning the Limits of American Power",
-   "url": "https://www.wsj.com/world/middle-east/a-wartime-middle-east-is-learning-the-limits-of-american-power-f9f4feb5?mod=rss_worldnews",
-   "summary": "The region is building new security architecture without Washington as conflict simmers with no end in sight.",
-   "published": "2026-12-07T00:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
@@ -516,5 +516,5 @@
    "source": "ABC News"
   }
  ],
- "updated": "2026-12-08T04:28:56Z"
+ "updated": "2026-12-08T18:47:13Z"
 }
