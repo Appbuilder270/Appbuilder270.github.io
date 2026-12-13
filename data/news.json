@@ -12,101 +12,360 @@
  ],
  "headlines": [
   {
-   "title": "Jessica Lange visits the house that inspired \"Long Day's Journey Into Night\"",
-   "url": "https://www.cbsnews.com/video/jessica-lange-sunday-morning-long-days-journey-into-night/",
-   "summary": "Jessica Lange takes \"CBS Sunday Morning\" to visit the home that served as the inspiration for the setting of the Eugene O'Neill play \"Long Day's Journey Into Night\" and talks starring in a film adaptation of the tragic piece.",
-   "published": "2026-12-12T14:43:31Z",
+   "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
+   "url": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html",
+   "summary": "The decision was part of a larger confrontation over the future of East Potomac Park, where President Trump wants to build a championship-level course.",
+   "published": "2026-12-13T05:41:53Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
+   "url": "https://www.foxnews.com/outkick-sports/diego-lopes-defeats-charles-oliveira-brutal-first-round-knockout-ufc-335-main-event",
+   "summary": "Diego Lopes knocked out Charles Oliveira in just 58 seconds at UFC 335 in Las Vegas to claim the BMF belt, ending the year with a stunning finish.",
+   "published": "2026-12-13T05:35:03Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil",
+   "url": "https://www.nytimes.com/2026/12/12/nyregion/liang-jiecai-vigil-nyc.html",
+   "summary": "The gathering was one of several across the country organized to memorialize Mr. Liang and to combat anti-Asian hate.",
+   "published": "2026-12-13T05:32:28Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Judge orders D.C. golf course and park to remain open indefinitely",
+   "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+   "summary": "A federal judge on Saturday ordered a historic golf course and public park in Washington, D.C., to remain open indefinitely, further scuttling President Trump's plan to overhaul the area and turn it into a championship-style course.",
+   "published": "2026-12-13T05:25:57Z",
    "source": "CBS News"
   },
   {
-   "title": "Exclusive discounts from CBS Mornings Deals",
-   "url": "https://www.cbsnews.com/video/exclusive-discounts-from-cbs-mornings-deals-189/",
-   "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-   "published": "2026-12-12T14:39:11Z",
+   "title": "Republicans win 2 runoffs in Louisiana in final 2026 House races: AP projects",
+   "url": "https://abcnews.com/Politics/republicans-win-2-runoffs-louisiana-final-2026-house/story?id=138880603",
+   "summary": "The two runoffs were the final outstanding U.S. House races of the midterms.",
+   "published": "2026-12-13T05:14:51Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+   "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+   "summary": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
+   "published": "2026-12-13T05:09:58Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Judge indefinitely blocks Trump’s D.C. golf course renovation",
+   "url": "https://www.nbcnews.com/politics/trump-administration/judge-issues-order-keeping-east-potomac-golf-course-open-indefinitely-rcna614094",
+   "summary": "A federal judge in Washington issued a ruling Saturday night keeping East Potomac Park and its golf courses open indefinitely — putting a damper on President Donald Trump’s plans to swiftly transform it into a championship-style golf course.",
+   "published": "2026-12-13T05:09:58Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+   "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+   "summary": "Democrats will enter the new Congress in January with 260 seats, compared to 175 for Republicans.",
+   "published": "2026-12-13T04:47:00Z",
    "source": "CBS News"
+  },
+  {
+   "title": "Midterms End With Republican Victories in Louisiana House Runoffs",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/12pol-louisiana-5th-district-runoff.html",
+   "summary": "Two state lawmakers, Gabe Firment and Blake Miguez, fought off Democratic challengers in districts that were heavily Republican.",
+   "published": "2026-12-13T04:43:37Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Democrats flipped 49 House seats. Here's the breakdown.",
+   "url": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+   "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
+   "published": "2026-12-13T04:37:06Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "\"48 Hours\" show schedule",
+   "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "published": "2026-12-13T04:36:18Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "L.A. home of The Killers guitarist hit by burglars while wife, baby were inside",
+   "url": "https://www.cbsnews.com/news/brentwood-los-angeles-the-killers-dave-keuning-wife-baby-home-burglary/",
+   "summary": "The L.A. home of The Killers guitarist Dave Keuning was targeted by burglars late Friday night while his wife and infant child were inside.",
+   "published": "2026-12-13T04:31:32Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
+   "url": "https://www.foxnews.com/outkick-sports/south-carolina-tallest-player-alicia-tournebize-dunks-rare-womens-college-basketball-feat",
+   "summary": "Alicia Tournebize, a 6-foot-7 sophomore from France, threw down a two-handed dunk in South Carolina's 116-49 win over Wofford at Colonial Life Arena.",
+   "published": "2026-12-13T04:30:38Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Police say man used a suitcase to conceal missing fiancée's body",
+   "url": "https://www.cbsnews.com/news/laura-costa-luis-akay-nj-woman-vanishes-suitcase-to-conceal-body-48-hours/",
+   "summary": "After Laura Costa, a 22-year-old soldier from New Jersey disappeared during a holiday vacation in Hollywood, her fiancé Luis Akay said she'd gotten mad at him and walked off. Everything changed when police discovered a startling surveillance video that became key to the case.",
+   "published": "2026-12-13T04:20:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Republicans win two House runoffs in Louisiana, NBC News projects",
+   "url": "https://www.nbcnews.com/now/video/republicans-win-two-house-runoffs-in-louisiana-nbc-news-projects-275181637711",
+   "summary": "Republicans Gabe Firment and Blake Miguez are projected to win the Louisiana runoff elections for House seats in the 5th and 6th Congressional Districts, finalizing the balance of power in Congress.",
+   "published": "2026-12-13T04:16:18Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
+   "url": "https://www.foxnews.com/politics/gop-scores-trump-country-victory-remaining-midterm-race-pad-new-house-minority-posture",
+   "summary": "State Rep. Gabe Firment's projected win over state Rep. Pat Moore in Louisiana's 5th Congressional District hands Republicans a late boost ahead of the 2028 election.",
+   "published": "2026-12-13T03:47:35Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "2A champion defeats Dem who used slavery jab against MAGA Republicans in final midterm showdown",
+   "url": "https://www.foxnews.com/politics/2a-champion-defeats-dem-slavery-jab-maga-republicans-final-midterm-showdown",
+   "summary": "State Sen. Blake Miguez defeated Democrat Chauna Banks in Louisiana's 6th Congressional District runoff, boosting Republicans ahead of the House minority in January.",
+   "published": "2026-12-13T03:36:44Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Major domino falls in highly touted QB class as Oklahoma State's Drew Mestemaker officially enters NFL Draft",
+   "url": "https://www.foxnews.com/outkick-sports/major-domino-falls-highly-touted-qb-class-oklahoma-state-drew-mestemaker-officially-enters-nfl-draft",
+   "summary": "Drew Mestemaker is skipping Oklahoma State's Pop-Tarts Bowl against Clemson to enter the 2027 NFL draft, as scouts call him a consensus top-three pick.",
+   "published": "2026-12-13T03:25:34Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "At least 11 dead, more than 1,700 injured in blasts at explosives factory",
+   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+   "published": "2026-12-13T03:20:37Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Vance declares 'era of globalism is over,' challenges CEOs to put American workers first",
+   "url": "https://www.foxnews.com/politics/vance-declares-era-globalism-over-challenges-ceos-put-american-workers-first",
+   "summary": "JD Vance declared the \"era of globalism is over\" at the G20 summit, urging executives to bring manufacturing home and put American workers first.",
+   "published": "2026-12-13T03:12:04Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Falcons elevate Daniel Jones to active roster due to injury to Michael Penix Jr",
+   "url": "https://www.foxnews.com/outkick-sports/falcons-elevate-daniel-jones-active-roster-injury-michael-penix-jr",
+   "summary": "Daniel Jones is now backing up Andy Dalton with the Atlanta Falcons after Michael Penix Jr. landed on injured reserve, and the 29-year-old could see action soon.",
+   "published": "2026-12-13T03:03:52Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman",
+   "url": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+   "summary": "In the wake of a Friday \"targeted attack\" by a gunman, leaders of a Milwaukee mosque praised the 21-year-old volunteer security guard who they said saved lives by sacrificing himself.",
+   "published": "2026-12-13T03:02:46Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Behind Xi’s Purge of Shanghai Boss: Clashes Over AI Policy",
+   "url": "https://www.wsj.com/world/china/behind-xis-purge-of-shanghai-boss-clashes-over-ai-policy-91450d8a?mod=rss_worldnews",
+   "summary": "Investigators looking into the city’s former party chief have questioned AI company executives.",
+   "published": "2026-12-13T03:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
+   "url": "https://www.foxnews.com/us/firefighters-injured-fire-trucks-collide-new-york-city-crash-caught-camera",
+   "summary": "FDNY says 11 firefighters were hurt when two fire trucks collided in a Brooklyn intersection early Friday that was caught on surveillance video.",
+   "published": "2026-12-13T02:58:18Z",
+   "source": "Fox News"
   },
   {
    "title": "This week on \"Sunday Morning\" (Dec. 13)",
    "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
    "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "published": "2026-12-12T14:39:10Z",
+   "published": "2026-12-13T02:36:07Z",
    "source": "CBS News"
   },
   {
-   "title": "Built from Scratch: How apartment-baked brownies grew into a nationwide business",
-   "url": "https://www.foxnews.com/lifestyle/built-scratch-apartment-baked-brownies-grew-nationwide-business",
-   "summary": "Lisa King is sharing the story of Brownie Points and it was created. She started the business in her Ohio apartment kitchen and is now selling over 100 flavors of brownies yearly.",
-   "published": "2026-12-12T14:35:30Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Broadway actress saves dog that fell into Malaysian river",
-   "url": "https://www.cbsnews.com/video/broadway-actress-saves-dog-jonalyn-saxer-malaysian-river/",
-   "summary": "Broadway actress Jonalyn Saxer saw a small dog fighting to survive in a Malaysian river and immediately leapt into action, jumping into the waterway to rescue the pup. Both are now doing well.",
-   "published": "2026-12-12T14:31:51Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Anthropic's Amodei: I don't want to train Claude to take away your agency",
-   "url": "https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/",
-   "summary": "Anthropic CEO Dario Amodei spoke about the responsibility of tech giants to slow or stop AI before a model becomes too dangerous, and how much power society should eventually hand over to AI.",
-   "published": "2026-12-12T14:26:55Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Senate passes House bill to avoid government shutdown",
-   "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/",
-   "summary": "The Senate approved a House-passed measure late Friday to keep the government funded, eliminating the threat of a shutdown hours ahead of the midnight deadline.",
-   "published": "2026-12-12T14:25:15Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Dario Amodei: \"I don't think we should train Claude to take away people's agency\"",
-   "url": "https://www.cbsnews.com/video/dario-amodei-claude-training-anthropic-artificial-intelligence/",
-   "summary": "Anthropic CEO Dario Amodei says he asks Claude for advice on company decisions, but he doesn't think it should be trained to take away people's agency. Watch the interview Sunday on 60 Minutes.",
-   "published": "2026-12-12T14:23:34Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-   "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-   "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-   "published": "2026-12-12T14:21:38Z",
+   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+   "published": "2026-12-13T02:09:38Z",
    "source": "BBC World"
   },
   {
-   "title": "At least 11 dead, more than 1,600 injured in explosives factory blast",
-   "url": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
-   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
-   "published": "2026-12-12T14:20:39Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Jeffries calls to 'protect women's sports' in NCAA bill, despite past votes against trans athlete restriction",
-   "url": "https://www.foxnews.com/outkick-sports/jeffries-calls-protect-womens-sports-ncaa-bill-despite-past-votes-against-trans-athlete-restriction",
-   "summary": "House Democrat Leader Hakeem Jeffries urged Congress to protect women's sports Friday, a day after helping block the Protect College Sports Act.",
-   "published": "2026-12-12T14:15:58Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-   "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
-   "summary": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
-   "published": "2026-12-12T14:07:16Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "1 dead, 1 injured in 'targeted attack' on Milwaukee Islamic center: Police",
-   "url": "https://abcnews.com/US/1-dead-1-injured-shooting-islamic-center-milwaukee/story?id=138857329",
-   "summary": "The shooting occurred at the Milwaukee Islamic Dawah Center on Friday.",
-   "published": "2026-12-12T14:07:02Z",
+   "title": "Ohio State's Jeremiah Smith is the fifth true wide receiver to win the Heisman Trophy",
+   "url": "https://abcnews.com/Sports/wireStory/ohio-state-receiver-jeremiah-smith-prohibitive-favorite-win-138871876",
+   "summary": "Jeremiah Smith won the Heisman Trophy as college football’s top player, a coronation of the Ohio State wide receiver’s season that is also expected to make him one of the top picks in the NFL draft next year",
+   "published": "2026-12-13T01:09:22Z",
    "source": "ABC News"
   },
   {
-   "title": "Senate passes funding bill to avert shutdown, sending measure to Trump",
-   "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
-   "summary": "The Senate on Friday night passed a stopgap government funding bill ahead of a midnight deadline to keep the government open through March 19.",
-   "published": "2026-12-12T14:06:07Z",
+   "title": "Community honors volunteer security guard killed in attack at Islamic center",
+   "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098",
+   "summary": "The family of the man killed Friday during a shooting at a Milwaukee Islamic center and the city's Muslim community came together to honor Dawud Alston's sacrifice.",
+   "published": "2026-12-13T00:24:14Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Vance pitches populism as ‘economic patriotism’ to business leaders at G20 summit",
+   "url": "https://www.nbcnews.com/politics/jd-vance/vance-pitches-populism-economic-patriotism-business-leaders-g20-summit-rcna614252",
+   "summary": "Vice President JD Vance urged business leaders to do more to uplift working-class people during a G20 roundtable on Saturday, digging deeper into populist rhetoric he’s revived as speculation grows over a 2028 presidential bid.",
+   "published": "2026-12-13T00:18:46Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Volunteer security guard hailed as hero after deadly mosque attack",
+   "url": "https://www.nbcnews.com/nightly-news/video/volunteer-security-guard-hailed-as-hero-after-deadly-mosque-attack-275176517708",
+   "summary": "A volunteer security guard is being hailed as a hero after he helped stop the gunman from Friday’s deadly shooting at a mosque in Milwaukee. NBC News’ Maggie Vespa reports.",
+   "published": "2026-12-13T00:13:42Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+   "published": "2026-12-13T00:13:23Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "These Two Women Are Driving Europe’s Rightward Shift",
+   "url": "https://www.wsj.com/world/europe/these-two-women-are-driving-europes-rightward-shift-da052af5?mod=rss_worldnews",
+   "summary": "Giorgia Meloni and Marine Le Pen have long had a tense relationship. A rapprochement between the two could shape Europe’s political future.",
+   "published": "2026-12-13T00:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Thousands march for chef who died after Brooklyn subway beating",
+   "url": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275176005832",
+   "summary": "Thousands marched in cities across the nation on Saturday to remember Jacky Liang, a 42-year-old chef who died after he was beaten at a Brooklyn subway station, and to call for safer public spaces. NBC News’ Valerie Castro reports.",
+   "published": "2026-12-12T23:45:11Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "At least 11 dead and 1,700 injured in massive blasts at Serbian explosives factory",
+   "url": "https://www.nbcnews.com/nightly-news/video/at-least-11-dead-and-1-700-injured-in-massive-blasts-at-serbian-explosives-factory-275176005819",
+   "summary": "A series of powerful blasts at an explosives factory in Serbia early on Saturday killed at least 11 people and injured more than 1,700, ripping through houses and forcing evacuations, officials said. It was not immediately clear what caused the explosions. NBC News’ Hala Gorani reports.",
+   "published": "2026-12-12T23:38:58Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "500 applications and no luck: A top student's battle to find a job in China",
+   "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+   "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
+   "published": "2026-12-12T22:59:55Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "How poetry can help you when you have a beauty emergency",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+   "summary": "NPR's Felix Contreras speaks with Maggie Smith, co-host of You Could Make This Beautiful from WBUR, a podcast about making life more beautiful through poetry.",
+   "published": "2026-12-12T22:35:43Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+   "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's Senate bid.",
+   "published": "2026-12-12T22:33:45Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Trump signs funding bill to avoid government shutdown",
+   "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "summary": "President Donald Trump signed a stopgap measure to fund many government agencies through mid-March.",
+   "published": "2026-12-12T22:01:53Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
+   "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+   "summary": "The disaster outside Belgrade prompted mass evacuations around the explosives factory, which has contributed to Ukraine’s arsenal.",
+   "published": "2026-12-12T21:07:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Fears Loom Among American Muslims After Mosque Shooting in Milwaukee",
+   "url": "https://www.nytimes.com/2026/12/12/us/muslims-reaction-violence-milwaukee-shooting.html",
+   "summary": "A drumbeat of intimidation and attacks is coinciding with a new era in Muslim American life.",
+   "published": "2026-12-12T20:33:34Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+   "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+   "published": "2026-12-12T20:28:14Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+   "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
+   "published": "2026-12-12T20:20:28Z",
+   "source": "NPR"
+  },
+  {
+   "title": "WATCH: Bringing millennial nostalgia back to life",
+   "url": "https://abcnews.com/video/138873830/",
+   "summary": "Digital content creator Melissa Kristin has used millennial nostalgia viral comedy sketches to rack up millions of views online.",
+   "published": "2026-12-12T20:02:51Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "What We Know About Liang Jiecai’s Fatal Subway Attack",
+   "url": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
+   "summary": "The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.",
+   "published": "2026-12-12T19:49:44Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+   "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss",
+   "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+   "published": "2026-12-12T19:36:43Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Belgium's prime minister resigns after failed budget negotiations",
+   "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "published": "2026-12-12T19:03:04Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+   "url": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+   "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+   "published": "2026-12-12T18:21:24Z",
+   "source": "NPR"
+  },
+  {
+   "title": "ICE Claims Authority to Investigate Its Own Shootings",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+   "summary": "The Homeland Security secretary’s memo comes amid frustrations in the Justice Department and F.B.I. over how to investigate shootings by immigration agents.",
+   "published": "2026-12-12T18:21:12Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+   "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+   "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+   "published": "2026-12-12T18:00:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+   "summary": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+   "published": "2026-12-12T17:59:34Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "WATCH: A sweet mall encounter between 2 strangers goes viral",
+   "url": "https://abcnews.com/video/138870017/",
+   "summary": "ABC News' Will Ganss shares how a chance encounter led a young girl to learn a powerful message about beauty.",
+   "published": "2026-12-12T17:05:50Z",
    "source": "ABC News"
   },
   {
@@ -117,20 +376,6 @@
    "source": "NPR"
   },
   {
-   "title": "Joy Behar goes to bat for Vance as ‘The View’ co-hosts debate whether VP is ‘likable’",
-   "url": "https://www.foxnews.com/media/joy-behar-goes-bat-vance-view-co-hosts-debate-whether-vp-likable",
-   "summary": "Joy Behar defended JD Vance as \"likable\" on \"The View,\" recalling her backstage chat with the vice president as co-hosts call him a political chameleon.",
-   "published": "2026-12-12T14:01:49Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Chad Gable personifies what the WWE intercontinental title is about as second reign starts at Wrestlepalooza",
-   "url": "https://www.foxnews.com/outkick-sports/chad-gable-personifies-what-wwe-intercontinental-title-is-about-second-reign-starts-wrestlepalooza",
-   "summary": "Chad Gable made Ethan Page tap out at Wrestlepalooza to win the WWE Intercontinental Championship for a second time after battling through a busted nose.",
-   "published": "2026-12-12T13:56:55Z",
-   "source": "Fox News"
-  },
-  {
    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
@@ -138,52 +383,10 @@
    "source": "BBC World"
   },
   {
-   "title": "AOC hasn’t quit the presidential race, she’s just found a smarter way to run in it",
-   "url": "https://www.foxnews.com/opinion/aoc-hasnt-quit-presidential-race-shes-just-found-smarter-way-run-it",
-   "summary": "Alexandria Ocasio-Cortez's 2028 Senate bid may be a stealth bid for the presidency, with a platform to talk affordability and the economy without running.",
-   "published": "2026-12-12T13:50:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "MLB great Bartolo Colón teases comeback if the league's lockout comes to an end immediately",
-   "url": "https://www.foxnews.com/outkick-sports/mlb-great-bartolo-colon-teases-comeback-if-leagues-lockout-comes-to-end-immediately",
-   "summary": "Bartolo Colón says he'll consider a comeback if Major League Baseball and the MLBPA end the lockout, and the 53-year-old looked sharp in a new video.",
-   "published": "2026-12-12T13:46:37Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "AOC pushes back on Trump’s National Guard approach in wake of deadly NYC subway attack: ‘Challenging dynamic’",
-   "url": "https://www.foxnews.com/politics/aoc-pushes-back-trumps-national-guard-approach-wake-deadly-nyc-subway-attack-challenging-dynamic",
-   "summary": "Alexandria Ocasio-Cortez says local police, not the National Guard, should handle NYC crime after the subway murder of Brooklyn chef Jacky Jie Cai Liang.",
-   "published": "2026-12-12T13:44:13Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Kevin Owens' WWE world title drought lingers on after tough loss to Sami Zayn at Wrestlepalooza",
-   "url": "https://www.foxnews.com/outkick-sports/kevin-owens-wwe-world-title-drought-lingers-tough-loss-sami-zayn-wrestlepalooza",
-   "summary": "Kevin Owens' near-10-year championship drought continued at Wrestlepalooza in Perth, Australia, as Johnny Gargano's ringside presence proved costly.",
-   "published": "2026-12-12T13:40:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Blasts at Serbian Arms Plant Kill 11, Injure More Than 1,600",
-   "url": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
-   "summary": "The disaster outside Belgrade prompted mass evacuations around the explosives factory, which has contributed to Ukraine’s arsenal.",
-   "published": "2026-12-12T13:37:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
    "url": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
    "summary": "The S&P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
    "published": "2026-12-12T13:35:11Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-   "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-   "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-   "published": "2026-12-12T13:01:01Z",
    "source": "CNBC"
   },
   {
@@ -215,13 +418,6 @@
    "source": "NPR"
   },
   {
-   "title": "What to Know About the Attack on a Milwaukee Mosque",
-   "url": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
-   "summary": "One person was killed in the shooting, which the police said targeted Muslims. There has been a string of recent attacks and threats against Islamic institutions in America.",
-   "published": "2026-12-12T12:13:46Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Vance Warns of ‘Revolution’ if GOP Rejects Populism",
    "url": "https://www.wsj.com/articles/vance-warns-of-revolution-if-gop-rejects-populism-07e37327?mod=rss_worldnews",
    "summary": "Plus, the bitter battle over Nick Reiner’s $1.5 million trust fund, and a make-or-break winter for Vail Resorts.",
@@ -229,18 +425,18 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Data centers are eyesores. Better design could help more than just their looks",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
-   "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
-   "published": "2026-12-12T12:00:00Z",
-   "source": "NPR"
+   "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+   "published": "2026-12-12T12:00:01Z",
+   "source": "CNBC"
   },
   {
-   "title": "Federal prosecutors seek life sentence for Luigi Mangione",
-   "url": "https://www.nbcnews.com/news/us-news/federal-prosecutors-life-sentence-luigi-mangione-unitedhealthcare-rcna614190",
-   "summary": "Federal prosecutors are urging a judge to sentence Luigi Mangione to life in prison over the killing of UnitedHealthcare CEO Brian Thompson.",
-   "published": "2026-12-12T11:38:17Z",
-   "source": "NBC News"
+   "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+   "published": "2026-12-12T12:00:01Z",
+   "source": "CNBC"
   },
   {
    "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
@@ -250,20 +446,6 @@
    "source": "BBC World"
   },
   {
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-   "published": "2026-12-12T11:14:55Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-   "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
-   "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
-   "published": "2026-12-12T11:05:01Z",
-   "source": "CNBC"
-  },
-  {
    "title": "News Quiz for Dec. 12, 2026",
    "url": "https://www.wsj.com/us-news/news-quiz-for-dec-12-2026-b8ed08e0?mod=rss_worldnews",
    "summary": "Test your knowledge of the week’s events with The Wall Street Journal News Quiz.",
@@ -271,87 +453,10 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "2028 elections take shape, and a potential breakthrough in treating long Covid: The news quiz",
-   "url": "https://www.nbcnews.com/news/news-quiz/2028-election-long-covid-news-quiz-rcna613931",
-   "summary": "A lunch order sparks etiquette discussions, a former president receives an apology, and Israel holds a crucial vote.",
-   "published": "2026-12-12T10:15:00Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Trump Expands Use of Political Appointees Across Federal Government",
-   "url": "https://www.nytimes.com/2026/12/12/us/politics/trump-political-appointees-federal-government.html",
-   "summary": "In his second term, President Trump has placed more allies who do not need Senate confirmation in key agencies, helping drive his agenda as the civilian work force has shrunk.",
-   "published": "2026-12-12T10:00:26Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-   "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-   "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
-   "published": "2026-12-12T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-   "url": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-   "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated profession, women are among the early adopters.",
-   "published": "2026-12-12T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "At least 7 dead and more than 1,300 injured in blasts at Serbian explosives factory",
-   "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-   "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,300, damaged houses and forced evacuations.",
-   "published": "2026-12-12T09:18:01Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-   "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-   "published": "2026-12-12T07:42:08Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-   "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-   "published": "2026-12-12T06:02:14Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
-   "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-   "summary": "Former Prime Minister Benjamin Netanyahu has been Israel’s great survivor, with an unmatched record of political comebacks. Does his ouster this week spell the end?",
-   "published": "2026-12-12T05:55:30Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-   "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
-   "summary": "Alejandro Betancourt, a billionaire, made his wealth working with Venezuela’s government — and then conspired against it. Now his deal gives the U.S. access to Venezuela’s riches.",
-   "published": "2026-12-12T03:58:55Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Senate passes funding bill to avert US government shutdown",
-   "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-   "published": "2026-12-12T03:54:14Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
-   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
-   "summary": "Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.",
-   "published": "2026-12-12T03:53:41Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "What We Know About the Suspect in the Mosque Shooting",
-   "url": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html",
-   "summary": "The 19-year-old from Edgerton, a small Wisconsin town, is said to have worn tactical gear adorned with a swastika during the attack, which shocked those who knew him.",
-   "published": "2026-12-12T03:50:51Z",
+   "title": "Abortion Rights Supporters See Fresh Opportunities After Midterms",
+   "url": "https://www.nytimes.com/2026/12/12/us/politics/abortion-rights-midterm-results.html",
+   "summary": "Democratic victories across the country have emboldened abortion rights advocates who hope to curb restrictions and enact more robust protections.",
+   "published": "2026-12-12T10:01:26Z",
    "source": "New York Times"
   },
   {
@@ -383,76 +488,6 @@
    "source": "ABC News"
   },
   {
-   "title": "Senate passes funding bill to avoid government shutdown",
-   "url": "https://www.nbcnews.com/now/video/senate-passes-funding-bill-to-avoid-government-shutdown-275151941735",
-   "summary": "The Senate gave final passage to a short-term funding bill just in time to avert a government shutdown. NBC News' Sahil Kapur has more on what the bill means and what happens next.",
-   "published": "2026-12-12T02:13:55Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-   "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "summary": "The government funding bill will extend funding at current levels through March 2027.",
-   "published": "2026-12-12T02:05:02Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Employees at several large companies shut out from 401(k) access amid provider outage",
-   "url": "https://abcnews.com/US/employees-large-companies-shut-401k-access-amid-provider/story?id=138855185",
-   "summary": "Employees at several large companies have been shut out from 401(k) access amid an outage at Principal Financial Group.",
-   "published": "2026-12-12T01:38:54Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Indian Prime Minister’s Feted Canada Trip Represents a Dizzying Diplomatic Reset",
-   "url": "https://www.wsj.com/world/americas/indian-prime-ministers-feted-canada-trip-represents-a-dizzying-diplomatic-reset-a5bee5f5?mod=rss_worldnews",
-   "summary": "Narendra Modi’s visit comes after years of bad blood between the two countries, as Ottawa adopts a “principled and pragmatic” foreign policy.",
-   "published": "2026-12-12T00:52:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "One killed, another injured in targeted attack on Milwaukee’s Islamic Da’wa Center",
-   "url": "https://www.nbcnews.com/nightly-news/video/one-killed-another-injured-in-targeted-attack-on-milwaukee-s-islamic-da-wa-center-275143237858",
-   "summary": "One person was killed and another was injured in a targeted attack on a mosque in Milwaukee. The 19-year-old gunman was shot and killed by an armed individual. NBC News' Maggie Vespa reports.",
-   "published": "2026-12-11T23:58:07Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Here’s How the United States Is Ruling Venezuela",
-   "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-government-us-trump.html",
-   "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
-   "published": "2026-12-11T23:54:12Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "WATCH: Tips for keeping your home germ-free this winter",
-   "url": "https://abcnews.com/video/138860155/",
-   "summary": "ABC News contributor and pediatrician at Stanford Children's Health Dr. Alok Patel has more on the flu and a new study about food coloring and its impact on your heart.",
-   "published": "2026-12-11T23:22:19Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Video shows the moments gunshots are heard from inside Milwaukee Islamic center",
-   "url": "https://www.nbcnews.com/video/video-shows-the-moments-gunshots-are-heard-from-inside-milwaukee-islamic-center-275140165898",
-   "summary": "New video shows the moments gunshots were heard from those inside Milwaukee’s Islamic Da’wa Center during a shooting that killed one person and injured another. NBC News' Tom Winter has details on what is known about the alleged shooter.",
-   "published": "2026-12-11T23:03:07Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "What we know about the Milwaukee Islamic center shooting",
-   "url": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
-   "summary": "At least two people — including the suspected shooter — are dead after a shooting at the Islamic Da'wa Center in Milwaukee, Wisc., according to local law enforcement.",
-   "published": "2026-12-11T22:58:23Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
-   "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
-   "summary": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
-   "published": "2026-12-11T22:44:54Z",
-   "source": "New York Times"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
@@ -467,45 +502,10 @@
    "source": "CNBC"
   },
   {
-   "title": "Witness saw cop cars 'fly by' to respond to Milwaukee Islamic Center shooting",
-   "url": "https://www.nbcnews.com/video/witness-saw-cop-cars-fly-by-to-respond-to-milwaukee-islamic-center-shooting-275136069907",
-   "summary": "A man shares how he saw police cars \"fly by\" as they responded to the shooting at the Islamic Da’wa Center in Milwaukee.",
-   "published": "2026-12-11T21:30:56Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
-   "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-   "summary": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
-   "published": "2026-12-11T21:20:43Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Man who was inside Milwaukee Islamic Da’wa Center describes hearing gunshots",
-   "url": "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986",
-   "summary": "A man who was inside the Islamic Da’wa Center to pray describes the moment he heard gunshots and what he was after the shooting.",
-   "published": "2026-12-11T21:12:53Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Trump to Hold Up Saudi Nuclear Deal Over Israel Normalization",
    "url": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_worldnews",
    "summary": "The U.S. won’t finalize the multibillion-dollar agreement for civil nuclear technology unless Riyadh joins the Abraham Accords, according to a senior U.S. official.",
    "published": "2026-12-11T20:49:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "WATCH: Disney teases 'Frozen 3,' 'Zootopia 3' and 1st look at 'Hexed'",
-   "url": "https://abcnews.com/video/138856930/",
-   "summary": "Will Ganss shares the buzziest stories of the day in \"GMA\" Pop News.",
-   "published": "2026-12-11T20:23:13Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Netanyahu Confronts a Perilous Legal and Political Path as He Leaves Top Office",
-   "url": "https://www.wsj.com/world/middle-east/netanyahu-confronts-a-perilous-legal-and-political-path-as-he-leaves-top-office-2081b758?mod=rss_worldnews",
-   "summary": "A probe into the Oct. 7 attack, corruption trials and an international warrant loom as the former Israeli prime minister becomes opposition leader.",
-   "published": "2026-12-11T17:00:00Z",
    "source": "Wall Street Journal"
   },
   {
@@ -516,5 +516,5 @@
    "source": "NBC News"
   }
  ],
- "updated": "2026-12-12T14:55:14Z"
+ "updated": "2026-12-13T05:59:57Z"
 }
