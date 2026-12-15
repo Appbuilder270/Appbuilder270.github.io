@@ -12,424 +12,487 @@
  ],
  "headlines": [
   {
-   "title": "8 million in Florida on tornado watch as sprawling storm surges across the Eastern US",
-   "url": "https://abcnews.com/US/8-million-florida-tornado-watch-sprawling-storm-surges/story?id=138902929",
-   "summary": "8 million Floridians are on tornado watch as a flood threat is in place in parts of the east coast Monday morning.",
-   "published": "2026-12-14T14:27:14Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Apple's newest AirPods drop to $89 in rare Christmas sale",
-   "url": "https://www.foxnews.com/deals/apple-airpods-5-amazon-deal",
-   "summary": "Apple AirPods 5 drop to $89 in 31% off Amazon deal, with improved Active Noise Cancellation, Adaptive Audio and a water-resistant design.",
-   "published": "2026-12-14T14:23:00Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-   "url": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "published": "2026-12-14T14:22:32Z",
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "url": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "summary": "Apple is starting to ship Mac minis from its Houston factory, after brining some production of the computers to the U.S. early this year.",
+   "published": "2026-12-15T12:00:01Z",
    "source": "CNBC"
   },
   {
-   "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-   "url": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-   "summary": "The Justice Department is slated to be at Lisa Cook’s hearing Monday. But it isn’t pursuing a case against her.",
-   "published": "2026-12-14T14:21:00Z",
+   "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+   "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+   "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+   "published": "2026-12-15T11:56:54Z",
    "source": "CNBC"
   },
   {
-   "title": "ASRA NOMANI: Anatomy of an anti-Israel 'student protest' where radical grownups pulled the strings",
-   "url": "https://www.foxnews.com/us/asra-nomani-anatomy-anti-israel-student-protest-where-radical-grownups-pulled-strings",
-   "summary": "Berkeley High School adviser Amanda Marini sued state regulators, alleging retaliation after she refused to censor student journalists over a photo.",
-   "published": "2026-12-14T14:18:58Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "How did Ecuador become a cocaine superhighway if it produces almost none of the drug?",
-   "url": "https://www.cbsnews.com/video/how-did-ecuador-become-a-cocaine-superhighway-if-it-produces-almost-none-of-the-drug/",
-   "summary": "CBS News' Matt Gutman traveled to Ecuador to understand how cocaine production in neighboring countries has more than quadrupled in the last decade and impacted its ports.",
-   "published": "2026-12-14T14:17:13Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Best debt relief companies, plus advice borrowers need to know now",
-   "url": "https://www.cbsnews.com/news/best-debt-relief-companies-plus-advice-borrowers-need-to-know-now/",
-   "summary": "These debt relief companies could help you cut your debt, but there are some things to know before signing up.",
-   "published": "2026-12-14T14:16:28Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Russian confirms Ukraine ceasefire over Christmas, New Year holidays",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/",
-   "summary": "Russia declared a holiday ceasefire Monday, which Ukraine looks set to accept as President Trump pushes to end the conflict.",
-   "published": "2026-12-14T14:15:29Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-   "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "summary": "JPMorgan global M&A chief Charlie Bouckaert says AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in.",
-   "published": "2026-12-14T14:15:01Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-   "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-   "published": "2026-12-14T14:14:09Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
-   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
-   "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
-   "published": "2026-12-14T14:11:36Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Philadelphia medic fatally shot after going to wrong house, family says",
-   "url": "https://abcnews.com/US/philadelphia-medic-fatally-shot-after-wrong-house-montgomery/story?id=138904145",
-   "summary": "The victim's family says 39-year-old Rich Thomas , who worked for the Philadelphia Fire Department, went to the wrong house after coming home from a party.",
-   "published": "2026-12-14T14:08:09Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "\"60 Minutes\" pressed Anthropic's Dario Amodei about AI killing all humans. An expert reacts.",
-   "url": "https://www.cbsnews.com/video/60-minutes-pressed-anthropics-dario-amodei-about-ai-killing-all-humans-an-expert-reacts/",
-   "summary": "Anthropic CEO Dario Amodei is weighing in on the threat that humans could face as AI grows stronger. Massachusetts Institute of Technology professor and physicist Max Tegmark joins with his take on Amodei's remarks on \"60 Minutes.\"",
-   "published": "2026-12-14T14:06:20Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Former ESPN star Kiana Tom weighs comeback 25 years after network gutlessly pulled the plug on 'Flex Appeal'",
-   "url": "https://www.foxnews.com/outkick-sports/former-espn-star-kiana-tom-weighs-comeback-25-years-after-network-gutlessly-pulled-plug-flex-appeal",
-   "summary": "Kiana Tom tells Screencaps, America's Best Daily Column, she's eyeing a digital comeback at 61 after her clips hit 7 million views in 30 days.",
-   "published": "2026-12-14T14:04:20Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-   "url": "https://www.foxnews.com/world/eisenkots-cabinet-approves-oct-7-investigation-3-years-after-terrorist-attack",
-   "summary": "Israel's cabinet unanimously approved a state commission of inquiry into Oct. 7 Hamas attack, examining intelligence failures and Qatari funds to Hamas.",
-   "published": "2026-12-14T14:04:03Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Meta and Microsoft hit with Instagram, Facebook, Azure outages",
-   "url": "https://www.cbsnews.com/news/meta-microsoft-365-azure-outages-instagram-facebook/",
-   "summary": "Microsoft users are reporting problems accessing Azure and other 365 apps, while another outage affected Meta's Instagram and Facebook platforms.",
-   "published": "2026-12-14T14:01:24Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "EXCLUSIVE: California doctor who fled to Spain with secret passport extradited to US, DOJ says",
-   "url": "https://www.foxnews.com/us/california-doctor-fled-spain-secret-passport-extradited-us-doj",
-   "summary": "Fugitive Dr. Lilit Baltaian was extradited from Spain to the United States over a $1.5 million Medicare home health care fraud scheme in Los Angeles.",
-   "published": "2026-12-14T14:00:54Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "In 1776, American riflemen saw New York burn and began their long journey to freedom",
-   "url": "https://www.foxnews.com/opinion/1776-american-riflemen-saw-new-york-burn-began-long-journey-freedom",
-   "summary": "American riflemen imprisoned aboard the British ship Pearl watched flames engulf New York City in 1776, before their release at Elizabethtown Point.",
-   "published": "2026-12-14T14:00:42Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Eye Opener: Massive storms on East Coast",
-   "url": "https://www.cbsnews.com/video/eye-opener-massive-storms-on-east-coast/",
-   "summary": "Massive storms are bringing wind and rain to the East Coast. All that and all that matters in today's Eye Opener.",
-   "published": "2026-12-14T13:56:01Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nithya Raman sworn in as Los Angeles mayor",
-   "url": "https://www.cbsnews.com/news/nithya-raman-sworn-in-los-angeles-mayor/",
-   "summary": "Raman is set to become LA's 44th mayor after defeating the incumbent Karen Bass in November.",
-   "published": "2026-12-14T13:54:41Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Family of skier killed in avalanche claims guides ignored warnings",
-   "url": "https://www.cbsnews.com/news/skier-killed-california-avalanche-family-lawsuit/",
-   "summary": "The avalanche near Donner Summit was the nation's deadliest in nearly half a century.",
-   "published": "2026-12-14T13:54:14Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-   "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-   "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-   "published": "2026-12-14T13:51:08Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
-   "url": "https://www.cnbc.com/2026/12/14/apple-to-gain-as-resilient-iphone-demand-overcomes-sluggish-smartphone-sales.html",
-   "summary": "Apple will benefit even as the wider market for smartphone sales shows signs of slowing down in 2027, according to Citigroup.",
-   "published": "2026-12-14T13:49:49Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Country music star Avery Anna opens up about the role of Christian faith in her life and music",
-   "url": "https://www.foxnews.com/outkick-culture/country-music-star-avery-anna-opens-up-role-christian-faith-life-music",
-   "summary": "Avery Anna, one of country music's fastest rising stars at just 22, opens up about how her Christian faith is the foundation of her booming career.",
-   "published": "2026-12-14T13:42:03Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
-   "url": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
-   "summary": "President Donald Trump hosts world leaders including Chinese President Xi Jinping at the G20 summit in Florida this week. Give us your thoughts about the G20's impact on trade, tariffs and global tensions.",
-   "published": "2026-12-14T13:28:07Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-   "url": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605",
-   "summary": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia scandal, and Russian President Vladimir Putin who will join via video…",
-   "published": "2026-12-14T13:14:18Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-   "url": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-   "summary": "Goldman Sachs found hedge funds mainly adopt generative AI for efficiency. About half of managers surveyed in November used it to broaden research coverage.",
-   "published": "2026-12-14T13:14:07Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Earthquake in Northwest China Leaves More Than 60 Dead",
-   "url": "https://www.today.com/video/earthquake-in-northwest-china-leaves-more-than-60-dead-275221573652",
-   "summary": "A devastating earthquake struck Northwestern China leaving more than 60 people reported dead and more than 100 injured. Chinese state media says dozens more are needed to be freed from the rubble with search and rescue operations ongoing in freezing conditions. NBC’s Janis Mackey Frayer reports for…",
-   "published": "2026-12-14T13:08:31Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-   "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-   "summary": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-   "published": "2026-12-14T13:08:19Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump to host leaders, including Xi Jinping, for G20 summit at his Florida resort",
-   "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178",
-   "summary": "This marks Trump's first G20 summit of his second presidency.",
-   "published": "2026-12-14T12:47:43Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
-   "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
-   "published": "2026-12-14T12:42:40Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Xi Warns Europe Not to Try to Cut China Out",
-   "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-   "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-   "published": "2026-12-14T12:40:46Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
-   "summary": "Sunday's attacks come days after Colombian President Abelardo de la Espriella said his helicopter was targeted in a drone strike last week.",
-   "published": "2026-12-14T12:38:03Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-   "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-   "published": "2026-12-14T12:36:25Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "WATCH: Teen students build prosthetic limbs for athletes",
-   "url": "https://abcnews.com/video/138900407/",
-   "summary": "A group of high school students from across the U.S. worked together to give an amazing gift to athletes at the Amputee Football World Cup.",
-   "published": "2026-12-14T12:28:52Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
-   "url": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
-   "summary": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
-   "published": "2026-12-14T12:02:02Z",
-   "source": "NPR"
-  },
-  {
-   "title": "WATCH: Town's entire police force resigns amid traffic stop backlash",
-   "url": "https://abcnews.com/video/138900580/",
-   "summary": "The entire police department in Howe, Oklahoma, resigned after the police chief stepped down amid intense scrutiny over a viral traffic stop.",
-   "published": "2026-12-14T11:41:28Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
-   "url": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
-   "summary": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit Monday, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
-   "published": "2026-12-14T11:23:53Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "NFL Week 14 featured the season’s wildest touchdown and another Broncos comeback",
-   "url": "https://www.nbcnews.com/sports/nfl/nfl-week-14-featured-seasons-wildest-touchdown-another-broncos-comebac-rcna614437",
-   "summary": "Fourteen weeks into the NFL season, the first team has punched its playoff ticket.",
-   "published": "2026-12-14T11:02:40Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
-   "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
-   "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
-   "published": "2026-12-14T10:55:44Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "World Leaders Descend on Trump’s Florida Resorts With Few Deals Lined Up",
-   "url": "https://www.wsj.com/world/world-leaders-descend-on-trumps-florida-resorts-with-few-deals-lined-up-9f22d687?mod=rss_worldnews",
-   "summary": "Foreign officials are keeping their expectations low as the U.S. president showcases his properties.",
-   "published": "2026-12-14T10:30:00Z",
+   "title": "Behind the Nvidia Affair: How Beijing’s Spies Find and Exploit Access",
+   "url": "https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50?mod=rss_worldnews",
+   "summary": "Plus, Shanghai’s chief is ousted amid an AI corruption probe and China purges hundreds of thousands of AI-generated microdramas.",
+   "published": "2026-12-15T11:55:00Z",
    "source": "Wall Street Journal"
   },
   {
-   "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-   "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-   "summary": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
-   "published": "2026-12-14T10:24:59Z",
-   "source": "New York Times"
+   "title": "Martina Navratilova sounds off on socialism concerns, Gaines-Omar feud and feeling unwelcome at Pride events",
+   "url": "https://www.foxnews.com/outkick-sports/martina-navratilova-sounds-off-socialism-concerns-gaines-omar-feud-feeling-unwelcome-pride-parades",
+   "summary": "Martina Navratilova dismisses socialism fears and defends voting Democratic despite opposing her party on transgender athletes in women's sports.",
+   "published": "2026-12-15T11:50:06Z",
+   "source": "Fox News"
   },
   {
-   "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-   "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-   "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
-   "published": "2026-12-14T10:19:54Z",
-   "source": "New York Times"
+   "title": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+   "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+   "summary": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+   "published": "2026-12-15T11:43:19Z",
+   "source": "CBS News"
   },
   {
-   "title": "What to Know About the G20 Meeting of World Leaders",
-   "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-   "summary": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-   "published": "2026-12-14T10:03:45Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-   "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-   "summary": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-   "published": "2026-12-14T10:03:39Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-   "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-   "summary": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
-   "published": "2026-12-14T10:01:39Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Meat grown from animal cells is showing up on menus. What is it?",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6071930/chicken-lab-meat-cultivated-cells",
-   "summary": "Cultivated meat — which is grown in the lab with no live animals — is entering some restaurants for consumption but also being met with questions and in some cases opposition.",
-   "published": "2026-12-14T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-   "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-   "published": "2026-12-14T09:43:56Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Burnham says he will call out Putin if he joins G20 via video",
-   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-   "published": "2026-12-14T09:15:49Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Trump's Florida G20 summit begins Monday with some notable absences",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
-   "summary": "The Saudi Crown Prince is missing this year's summit. Russian President Vladimir Putin will only attend virtually, while Trump has barred South Africa's President Cyril Ramaphosa.",
-   "published": "2026-12-14T09:03:21Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Morning News Brief",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6071913/morning-news-brief",
-   "summary": "Trump hosts G20 leaders in Florida, How will Republicans use the last week on the legislative calendar, White House holds an unusual \"hearing\" to weigh charges against a sitting Fed governor.",
-   "published": "2026-12-14T09:02:32Z",
-   "source": "NPR"
-  },
-  {
-   "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-   "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
-   "summary": "India's largest airline IndiGo has canceled hundreds of flights amid a global Microsoft service outage that disrupted its flight operations.",
-   "published": "2026-12-14T08:57:27Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Race to find survivors as dozens feared trapped in India coal mine",
-   "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-   "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-   "published": "2026-12-14T06:57:45Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-   "summary": "A strong earthquake struck northwestern China early Monday, killing at least 62 people, according to state media. Rescuers searched for people trapped in the rubble in freezing temperatures.",
-   "published": "2026-12-14T06:46:24Z",
-   "source": "NPR"
-  },
-  {
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-   "published": "2026-12-14T04:25:20Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-   "url": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-   "summary": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
-   "published": "2026-12-14T03:06:06Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "What It’s Like to Live in a City Struggling to Breathe",
-   "url": "https://www.wsj.com/world/india/new-delhi-india-air-pollution-459420d8?mod=rss_worldnews",
-   "summary": "The Journal spoke to some New Delhi residents about what living in one of the world’s most polluted metropolises means for them.",
-   "published": "2026-12-14T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Kim Jong Un Wants North Koreans to Use an App to Send Him ‘Donations’",
-   "url": "https://www.wsj.com/world/asia/kim-jong-un-wants-north-koreans-to-use-an-app-to-send-him-donations-ad5747c4?mod=rss_worldnews",
-   "summary": "North Korea’s regime uses mandatory donations to fund its priorities. Now it can exploit six million mobile users.",
-   "published": "2026-12-14T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Jake Reiner speaks out 1 year after Rob and Michele Reiner’s deaths",
-   "url": "https://www.nbcnews.com/nightly-news/video/jake-reiner-speaks-out-1-year-after-rob-and-michele-reiner-s-deaths-275213381553",
-   "summary": "One year after Rob and Michele Reiner were killed in their Los Angeles home, their son Jake is speaking out about one of the most painful moments of his life. It comes as he has taken up a cause that his parents cared deeply about: the push to free Nanon Williams, a man who’s been locked away in a…",
-   "published": "2026-12-14T02:16:59Z",
+   "title": "I don’t like or respect some of you, Trump tells world leaders at G20",
+   "url": "https://www.nbcnews.com/politics/donald-trump/trump-world-leaders-g20-like-respect-putin-ukraine-lavrov-rubio-vance-rcna614673",
+   "summary": "After an opening day that highlighted global divisions, President Donald Trump welcomed world leaders at the G20 summit for a group dinner — and declared he neither liked nor respected some of them.",
+   "published": "2026-12-15T11:38:35Z",
    "source": "NBC News"
   },
   {
-   "title": "WATCH: Small plane makes emergency landing",
-   "url": "https://abcnews.com/video/138894190/",
-   "summary": "It was a jaw-dropping scene as a small plane made an emergency landing and flipped over on a beach in Florida.",
-   "published": "2026-12-14T01:20:36Z",
+   "title": "Pope calls for ban on autonomous weapons and binding global rules on AI",
+   "url": "https://abcnews.com/International/wireStory/pope-calls-ban-lethal-autonomous-weapons-binding-global-138934914",
+   "summary": "Pope Leo XIV has called for a ban on all lethal autonomous weapons and for binding, verifiable international rules to govern artificial intelligence",
+   "published": "2026-12-15T11:36:24Z",
    "source": "ABC News"
+  },
+  {
+   "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
+   "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
+   "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+   "published": "2026-12-15T11:32:52Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+   "url": "https://www.npr.org/sections/planet-money/2026/12/15/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+   "published": "2026-12-15T11:30:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Venezuela pardons more than 1,000 people detained over political protests",
+   "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+   "summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed.",
+   "published": "2026-12-15T11:21:45Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Social media influencer shot and killed during livestream",
+   "url": "https://www.cbsnews.com/news/social-media-personality-killed-livestream-mexico/",
+   "summary": "Carlos Aguilar León was showcasing hats during a Facebook livestream from his shop when he was shot multiple times and collapsed.",
+   "published": "2026-12-15T11:17:52Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Banned Nvidia chips now powering some Chinese defense projects",
+   "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+   "summary": "A new report shared with CBS News shows Nvidia chips that were supposed to be banned for sale to China are now powering several of its national defense projects.",
+   "published": "2026-12-15T11:14:05Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+   "summary": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+   "published": "2026-12-15T11:11:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "US star Dionne Warwick, 86, announces retirement from performing",
+   "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+   "published": "2026-12-15T11:08:09Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "'Arbitrary limitations' placed on psychologists' access Christa Pike, attorneys say",
+   "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
+   "summary": "Attorneys for Christa Pike are asking a judge to lift restrictions placed on mental health professionals who seek to evaluate Pike after she survived a botched execution.",
+   "published": "2026-12-15T11:05:17Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: Man and his robot make music together",
+   "url": "https://abcnews.com/video/138934190/",
+   "summary": "ABC News' Danny New talks to an electrical engineer whose real-life robot has turned into quite the crooner.",
+   "published": "2026-12-15T11:03:01Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Masked burglars terrorize LA's wealthiest neighborhoods as suspects remain at large in string of break-ins",
+   "url": "https://www.foxnews.com/us/masked-burglars-terrorize-la-wealthiest-neighborhoods-suspects-remain-large-string-break-ins",
+   "summary": "Masked burglars hit multimillion-dollar Los Angeles homes, including Dave Keuning's Brentwood residence, as LAPD probes eight break-ins from Dec. 6-13.",
+   "published": "2026-12-15T11:00:58Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
+   "url": "https://www.foxnews.com/politics/church-draws-doj-backing-after-accusing-dem-led-city-crossing-line-religious-freedom",
+   "summary": "The Department of Justice backs St. George Greek Orthodox Church against Norwalk, saying its zoning fight over live music may reflect religious discrimination.",
+   "published": "2026-12-15T11:00:42Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
+   "url": "https://www.foxnews.com/food-drink/common-nutrient-red-meat-workout-pills-could-turn-dangerous-when-you-get-sick",
+   "summary": "Yale School of Medicine researchers found L-carnitine, abundant in red meat, can trigger the immune system and worsen inflammation in mice with sepsis.",
+   "published": "2026-12-15T11:00:41Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’",
+   "url": "https://www.foxnews.com/politics/uproar-ensues-immigrant-florida-official-fails-recite-pledge-allegiance-slow-death-america",
+   "summary": "Pembroke Park, Florida, Vice Mayor Musfika Kashem declined to lead the Pledge of Allegiance, drawing backlash from Mayor Geoffrey Jacobs and online critics.",
+   "published": "2026-12-15T11:00:31Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Oklahoma town reels after police force quits following violent traffic stop",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+   "summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled.",
+   "published": "2026-12-15T11:00:17Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+   "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+   "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
+   "published": "2026-12-15T11:00:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "The year in culture: From Taylor Swift’s wedding to a Hollywood megadeal",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+   "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
+   "published": "2026-12-15T11:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "The year in culture: From Taylor Swift’s wedding to a Hollywood megadeal",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/year-in-culture-2026-top-moments-rcna611380",
+   "summary": "Bad Bunny made history (twice), America fell in love with hockey (and fictional hockey romances) and Taylor Swift pulled off the wedding of the year without the public ever getting a glimpse of her dress.",
+   "published": "2026-12-15T11:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "North Korea vows to bolster nuclear forces",
+   "url": "https://www.cbsnews.com/news/north-korea-nuclear-us-south-korea-bolstering-forces/",
+   "summary": "North Korea says it is facing growing hostilities from the United States and its allies.",
+   "published": "2026-12-15T10:56:03Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+   "url": "https://www.foxnews.com/politics/trumps-biggest-miami-summit-sit-down-tech-scandal-looming-trade-deadline-test-us-china-ties",
+   "summary": "Donald Trump and Xi Jinping meet in Miami weeks after Shenzhen, with a Jan. 10 deadline looming over China's rare earth export controls and supply chains.",
+   "published": "2026-12-15T10:31:18Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Read the email threatening to end the Lakers' TV deal",
+   "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+   "summary": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+   "published": "2026-12-15T10:29:23Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+   "published": "2026-12-15T10:24:52Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+   "published": "2026-12-15T10:16:20Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+   "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+   "summary": "Ukrainian President Volodymyr Zelenskyy thanked European leaders for challenging Putin and urged the Trump administration to increase pressure on Moscow.",
+   "published": "2026-12-15T10:15:42Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Some advocates step up as guardians for children of deported parents",
+   "url": "https://abcnews.com/US/immigration-crackdown-advocates-step-guardians-children-deported-parents/story?id=138914148",
+   "summary": "Across the country, community members and other advocates are becoming legal or temporary guardians of children left behind following their parents' deportation.",
+   "published": "2026-12-15T10:10:31Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+   "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+   "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+   "published": "2026-12-15T10:02:23Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "JD Vance is flirting with big government policies and risking his GOP future",
+   "url": "https://www.foxnews.com/opinion/jd-vance-flirting-big-government-policies-risking-gop-future",
+   "summary": "JD Vance's populist pitch on affordability and wealth inequality looks incoherent, Liz Peek argues, and could sink his GOP presidential hopes.",
+   "published": "2026-12-15T10:00:45Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "When Trump and Xi dine, accountability and alliances will be on the menu",
+   "url": "https://www.foxnews.com/opinion/trump-xi-dine-accountability-alliances-menu",
+   "summary": "Trump hosts Xi Jinping at his Doral resort for the G20 as the trade truce nears its January lapse, with critical minerals and supply chains at stake.",
+   "published": "2026-12-15T10:00:33Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
+   "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the state.",
+   "published": "2026-12-15T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
+   "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
+   "published": "2026-12-15T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+   "summary": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics. The company's effort to contain the data breach has forced it to halt online shopping, disrupted the distribution of food to supermarkets and cost it tens…",
+   "published": "2026-12-15T09:30:15Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+   "published": "2026-12-15T09:10:31Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6075964/morning-news-brief",
+   "summary": "Trump is set to meet China's Xi in the second day of G20 summit, Judge dismisses case against ex-FBI director Comey, Supreme Court leaves in place laws requiring Ten Commandments in public schools.",
+   "published": "2026-12-15T09:08:35Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Two planes collide on JFK airport tarmac, minor injuries reported",
+   "url": "https://www.nbcnews.com/news/us-news/two-planes-collide-jfk-airport-tarmac-minor-injuries-el-al-endeavour-rcna614664",
+   "summary": "Two planes collided on a runway at New ‌York City’s John F. Kennedy International ​Airport early Tuesday, with three passengers suffering minor injuries, authorities said.",
+   "published": "2026-12-15T09:05:43Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+   "summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+   "published": "2026-12-15T08:47:52Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+   "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+   "summary": "A federal judge on Monday dismissed a criminal case accusing former FBI Director James Comey of authorizing a leak of classified information to a journalist. The Trump administration has made three separate attempts to prosecute Comey.",
+   "published": "2026-12-15T08:38:01Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+   "summary": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+   "published": "2026-12-15T08:33:48Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Hope and anguish as Indian miners remain trapped since Sunday",
+   "url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
+   "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
+   "published": "2026-12-15T07:53:41Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+   "url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews",
+   "summary": "President Abelardo de la Espriella said his country wouldn’t host authoritarian governments.",
+   "published": "2026-12-15T04:30:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Europeans challenge Putin on Ukraine invasion at G20 summit",
+   "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/",
+   "summary": "President Trump didn't challenge Russian President Vladimir Putin's claims about his Ukraine invasion, but European leaders did.",
+   "published": "2026-12-15T04:27:50Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "17-year-old accused of killing Jacky Liang pleads not guilty",
+   "url": "https://www.cbsnews.com/news/jacky-liang-nyc-subway-attack-teen-suspects-court/",
+   "summary": "The 17-year-old suspect accused of murdering Brooklyn chef Jacky Liang pleaded not guilty as a judge ruled that he will be tried as an adult.",
+   "published": "2026-12-15T04:24:46Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+   "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews",
+   "summary": "An investment drought in property is worsening, while overseas demand is keeping factories healthy.",
+   "published": "2026-12-15T04:12:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+   "published": "2026-12-15T04:05:57Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+   "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+   "summary": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. The state Supreme Court indicated it was prepared to reject his request to commute death sentences for more than half of them.",
+   "published": "2026-12-15T03:36:39Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+   "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+   "summary": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+   "published": "2026-12-15T03:32:34Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
+   "url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews",
+   "summary": "Satellite images of an air base reveal an array of uncrewed flying machines, including one nicknamed the Monster of Malan.",
+   "published": "2026-12-15T03:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: 7-year-old Florida drum major goes viral for HBCU marching band skills",
+   "url": "https://abcnews.com/video/138919881/",
+   "summary": "Keith Jacobs, an aspiring drum major from Daytona Beach, Florida, and his mother, Tia Teah Culver, talk about his passion for HBCU marching band culture.",
+   "published": "2026-12-15T02:56:48Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+   "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+   "summary": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+   "published": "2026-12-15T02:29:27Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "WATCH: Avengers: Doomsday' world premiere in Los Angeles",
+   "url": "https://abcnews.com/video/138922427/",
+   "summary": "Theaters are bracing for the highly-anticipated release of 'Avengers: Doomsday.' It's already become Disney's most-watched movie trailer in 24 hours with more than 563 million views.",
+   "published": "2026-12-15T02:01:58Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+   "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
+   "summary": "Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters.",
+   "published": "2026-12-15T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Judge dismisses DOJ's latest attempt to charge James Comey",
+   "url": "https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/",
+   "summary": "A federal judge on Monday dismissed the Justice Department's latest attempt to charge former FBI Director James Comey, after his defense lawyers had argued that the statute of limitations had long since passed.",
+   "published": "2026-12-15T01:51:16Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Vance calls for businesses to give workers a stake in companies as potential 2028 field takes shape",
+   "url": "https://www.cbsnews.com/video/vance-calls-for-businesses-to-give-workers-a-stake-in-companies/",
+   "summary": "Vice President JD Vance during a G20 speech called for businesses to share their wealth by giving workers a company stake. Politico national politics reporter Jason Beeferman joins CBS News to discuss.",
+   "published": "2026-12-15T01:26:47Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "The Universities Coming Out Ahead Under Trump",
+   "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+   "summary": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
+   "published": "2026-12-15T01:00:12Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+   "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+   "summary": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+   "published": "2026-12-14T23:06:59Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Five Takeaways From the First Day of the G-20 Summit",
+   "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews",
+   "summary": "Hosting on home turf at one of his golf clubs in Florida, President Trump brought personal touches to the global forum.",
+   "published": "2026-12-14T23:01:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: What to know about the growing popularity of lab-grown diamonds",
+   "url": "https://abcnews.com/video/138921505/",
+   "summary": "Paul Zimnisky, independent diamond industry analyst, shares why lab-grown diamonds are cheaper and Esther Lee, editorial director at The Knot, shares more about engagement ring trends.",
+   "published": "2026-12-14T22:35:18Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Ohio reports first measles death in decades, bringing U.S. toll this year to 18",
+   "url": "https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607",
+   "summary": "Ohio reported its first measles-related death in decades this weekend, as the state approaches 500 cases, the highest count since 1990.",
+   "published": "2026-12-14T22:07:39Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "European leaders ‘obviously’ critical of Putin as he virtually addressed G20: Foreign policy expert",
+   "url": "https://www.nbcnews.com/meet-the-press/video/european-leaders-obviously-critical-of-putin-as-he-virtually-addressed-g20-foreign-policy-expert-275253317640",
+   "summary": "President Trump hosts the G20 summit at his resort in Doral, Florida where European leaders blasted Russian President Putin and the ongoing war in Ukraine. NBC News’ Monica Alba and Dan De Luce report on the summit. Richard Haass, president emeritus at the Council on Foreign Relations discusses the…",
+   "published": "2026-12-14T21:39:38Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "What happened to the ‘golden era’ lame-duck session promised by Republicans?",
+   "url": "https://www.nbcnews.com/meet-the-press/video/what-happened-to-the-golden-era-lame-duck-session-promised-by-republicans-275250757824",
+   "summary": "Lawmakers face a packed agenda in the final week of the 119th Congress before handing over control to Democrats. NBC News’ Sahil Kapur analyzes their remaining priorities ahead of a major shift in power in January.",
+   "published": "2026-12-14T21:30:49Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+   "url": "https://www.cnbc.com/2026/12/14/2026-year-end-tax-moves-stock-market-sell-off.html",
+   "summary": "The S&P 500 is down 8% in the fourth quarter, but the news isn't all bad for investors.",
+   "published": "2026-12-14T20:36:11Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Israel’s New Government Moves Quickly to Break With Netanyahu",
+   "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews",
+   "summary": "Prime Minister Gadi Eisenkot is seeking to repair the country’s international standing and internal fissures inflamed by Benjamin Netanyahu’s far-right administration.",
+   "published": "2026-12-14T16:46:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "LIVE: ABC News Live",
+   "url": "https://abcnews.com/video/41463246/",
+   "summary": "24/7 coverage of breaking news and live events",
+   "published": "2026-12-14T16:23:16Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "‘The Holiday’ Is 20 Years Old. Let’s Chat About It.",
+   "url": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
+   "summary": "Revisit Nancy Meyers’s rom-com for its 20th anniversary and join us in the comments.",
+   "published": "2026-12-14T15:21:51Z",
+   "source": "New York Times"
   },
   {
    "title": "How a Bungled Attack on a U.K. Air Base Signaled a New Phase in Iran’s Covert War",
@@ -439,62 +502,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Bodycam video captures officer tasing 70-year-old woman at traffic stop",
-   "url": "https://www.nbcnews.com/nightly-news/video/bodycam-video-captures-officer-tasing-70-year-old-woman-at-traffic-stop-275203653914",
-   "summary": "Bodycam video captured an Oklahoma officer pepper spraying and tasing a 70-year-old woman during a traffic stop. The incident prompted the entire police force in the town to resign, according to town officials. NBC News’ Dana Griffin reports.",
-   "published": "2026-12-13T23:53:49Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
-   "url": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
-   "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
-   "published": "2026-12-13T22:28:54Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Serbia Tightens Security at Arms Plants After Deadly Explosions",
-   "url": "https://www.wsj.com/world/europe/serbia-tightens-security-at-arms-plants-after-deadly-explosions-12e0e8f3?mod=rss_worldnews",
-   "summary": "Authorities haven’t ruled out sabotage as the destruction of an explosives factory threatens to disrupt Europe’s ammunition supply chain.",
-   "published": "2026-12-13T21:10:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
-   "url": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
-   "summary": "Prime Minister Gadi Eisenkot will make his first trip abroad as he seeks to reset Israel’s approach to foreign affairs.",
-   "published": "2026-12-13T20:26:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "New York Archbishop named among Pope Leo's first new cardinals",
-   "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
-   "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
-   "published": "2026-12-13T17:58:29Z",
-   "source": "NPR"
-  },
-  {
-   "title": "WATCH: New survey shows more than 50% of Americans find the holiday season stressful",
-   "url": "https://abcnews.com/video/138886516/",
-   "summary": "ABC News' Bethany Braun-Silva discusses how families can ease the stress and better manage the mental load during the holidays.",
-   "published": "2026-12-13T16:50:41Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Violent Protest in Israel Signals Coming Challenge for New Government",
-   "url": "https://www.wsj.com/world/middle-east/violent-protest-in-israel-signals-coming-challenge-for-new-government-7a184a68?mod=rss_worldnews",
-   "summary": "The demonstration, urged by Benjamin Netanyahu, comes as he seeks to undermine Gadi Eisenkot’s coalition.",
-   "published": "2026-12-13T14:14:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Kornacki: Vance and Rubio tied in early 2028 poll among both MAGA and traditional Republicans",
-   "url": "https://www.nbcnews.com/meet-the-press/video/kornacki-vance-and-rubio-tied-in-early-2028-poll-among-both-maga-and-traditional-republicans-275189317767",
-   "summary": "NBC News Chief Data Analyst Steve Kornacki joins Meet the Press to analyze NBC News’ latest Decision Desk poll and what voters have to say about the incoming Democratic-controlled Congress.",
-   "published": "2026-12-13T14:00:07Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Mamdani on Jacky Liang: Violence against Asian Americans is ‘conversation that is far overdue’",
    "url": "https://www.nbcnews.com/meet-the-press/video/mamdani-on-jacky-liang-violence-against-asian-americans-is-conversation-that-is-far-overdue-275189829682",
    "summary": "In an exclusive interview with Meet the Press, New York City Mayor Zohran Mamdani (D) discusses the outrage and fallout from the killing of Chinese chef Jacky Liang, saying he hasn’t seen evidence that the attack was driven by “hate animus” at this time.",
@@ -502,19 +509,12 @@
    "source": "NBC News"
   },
   {
-   "title": "See How the Gulf’s Shimmering Skyscrapers Became a Big Point of Vulnerability",
-   "url": "https://www.wsj.com/world/middle-east/see-how-the-gulfs-shimmering-skyscrapers-became-a-big-point-of-vulnerability-6150a4cf?mod=rss_worldnews",
-   "summary": "Low-cost drones and long-range missiles have turned symbols of the region’s economic prowess into targets.",
-   "published": "2026-12-12T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "LIVE: ABC News Live",
-   "url": "https://abcnews.com/video/41463246/",
-   "summary": "24/7 coverage of breaking news and live events",
-   "published": "2026-12-11T22:41:22Z",
-   "source": "ABC News"
+   "title": "‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film",
+   "url": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
+   "summary": "Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Nancy Meyers reflected on their favorite moments.",
+   "published": "2026-12-08T20:49:12Z",
+   "source": "New York Times"
   }
  ],
- "updated": "2026-12-14T14:30:51Z"
+ "updated": "2026-12-15T12:04:48Z"
 }
