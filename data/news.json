@@ -12,32 +12,263 @@
  ],
  "headlines": [
   {
-   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
-   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
-   "published": "2026-12-17T00:19:01Z",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "summary": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+   "published": "2026-12-17T06:00:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+   "url": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings",
+   "summary": "The National Park Service will now allow lawfully carried firearms in visitor center lobbies and exhibit halls, although employee offices stay off limits.",
+   "published": "2026-12-17T05:55:35Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
+   "url": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+   "published": "2026-12-17T05:52:57Z",
    "source": "CBS News"
   },
   {
-   "title": "6 thoughtful gifts under $30 you can still buy in time for Christmas",
-   "url": "https://www.foxnews.com/lifestyle/6-thoughtful-gifts-under-30-you-can-still-buy-time-christmas",
-   "summary": "Shop these 6 last-minute gifts under $30 for coworkers, friends, family members and more. There's still time ahead of Christmas to get these gifts in place.",
-   "published": "2026-12-17T00:16:42Z",
+   "title": "Trump vetoes second Epstein transparency bill",
+   "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein",
+   "summary": "The veto is only the president's third in his second term. It signals his disapproval on a bipartisan issue where his party has once again gone against his wishes.",
+   "published": "2026-12-17T05:26:09Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+   "url": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
+   "summary": "President Donald Trump vetoed legislation seeking the release of additional unredacted Jeffrey Epstein records, calling the bill unconstitutional in a message to Congress.",
+   "published": "2026-12-17T05:25:34Z",
    "source": "Fox News"
+  },
+  {
+   "title": "Trump Vetoes Epstein Files Bill",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+   "summary": "The legislation was passed with overwhelming support in Congress.",
+   "published": "2026-12-17T05:19:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
+   "url": "https://www.foxnews.com/us/dhs-urges-georgia-officials-honor-ice-detainer-illegal-immigrant-accused-nursing-home-arson",
+   "summary": "The Department of Homeland Security is urging Georgia officials to honor an ICE detainer for Mario Escobado-Gonzalez, who is accused of setting a nursing home on fire.",
+   "published": "2026-12-17T05:11:34Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
+   "published": "2026-12-17T05:07:40Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+   "published": "2026-12-17T05:07:15Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
+   "url": "https://www.foxnews.com/us/florida-learjet-plunged-50000-feet-per-minute-deadly-crash-ntsb",
+   "summary": "The NTSB says the Learjet 60 plunged over 50,000 feet per minute after pilots reported ice and severe weather before a Mayday call in South Florida.",
+   "published": "2026-12-17T05:03:04Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Trump vetoes 2nd Epstein Files Transparency Act",
+   "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+   "summary": "The veto came shortly before the measure was set to become law.",
+   "published": "2026-12-17T05:00:00Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "published": "2026-12-17T04:43:02Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+   "summary": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
+   "published": "2026-12-17T04:40:58Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "House Rejects Defense Bill as Senate Grasps for a Deal",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+   "summary": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
+   "published": "2026-12-17T04:37:23Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+   "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+   "summary": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+   "published": "2026-12-17T04:31:15Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+   "url": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+   "summary": "At least four Nepalese peacekeepers were killed and several were injured when a shell fired by the IDF hit a UN facility in southern Syria on Wednesday.",
+   "published": "2026-12-17T04:08:45Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "House passes aviation safety bill nearly 2 years after midair crash",
+   "url": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
+   "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
+   "published": "2026-12-17T03:47:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "House renews controversial spy authority for 6 months",
+   "url": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
+   "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
+   "published": "2026-12-17T03:38:54Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’",
+   "url": "https://www.foxnews.com/outkick-sports/damian-lillard-suggests-reports-new-blood-clot-premature-ill-speak-myself",
+   "summary": "Damian Lillard appeared to push back at premature reports about new blood clot concerns, saying on X, \"I'll speak for myself on this matter.\"",
+   "published": "2026-12-17T03:13:49Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Former Air Force secretary, 10 former intel officials sue Trump administration",
+   "url": "https://abcnews.com/US/former-air-force-secretary-10-former-intel-officials/story?id=138991559",
+   "summary": "The filing claims the administration's actions violate the First Amendment, the Fifth Amendment and the Administrative Procedure Act.",
+   "published": "2026-12-17T03:04:14Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Former Giants coach Tom Coughlin relives Super Bowl XLII upset and the Week 17 game that changed everything",
+   "url": "https://www.foxnews.com/outkick-sports/former-giants-coach-tom-coughlin-relives-super-bowl-xlii-upset-week-17-game-changed-everything",
+   "summary": "Coughlin relives Super Bowl XLII in the new Netflix documentary \"Untold: One Giant Upset,\" sharing untold stories of the Giants' upset of the Patriots.",
+   "published": "2026-12-17T02:52:13Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+   "url": "https://www.foxnews.com/world/kyiv-slams-trumps-ukraine-wartime-election-demands-dares-dictator-putin-go-first",
+   "summary": "Kira Rudik says Ukraine is ready to hold elections after a three-month ceasefire after Donald Trump pressed Volodymyr Zelenskyy to vote during wartime.",
+   "published": "2026-12-17T02:39:07Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Pilot of missing NH plane believed to have left country",
+   "url": "https://www.cbsnews.com/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+   "summary": "Andrew Mahn, the pilot of the plane that went missing in New Hampshire, is no longer believed to be in the country.",
+   "published": "2026-12-17T02:31:19Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Imprisoned Marine vet extradited from Australia to U.S., wife says",
+   "url": "https://www.cbsnews.com/news/daniel-duggan-extradited-australia-china-pilots/",
+   "summary": "A U.S. Marine veteran facing federal charges of illegally training Chinese military pilots has been extradited from Australia to the U.S., his wife said.",
+   "published": "2026-12-17T02:24:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
+   "url": "https://www.foxnews.com/outkick-sports/kirk-cousins-embraces-chance-make-nfl-history-18-starts-recalls-tom-brady-advice",
+   "summary": "Kirk Cousins is on pace to become the first NFL player to start 18 games in one regular season, fueled by training tips he picked up from Tom Brady.",
+   "published": "2026-12-17T02:13:03Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "New OpenAI \"Skydive\" feature lets users control their computers with just their voice",
+   "url": "https://www.cbsnews.com/video/new-openai-skydive-feature-lets-users-control-their-computers-with-just-their-voice/",
+   "summary": "OpenAI has launched \"Skydive,\" a feature that allows premium ChatGPT users to operate their computers with just their voice, without a mouse or keyboard. Axios Chief Technology Correspondent Ina Fried joins CBS News to demonstrate how it works.",
+   "published": "2026-12-17T02:04:56Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "9-year-old girl dies after being found inside school HVAC system",
+   "url": "https://www.cbsnews.com/news/girl-dies-hvac-system-st-louis-elementary-school/",
+   "summary": "A large HVAC fan fatally injured the child, the St. Louis Metropolitan Police Department said. It's unclear how the third grader accessed the HVAC system.",
+   "published": "2026-12-17T02:01:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+   "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+   "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+   "published": "2026-12-17T02:00:49Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
+   "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews",
+   "summary": "The escalation has left a trail of damage and injuries but hasn’t stopped the U.S.-backed flow of oil.",
+   "published": "2026-12-17T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+   "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+   "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+   "published": "2026-12-17T01:34:16Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+   "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+   "summary": "India is one of the world's most attractive aviation growth markets, yet one of the most challenging in which to generate sustainable profitability.",
+   "published": "2026-12-17T01:14:18Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "New Justin Timberlake documentary series sparks some backlash",
+   "url": "https://www.cbsnews.com/video/new-justin-timberlake-documentary-series-sparks-some-backlash/",
+   "summary": "Justin Timberlake is facing some backlash for comments made in his new documentary series on Apple TV. So far, the show has covered topics including his relationship with Britney Spears and the infamous 2004 Super Bowl wardrobe malfunction with Janet Jackson. SiriusXM radio host Lamar Dawson joins…",
+   "published": "2026-12-17T01:13:19Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "WATCH: Video shows suspects climb ladder to gain access to Los Angeles home",
+   "url": "https://abcnews.com/video/138989163/",
+   "summary": "Burglars can be seen peering through the windows of the home. It comes as the homeowner speaks out about the incident.",
+   "published": "2026-12-17T01:08:48Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: Chemical plant fire outside Houston triggers massive emergency response",
+   "url": "https://abcnews.com/video/138989023/",
+   "summary": "Residents were ordered to shelter in place for a time. No injuries have been reported.",
+   "published": "2026-12-17T01:06:05Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+   "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+   "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+   "published": "2026-12-17T00:59:09Z",
+   "source": "BBC World"
   },
   {
    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
    "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
    "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
-   "published": "2026-12-17T00:16:38Z",
+   "published": "2026-12-17T00:52:38Z",
    "source": "CNBC"
   },
   {
-   "title": "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency",
-   "url": "https://www.foxnews.com/outkick-sports/paul-skenes-clarifies-remarks-leaving-pittsburgh-pirates-reaching-free-agency",
-   "summary": "Paul Skenes told Forbes he told the Pittsburgh Pirates to talk extension only after reaching the playoffs, and over two years later no talks have come.",
-   "published": "2026-12-17T00:09:13Z",
-   "source": "Fox News"
+   "title": "Lutnick to face tough questions as Nvidia scandal threatens Trump’s second-term",
+   "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008",
+   "summary": "Howard Lutnick will answer questions about what role the White House played in the Nvidia AI chip scandal that threatens to engulf Trump’s second term.",
+   "published": "2026-12-17T00:37:34Z",
+   "source": "NBC News"
   },
   {
    "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
@@ -47,11 +278,11 @@
    "source": "New York Times"
   },
   {
-   "title": "What lawmakers might ask Howard Lutnick as he testifies about Nvidia chip scandal",
-   "url": "https://www.cbsnews.com/video/what-lawmakers-might-ask-howard-lutnick-as-he-testifies-about-nvidia-chip-scandal-thursday/",
-   "summary": "Secretary of Commerce Howard Lutnick is set to face Congress on Thursday amid questions over how he handled export controls on AI chips. CBS News' Nikole Killion has more.",
-   "published": "2026-12-17T00:00:51Z",
-   "source": "CBS News"
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "published": "2026-12-17T00:01:01Z",
+   "source": "CNBC"
   },
   {
    "title": "A Ukrainian Lieutenant’s Choice: Brave the Kill Zone, or Watch Two Men Die",
@@ -61,130 +292,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Pentagon to send hundreds of troops to Guantanamo Bay base in Cuba for training, officials say",
-   "url": "https://www.cbsnews.com/video/pentagon-to-send-hundreds-of-troops-to-guantanamo-bay-base-in-cuba-for-training-officials-say/",
-   "summary": "Plans are underway at the Pentagon to potentially move hundreds of troops to the U.S. naval base in Guantanamo Bay for training exercises, officials confirmed to CBS News. Eleanor Watson reports.",
-   "published": "2026-12-16T23:57:37Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
-   "url": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
-   "summary": "Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.",
-   "published": "2026-12-16T23:57:19Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
-   "url": "https://www.foxnews.com/outkick-sports/nba-poised-expand-32-teams-las-vegas-seattle-franchises-expected-awarded-report",
-   "summary": "NBA expansion nears as Las Vegas heads to a Board of Governors vote next week, while Seattle's SuperSonics return waits until 2027, per ESPN's Charania.",
-   "published": "2026-12-16T23:56:16Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Rep. Beyer and Rep. Moran on AI plans for new Congress",
-   "url": "https://www.cbsnews.com/video/rep-beyer-and-rep-moran-on-ai-plans-for-new-congress/",
-   "summary": "Democratic Rep. Don Beyer and Republican Rep. Nathaniel Moran join \"The Takeout\" to discuss their bipartisan plans to address AI safety in the new Congress.",
-   "published": "2026-12-16T23:55:58Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Sen. Martin Heinrich on permitting reform, immigration, \"Medicare for All,\" and longtime AI concerns",
-   "url": "https://www.cbsnews.com/video/sen-martin-heinrich-on-his-longtime-ai-concerns-permitting-reform-markwayne-mullin/",
-   "summary": "Sen. Martin Heinrich, a New Mexico Democrat, joins \"The Takeout\" to discuss immigration, his push for healthcare reform, concerns about AI and more.",
-   "published": "2026-12-16T23:51:35Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump administration opens new ICE facility for families, unaccompanied minors",
-   "url": "https://abcnews.com/US/trump-administration-opens-new-ice-facility-families-unaccompanied/story?id=138985259",
-   "summary": "The Trump administration has opened a new facility in Alexandria, Louisiana, that will hold children and families who are facing deportation, ICE officials confirm.",
-   "published": "2026-12-16T23:47:44Z",
-   "source": "ABC News"
-  },
-  {
    "title": "Warrant issued for immigration agent charged in the killing of Alex Pretti",
    "url": "https://www.nbcnews.com/video/warrant-issued-for-immigration-agent-charged-in-the-killing-of-alex-pretti-275406917556",
    "summary": "Minnesota officials have issued a nationwide arrest warrant for the Border Patrol agent who was charged with second degree murder in the death of Alex Pretti, after being unable to locate him.",
    "published": "2026-12-16T23:39:49Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Kushner, Witkoff meet with Russian and Ukrainian officials on second day of prisoner swap",
-   "url": "https://www.cbsnews.com/video/kushner-witkoff-meet-with-russian-and-ukrainian-officials-on-second-day-of-prisoner-swap/",
-   "summary": "U.S. envoys Jared Kushner and Steve Witkoff met Wednesday with leaders of both Ukraine and Russia for the second day of a large prisoner swap. CBS News' Charlie D'Agata has more.",
-   "published": "2026-12-16T23:39:05Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
-   "url": "https://www.foxnews.com/politics/biden-era-abortion-pill-rules-scrutiny-study-finds-pregnancy-loss-death-rate-surged-nearly-50-percent",
-   "summary": "An Ethics and Public Policy Center analysis of Centers for Disease Control and Prevention data claims ectopic pregnancy deaths surged 63% after mifepristone dispensing rules eased.",
-   "published": "2026-12-16T23:34:31Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Final day for Trump to sign or veto Epstein files bill",
-   "url": "https://www.cbsnews.com/video/final-day-for-trump-to-sign-or-veto-epstein-files-bill/",
-   "summary": "It's the last day for President Trump to either sign or veto the new Epstein files bill passed by Congress. CBS News' Ed O'Keefe has more.",
-   "published": "2026-12-16T23:33:34Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Senators cross the aisle to end 'toothless discipline' for campus antisemitism",
-   "url": "https://www.foxnews.com/media/senators-cross-aisle-end-toothless-discipline-campus-antisemitism",
-   "summary": "Senators Dave McCormick and John Fetterman team up on a bill that would force schools to discipline campus antisemitism or risk losing federal funding.",
-   "published": "2026-12-16T23:30:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-   "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
-   "summary": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-   "published": "2026-12-16T23:27:39Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for the NBA Including Celtics vs Wizards",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-nba-including-celtics-vs-wizards",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for tonight's NBA slate including Celtics vs Wizards.",
-   "published": "2026-12-16T23:27:31Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "VCU band director performed CPR and resuscitated building staffer prior to game against Central Connecticut",
-   "url": "https://www.foxnews.com/outkick-sports/vcu-band-director-performed-cpr-resuscitated-building-staffer-prior-game-against-central-connecticut",
-   "summary": "VCU band director Ryan Kopacsi performed life-saving CPR on a collapsed security staffer before the game, then quietly returned to directing the Peppas.",
-   "published": "2026-12-16T23:27:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "‘Landman’ stars Ali Larter, Billy Bob Thornton spark fan frenzy with dramatic Season 3 photos: ‘Let’s gooo’",
-   "url": "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo",
-   "summary": "Paramount+ announced \"Landman\" Season 3 returns in early 2027, with Ali Larter sharing first-look photos alongside Billy Bob Thornton's Tommy Norris.",
-   "published": "2026-12-16T23:26:35Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
-   "url": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
-   "summary": "President Donald Trump told Reuters on Wednesday that he had discussed AI guardrails during \"a great conversation\" over dinner with Chinese President Xi Jinping on Tuesday.",
-   "published": "2026-12-16T23:20:43Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "summary": "TSMC confirmed on Wednesday that it plans to spend $22.6 billion to expand in Texas.",
-   "published": "2026-12-16T23:18:14Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs.",
-   "published": "2026-12-16T23:10:02Z",
-   "source": "CNBC"
   },
   {
    "title": "National park visitors can now carry firearms into sites’ public facilities",
@@ -206,20 +318,6 @@
    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
    "published": "2026-12-16T22:52:15Z",
    "source": "NPR"
-  },
-  {
-   "title": "9-year-old dies after being found inside HVAC system at St. Louis elementary school",
-   "url": "https://abcnews.com/US/9-year-dies-after-found-inside-hvac-system/story?id=138987403",
-   "summary": "A 9-year-old girl died on Wednesday after she was found inside an air heating and cooling system at Mann Elementary School in St. Louis, according to authorities.",
-   "published": "2026-12-16T22:52:05Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "summary": "A string of analysts have downgraded Uber in recent days, citing pressure from robotaxi players Waymo and Tesla.",
-   "published": "2026-12-16T22:45:46Z",
-   "source": "CNBC"
   },
   {
    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -257,6 +355,20 @@
    "source": "Wall Street Journal"
   },
   {
+   "title": "Guard troops from states with new Democratic governors leave Trump's DC task force",
+   "url": "https://abcnews.com/Politics/national-guard-troops-states-new-democratic-governors-leave/story?id=138979655",
+   "summary": "South Carolina, led by a GOP governor, has sent more guardsmen to fill the void.",
+   "published": "2026-12-16T21:56:27Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+   "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+   "published": "2026-12-16T21:52:47Z",
+   "source": "NPR"
+  },
+  {
    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
@@ -271,25 +383,18 @@
    "source": "NBC News"
   },
   {
-   "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-   "url": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-   "summary": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
-   "published": "2026-12-16T21:30:46Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
-   "url": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
-   "summary": "The announcement follows renewed fears about safety in the subway after several fatal attacks.",
-   "published": "2026-12-16T21:22:49Z",
-   "source": "New York Times"
-  },
-  {
    "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
    "url": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
    "summary": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
    "published": "2026-12-16T21:10:11Z",
    "source": "New York Times"
+  },
+  {
+   "title": "Trump vetoes Epstein files bill, setting up override showdown with Congress",
+   "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
+   "summary": "With less than 20 minutes before it became law, President Donald Trump late Wednesday vetoed the newly passed Epstein Files Transparency Act II, setting up a possible override by Congress Thursday.",
+   "published": "2026-12-16T20:57:44Z",
+   "source": "NBC News"
   },
   {
    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
@@ -306,32 +411,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "published": "2026-12-16T20:46:34Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
-   "url": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
-   "summary": "Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
-   "published": "2026-12-16T19:53:13Z",
-   "source": "New York Times"
-  },
-  {
    "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
    "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
    "published": "2026-12-16T19:26:16Z",
    "source": "BBC World"
-  },
-  {
-   "title": "UBS loves SpaceX and these other top picks for 2027",
-   "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
-   "summary": "The firm highlighted its favorite stocks for the new year.",
-   "published": "2026-12-16T19:18:26Z",
-   "source": "CNBC"
   },
   {
    "title": "Exoskeletons and Robotic Caregivers: Inside Japan’s Bet on Age Tech",
@@ -369,67 +453,11 @@
    "source": "NBC News"
   },
   {
-   "title": "Chef 'Jacky' Liang beating death prompts NYPD subway surge",
-   "url": "https://abcnews.com/US/200-extra-officers-deployed-nyc-subway-system-wake/story?id=138969745",
-   "summary": "The action comes amid an 18% jump in felony assaults in the transit system.",
-   "published": "2026-12-16T17:55:21Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Florida couple charged after pet raccoon kills baby at nursery",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-   "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-   "published": "2026-12-16T17:46:06Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-   "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
-   "published": "2026-12-16T17:45:34Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Google backs down on forcing AI search on student devices",
    "url": "https://www.nbcnews.com/tech/tech-news/google-ai-search-student-devices-schools-can-disable-features-1b-ftc-s-rcna614970",
    "summary": "Google must let schools switch to a version of its search engine without AI features under a record $1 billion settlement with the Federal Trade Commission.",
    "published": "2026-12-16T17:42:15Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-   "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-   "summary": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-   "published": "2026-12-16T17:32:12Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "The ‘French Milei’ Disrupting the Two-Horse Presidential Race",
-   "url": "https://www.wsj.com/world/europe/the-french-milei-disrupting-the-two-horse-presidential-race-877479d3?mod=rss_worldnews",
-   "summary": "Cannes Mayor David Lisnard is campaigning on deregulation, tax cuts and sharp reductions in public spending, drawing comparisons with Argentina’s president.",
-   "published": "2026-12-16T17:06:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-   "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
-   "published": "2026-12-16T16:45:02Z",
-   "source": "NPR"
-  },
-  {
-   "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-   "url": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-   "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-   "published": "2026-12-16T16:32:04Z",
-   "source": "NPR"
-  },
-  {
-   "title": "WATCH: Texas Tech's Thomas Castellanos ruled ineligible to play",
-   "url": "https://abcnews.com/video/138968864/",
-   "summary": "Lara Spencer analyzes the player eligibility situation of Texas Tech quarterback Thomas Castellanos and what that'll mean for the team in its upcoming playoff game.",
-   "published": "2026-12-16T16:31:47Z",
-   "source": "ABC News"
   },
   {
    "title": "WATCH: Poor diets linked to over 7 million deaths worldwide: Study",
@@ -446,20 +474,6 @@
    "source": "ABC News"
   },
   {
-   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-   "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-   "summary": "Homebuilder sentiment in December dropped to a 15-year low, as builders struggle with higher interest rates, economic uncertainty and higher costs.",
-   "published": "2026-12-16T15:27:07Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Supreme Court to take up E. Jean Carroll case",
-   "url": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
-   "summary": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
-   "published": "2026-12-16T15:06:36Z",
-   "source": "NBC News"
-  },
-  {
    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
    "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
@@ -472,27 +486,6 @@
    "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
    "published": "2026-12-16T14:21:56Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Chips and Taiwan: What China says Trump told Xi at their G20 dinner",
-   "url": "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
-   "summary": "President Donald Trump told Xi Jinping that the U.S. is willing to boost computing chip exports to China and does not support the “views and actions” of Taiwan’s leader.",
-   "published": "2026-12-16T14:19:19Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-   "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-   "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-   "published": "2026-12-16T13:27:46Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "WATCH: College carolers carry on great tradition by phone",
-   "url": "https://abcnews.com/video/138967428/",
-   "summary": "Dial-a-Carol involves a group of students at the University of Illinois who take 24-hour requests for Christmas carols over the phone during finals week.",
-   "published": "2026-12-16T12:26:22Z",
-   "source": "ABC News"
   },
   {
    "title": "LIVE: ABC News Live",
@@ -514,7 +507,14 @@
    "summary": "Prime Minister Gadi Eisenkot is seeking to repair the country’s international standing and internal fissures inflamed by Benjamin Netanyahu’s far-right administration.",
    "published": "2026-12-14T16:46:00Z",
    "source": "Wall Street Journal"
+  },
+  {
+   "title": "These Documents Are Missing From the Epstein Files",
+   "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+   "summary": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+   "published": "2026-12-09T19:34:56Z",
+   "source": "New York Times"
   }
  ],
- "updated": "2026-12-17T00:19:59Z"
+ "updated": "2026-12-17T06:09:36Z"
 }
