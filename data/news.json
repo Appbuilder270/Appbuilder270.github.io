@@ -5,6 +5,7 @@
   "ABC News",
   "CNBC",
   "Fox News",
+  "ESPN",
   "BBC World",
   "NPR",
   "New York Times",
@@ -12,53 +13,340 @@
  ],
  "headlines": [
   {
-   "title": "Family court judge grants 15-year-old Jacky Liang case suspect release to her mother",
-   "url": "https://www.cbsnews.com/video/family-court-judge-grants-15-year-old-jacky-liang-case-suspect-release-to-her-mother/",
-   "summary": "The 15-year-old charged i n connection with the brutal beating of Jacky Liang is free, pending her trial. A family court judge granted her release to her mother in Connecticut after she spent nearly two weeks in detention. Shanelle Kaul reports.",
-   "published": "2026-12-18T00:40:18Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump says Lutnick \"defended himself very well\" in Senate hearing on AI chip exports",
-   "url": "https://www.cbsnews.com/video/trump-says-lutnick-defended-himself-very-well-in-senate-hearing-on-ai-chip-exports/",
-   "summary": "President Trump expressed support for Secretary of Commerce Howard Lutnick after he faced a Senate grilling over his handling of AI chip exports on Thursday. CBS News' Nikole Killion and Olivia Rinaldi report.",
-   "published": "2026-12-18T00:37:34Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Lutnick struggles to answer why Commerce Department did not ban Megaspeed from buying chips earlier",
-   "url": "https://www.cbsnews.com/video/lutnick-struggles-to-answer-why-commerce-department-did-not-ban-megaspeed-from-buying-chips-earlier/",
-   "summary": "President Trump’s Commerce Secretary Howard Lutnick was in the Senate hot seat on Thursday, deflecting blame for how Nvidia got hold of high-tech Nvidia AI chips. Weijia Jiang has more.",
-   "published": "2026-12-18T00:35:40Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
-   "url": "https://www.foxnews.com/us/former-cia-officer-shares-nyc-subway-safety-playbook-fatal-attack-brooklyn-chef-jacky-liang",
-   "summary": "Former CIA officer Matt Osborne says New York City subway riders should focus on \"awareness, not fear\" after a fatal Brooklyn platform beating.",
-   "published": "2026-12-18T00:33:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "published": "2026-12-18T00:32:48Z",
+   "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+   "published": "2026-12-18T09:47:36Z",
    "source": "BBC World"
   },
   {
-   "title": "Republican-controlled Congress rejects Trump's veto on Epstein files release",
-   "url": "https://www.cbsnews.com/video/republican-controlled-congress-rejects-trumps-veto-epstein-files-release/",
-   "summary": "Congress' veto override on Thursday was the strongest rebuke of President Trump ever by members of his own party on the Epstein files bill. Ed O'Keefe has more details.",
-   "published": "2026-12-18T00:29:20Z",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+   "published": "2026-12-18T09:40:17Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+   "published": "2026-12-18T09:30:56Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Why U.S. Allies Want Nuclear-Powered Subs",
+   "url": "https://www.wsj.com/world/asia/why-u-s-allies-want-nuclear-powered-subs-c6a1ce11?mod=rss_worldnews",
+   "summary": "Japan is the latest nation to covet the long-range vessels as Asia-Pacific nations seek a deterrent against China and Russia.",
+   "published": "2026-12-18T09:30:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Morning news brief",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+   "summary": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
+   "published": "2026-12-18T09:01:41Z",
+   "source": "NPR"
+  },
+  {
+   "title": "FIFA announces Netflix wins US broadcast rights to the 2030 and 2034 men's World Cups",
+   "url": "https://abcnews.com/Entertainment/wireStory/fifa-announces-netflix-wins-us-broadcast-rights-2030-139024810",
+   "summary": "FIFA has announced that Netflix won the U.S. rights to stream the 2030 and 2034 men’s World Cups",
+   "published": "2026-12-18T08:30:51Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
+   "published": "2026-12-18T08:22:27Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+   "url": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
+   "summary": "Elizabeth Holmes claims prosecutors hid 28 million Theranos files with patient data that her team says could have changed the outcome of her trial.",
+   "published": "2026-12-18T08:17:01Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+   "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+   "summary": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
+   "published": "2026-12-18T08:12:48Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "published": "2026-12-18T07:48:21Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+   "published": "2026-12-18T07:24:26Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
+   "url": "https://www.foxnews.com/us/christmas-break-new-yorks-public-school-system-sparks-backlash-from-frustrated-parents-teachers",
+   "summary": "New York City public schools get just 11 days off for winter recess, and a viral post about the short break from Long Island teacher Courtney Macleod is fueling parent outrage.",
+   "published": "2026-12-18T07:21:10Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "summary": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "published": "2026-12-18T07:06:04Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+   "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+   "published": "2026-12-18T07:05:36Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Arizona's Lloyd rips revised PCSA, calls international cap 'discrimination'",
+   "url": "https://www.espn.com/college-football/story/_/id/50815622/arizona-tommy-lloyd-rips-protect-college-sports-act-amendments",
+   "summary": "Arizona basketball coach Tommy Lloyd said he \"vehemently\" opposed the revised PCSA's proposed cap on international student-athletes, calling the provision \"an act of discrimination.\"",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+   "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+   "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+   "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "summary": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Bucs OC supporting Irving as RB says on IG, 'I'm not a football player anymore'",
+   "url": "https://www.espn.com/nfl/story/_/id/50811373/buccaneers-oc-zac-robinson-says-supporting-bucky-irving",
+   "summary": "Buccaneers offensive coordinator Zac Robinson said Thursday that everyone on the team is supporting the star running back.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Sources: NBA floats plan for teams to protect full rosters in expansion draft",
+   "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+   "summary": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Michigan's Dickert backs revised bill, hopes he's last coach to bolt in-season",
+   "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
+   "summary": "Jake Dickert said he is rooting for a revised college sports bill that puts new limits on coaches' contract buyouts, saying he hopes he's the last college football coach who leaves during the season.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Nuggets' Adelman feels sting of Gordon trade: 'Going to miss coaching him'",
+   "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
+   "summary": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
+   "published": "2026-12-18T06:53:23Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Officials to reboot investigation into deadly campsite shooting",
+   "url": "https://www.cbsnews.com/news/florida-campsite-shooting-investigation-rebooted-carey-vinson/",
+   "summary": "State authorities indicated they would reboot their investigation into a shooting last month at a campsite in the Florida Panhandle that killed a 19-year-old college student.",
+   "published": "2026-12-18T06:38:20Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Best College Football Betting Sites and Apps for 2026",
+   "url": "https://www.foxnews.com/outkick-betting/best-college-football-betting-sites-apps-2026",
+   "summary": "We ranked six legal sportsbooks on how many games they price, spread and total pricing, props where state rules allow them, live betting, college football promos and the welcome offer.",
+   "published": "2026-12-18T06:27:40Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+   "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+   "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
+   "published": "2026-12-18T06:19:28Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Justin Timberlake says he experienced abuse as a toddler",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/justin-timberlake-says-experienced-abuse-toddler-rcna615282",
+   "summary": "In Apple TV’s new docuseries about Justin Timberlake, the pop star said he was abused when he was a toddler, describing it as “an incident that sent a shock-wave through our family.”",
+   "published": "2026-12-18T06:05:36Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Judge grants TRO to Castellanos, clearing way for Texas Tech QB to play in CFP",
+   "url": "https://www.espn.com/college-football/story/_/id/50814996/judge-grants-tro-texas-tech-qb-thomas-castellanos",
+   "summary": "A week of legal drama regarding Thomas Castellanos ended Thursday night when a Texas judge granted the QB a temporary restraining order, clearing him to face Miami in the CFP on Saturday.",
+   "published": "2026-12-18T05:24:50Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+   "url": "https://www.foxnews.com/outkick-sports/49ers-roll-past-chargers-strengthen-grip-nfc-top-playoff-seed",
+   "summary": "Brock Purdy threw three touchdowns to reach a career-high 32 this season as the NFC-leading San Francisco 49ers dominated the Los Angeles Chargers, 31-21.",
+   "published": "2026-12-18T05:20:35Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+   "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+   "summary": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
+   "published": "2026-12-18T04:44:29Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+   "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+   "summary": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
+   "published": "2026-12-18T04:38:45Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Plane reported missing in New Hampshire found abandoned in Canada",
+   "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+   "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+   "published": "2026-12-18T04:15:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+   "published": "2026-12-18T03:58:03Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+   "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
+   "summary": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
+   "published": "2026-12-18T03:40:07Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
+   "url": "https://www.foxnews.com/outkick-sports/courtroom-miracle-thomas-castellanos-wins-tro-start-texas-tech-miami-cfp",
+   "summary": "Thomas Castellanos sued the NCAA in Lubbock County court, seeking over $1 million in damages and a TRO to reclaim his eligibility for the playoff matchup.",
+   "published": "2026-12-18T03:36:53Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "DC sues to block last-minute push to approve Trump projects before new Congress",
+   "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+   "summary": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
+   "published": "2026-12-18T03:30:36Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
+   "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+   "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
+   "published": "2026-12-18T03:13:59Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+   "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+   "summary": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
+   "published": "2026-12-18T03:11:43Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+   "url": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+   "summary": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
+   "published": "2026-12-18T03:03:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+   "url": "https://www.foxnews.com/politics/exclusive-report-details-assaults-death-threats-conservative-students-us-college-campuses",
+   "summary": "Young America's Foundation's \"Dirty Dozen\" report accuses universities of failing students, citing threats invoking Charlie Kirk's assassination.",
+   "published": "2026-12-18T02:44:20Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "USS George H.W. Bush's deployment extended amid Iran war",
+   "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
+   "summary": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
+   "published": "2026-12-18T02:44:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+   "url": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+   "summary": "High-level planning for a potential U.S. military operation in Cuba is underway, per reports, as SOUTHCOM and special operations leaders join the effort.",
+   "published": "2026-12-18T02:34:54Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
+   "url": "https://www.foxnews.com/outkick-sports/ex-nfl-player-resigns-high-school-football-coaching-job-arrested-prostitution-ring-report",
+   "summary": "Former Chicago Bears fullback J.D. Runnels resigned as Mount St. Mary Catholic's head coach after his arrest in an Oklahoma City prostitution sting.",
+   "published": "2026-12-18T02:23:27Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Congress overrides Trump’s veto of Epstein files bill",
+   "url": "https://www.nbcnews.com/nightly-news/video/congress-overrides-trump-s-veto-of-epstein-files-bill-275497029511",
+   "summary": "Nearly every Republican joined Democrats to override the president’s veto of a bill intended to compel the release of more Jeffrey Epstein files. The bill will now become law. NBC News’ Hallie Jackson reports.",
+   "published": "2026-12-18T02:06:01Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
+   "url": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=rss_worldnews",
+   "summary": "As winter descends, the aftereffects of an Israeli strike on a major gas field at the start of the war are kicking in.",
+   "published": "2026-12-18T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "OC pastor charged with wire fraud for allegedly stealing millions of donations",
+   "url": "https://www.cbsnews.com/news/orange-county-pastor-federal-charges-wire-fraud-donations/",
+   "summary": "Matthew Luis Wirgler, 55, allegedly solicited more than $3.3 million from congregants and other donors for church ministries but ended up using most of it on personal expenses, including rent, luxury vehicles and Las Vegas hotel rooms.",
+   "published": "2026-12-18T01:52:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+   "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+   "summary": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
+   "published": "2026-12-18T01:41:29Z",
    "source": "CBS News"
   },
   {
    "title": "Breaking down Lutnick's claims from testimony on chip scandal",
    "url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
    "summary": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
-   "published": "2026-12-18T00:29:00Z",
+   "published": "2026-12-18T01:40:44Z",
    "source": "CBS News"
+  },
+  {
+   "title": "WATCH: Passenger jet nearly collides with van on runway in Australia",
+   "url": "https://abcnews.com/video/139022364/",
+   "summary": "Officials say the driver got lost trying to deliver a package to the airport's fire station.",
+   "published": "2026-12-18T01:18:41Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "published": "2026-12-18T00:32:48Z",
+   "source": "BBC World"
   },
   {
    "title": "Wheelchair users face months of delays when seeking repairs",
@@ -68,13 +356,6 @@
    "source": "NBC News"
   },
   {
-   "title": "103-year-old Pennsylvania hunter took down a black bear and whitetail buck this season while hunting solo",
-   "url": "https://www.foxnews.com/outkick-sports/103-year-old-pennsylvania-hunter-took-down-black-bear-whitetail-buck-season-hunting-solo",
-   "summary": "103-year-old Ray Swingle shot a 130-pound black bear with a crossbow from the blind he built, then took a seven-point deer with his Winchester Model 70.",
-   "published": "2026-12-18T00:22:19Z",
-   "source": "Fox News"
-  },
-  {
    "title": "Teen released in deadly NYC subway attack case",
    "url": "https://www.nbcnews.com/nightly-news/video/teen-released-in-deadly-nyc-subway-attack-case-275490373682",
    "summary": "The 15-year-old charged in connection with Jacky Liang’s death is now released. She is not accused of having directly participated in the beating that killed Liang but she’s been charged with attempted assault of the 42-year-old father. NBC News’ Laura Jarrett reports.",
@@ -82,74 +363,11 @@
    "source": "NBC News"
   },
   {
-   "title": "1 suspect in fatal NYC subway beating of chef ordered released from custody",
-   "url": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915",
-   "summary": "One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia \"Jacky\" Liang appeared in family court Thursday.",
-   "published": "2026-12-18T00:16:01Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump pollster finds reinstating ACA subsidies could be a winning move for GOP, Axios reports",
-   "url": "https://www.cbsnews.com/video/trump-pollster-finds-reinstating-aca-subsidies-could-be-a-winning-move-for-gop-axios-reports/",
-   "summary": "A new survey from President Trump's longtime pollster, Tony Fabrizio, shows the GOP would gain support if the government reinstated enhanced Affordable Care Act subsidies, according to a new report from Axios. Axios White House reporter and CBS News contributor Marc Caputo joins \"The Takeout\" to…",
-   "published": "2026-12-18T00:10:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-   "published": "2026-12-18T00:07:39Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "El-Sayed lays down progressive litmus test for 2028 as far-left faces leadership 'vacuum'",
-   "url": "https://www.foxnews.com/media/el-sayed-lays-down-progressive-litmus-test-2028-progressives-face-leadership-vacuum",
-   "summary": "Sen.-elect Adbul El-Sayed, D-Mich., said he wants a 2028 White House contender who backs Medicare-for-all and taking money out of politics during an interview on MS NOW.",
-   "published": "2026-12-18T00:00:40Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-   "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-   "published": "2026-12-18T00:00:10Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Highlights from Howard Lutnick's Senate testimony over Nvidia chip scandal",
-   "url": "https://www.cbsnews.com/video/highlights-from-commerce-secretary-howard-lutnicks-testimony-over-nvidia-chip-scandal/",
-   "summary": "Commerce Secretary Howard Lutnick faced tough questions from Senators on Thursday over his role in export controls on advanced Nvidia chips. Watch the highlights of the bipartisan grilling.",
-   "published": "2026-12-18T00:00:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "15-year-old charged in the Jacky Liang attack to be released from custody",
-   "url": "https://www.cbsnews.com/news/jacky-liang-murder-parole-court-hearing-teen-charged/",
-   "summary": "A New York judge ruled that the 15-year-old charged in connection with the killing of Jacky Liang will be released from custody.",
-   "published": "2026-12-17T23:59:17Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-   "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-   "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-   "published": "2026-12-17T23:57:19Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-   "url": "https://www.cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "summary": "The Dow Industrials rose more than 1,000 points and the Nasdaq Composite leapt 4% as a tech-driven rally lifted the major averages on Thursday.",
-   "published": "2026-12-17T23:53:32Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
-   "url": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
-   "summary": "The Pentagon is sending hundreds of U.S. troops to Guantánamo Bay for training exercises as Donald Trump pressures Cuba's leadership, officials say.",
-   "published": "2026-12-17T23:43:47Z",
-   "source": "Fox News"
+   "title": "Commerce Secretary Howard Lutnick grilled over NVIDIA chip smuggling",
+   "url": "https://www.nbcnews.com/nightly-news/video/commerce-secretary-howard-lutnick-grilled-over-nvidia-chip-smuggling-275490373600",
+   "summary": "Secretary Lutnick appeared before the Senate Banking Committee and was pressed repeatedly on why the Commerce Department didn’t add the company Megaspeed to its Entity list before last month given concerns that the company was diverting NVIDIA chips to China. NBC News’ Ryan Nobles reports.",
+   "published": "2026-12-18T00:08:31Z",
+   "source": "NBC News"
   },
   {
    "title": "WATCH: What to know about popular skin care trends",
@@ -159,48 +377,6 @@
    "source": "ABC News"
   },
   {
-   "title": "UConn's Dan Hurley and Geno Auriemma disagree over limiting international players in college sports",
-   "url": "https://www.foxnews.com/outkick-sports/uconn-dan-hurley-geno-auriemma-disagree-limiting-international-players-college-sports",
-   "summary": "UConn’s basketball coaches have won 14 national titles between them, but only one thinks Congress should set a limit on international players.",
-   "published": "2026-12-17T23:30:59Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "WWE's Charlotte Flair shares where her 'focus' is with benchmark world title number seemingly in reach",
-   "url": "https://www.foxnews.com/outkick-sports/wwe-charlotte-flair-shares-focus-benchmark-world-title-seemingly-reach",
-   "summary": "Charlotte Flair says her focus is a 15th world title after John Cena said he would shake the hand of the person who wins 18 championships one day.",
-   "published": "2026-12-17T23:30:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Here's the problem with Major League Baseball as league, MLBPA meet again during lockout",
-   "url": "https://www.foxnews.com/outkick-sports/problem-major-league-baseball-league-mlbpa-meet-lockout",
-   "summary": "Former Miami Marlins exec David Samson admitted on \"Foul Territory\" that Major League Baseball revenue sharing millions went to operations, not players.",
-   "published": "2026-12-17T23:23:50Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "published": "2026-12-17T23:22:33Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-   "published": "2026-12-17T23:21:06Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "FDA approves new weekly weight loss drug produced by Novo Nordisk",
-   "url": "https://www.nbcnews.com/video/fda-approves-new-weekly-weight-loss-drug-produced-by-novo-nordisk-275487301789",
-   "summary": "The Food and Drug Administration has approved a new weekly weight loss drug produced by Novo Nordisk, which has shown to help people lose more weight than just with a GLP-1 drug alone.",
-   "published": "2026-12-17T23:17:16Z",
-   "source": "NBC News"
-  },
-  {
    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
    "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
    "summary": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
@@ -208,14 +384,7 @@
    "source": "CNBC"
   },
   {
-   "title": "Chris Simms and Mike Florio erupt in obscenity-laced argument on live NBC Sports broadcast",
-   "url": "https://www.foxnews.com/outkick-sports/chris-simms-mike-florio-erupt-obscenity-laced-argument-live-nbc-sports-broadcast",
-   "summary": "Mike Florio and Chris Simms erupted in an obscenity-laced clash on NBC Sports' Pro Football Talk Live, with one insider saying it could lead to a breakup.",
-   "published": "2026-12-17T23:09:20Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+   "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
    "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
    "summary": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
    "published": "2026-12-17T23:09:06Z",
@@ -229,13 +398,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Multiple systems offline at State Department amid cybersecurity concerns: Official",
-   "url": "https://abcnews.com/Politics/multiple-systems-offline-state-department-amid-cybersecurity-concerns/story?id=139020113",
-   "summary": "The State Department has taken some of its systems offline following concerns about a potential data breach, according to an official familiar with the matter.",
-   "published": "2026-12-17T22:39:17Z",
-   "source": "ABC News"
-  },
-  {
    "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
    "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
    "summary": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
@@ -243,11 +405,11 @@
    "source": "New York Times"
   },
   {
-   "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-   "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-   "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-   "published": "2026-12-17T22:13:02Z",
-   "source": "BBC World"
+   "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+   "url": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+   "summary": "The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”",
+   "published": "2026-12-17T22:25:41Z",
+   "source": "New York Times"
   },
   {
    "title": "The EU fines TikTok $2 billion over its 'addictive' design",
@@ -257,25 +419,11 @@
    "source": "NPR"
   },
   {
-   "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-   "url": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-   "summary": "The City Council approved a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that will regulate the company’s delivery practices.",
-   "published": "2026-12-17T21:55:34Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Congress Overrides Trump’s Veto of Epstein Bill",
+   "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
    "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
    "summary": "The overwhelming votes in both the House and Senate amounted to an extraordinary clash between the president and his party on an issue that has continued to dog him.",
    "published": "2026-12-17T21:51:58Z",
    "source": "New York Times"
-  },
-  {
-   "title": "Judge considers Maduro's ask to throw out case over sovereign immunity",
-   "url": "https://abcnews.com/US/judge-considers-maduros-throw-case-sovereign-immunity/story?id=139015340",
-   "summary": "The former Venezuelan president says he is immune from the federal charges.",
-   "published": "2026-12-17T21:50:38Z",
-   "source": "ABC News"
   },
   {
    "title": "Saudi-Owned Vessel Attacked Off East Africa",
@@ -283,13 +431,6 @@
    "summary": "The strike left at least four sailors missing and expanded the danger zone for commercial shipping in the region.",
    "published": "2026-12-17T21:40:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
-   "published": "2026-12-17T21:33:21Z",
-   "source": "CNBC"
   },
   {
    "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
@@ -306,25 +447,25 @@
    "source": "CNBC"
   },
   {
-   "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
-   "url": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
-   "summary": "Higher bond yields are setting the stage for a solid year in 2027. Where to find value and how to invest.",
-   "published": "2026-12-17T20:58:23Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "At least 13 killed by mudslide in Peruvian Andes",
-   "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-   "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-   "published": "2026-12-17T20:51:07Z",
-   "source": "BBC World"
-  },
-  {
    "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
    "url": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
    "summary": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
    "published": "2026-12-17T20:02:39Z",
    "source": "New York Times"
+  },
+  {
+   "title": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
+   "url": "https://www.nbcnews.com/news/us-news/parents-baby-girl-killed-pet-raccoon-florida-daycare-say-are-heartbrok-rcna615213",
+   "summary": "The parents of a 4-month-old who was mauled and killed by a raccoon at a Florida daycare on Monday said in a statement they are “heartbroken over losing our beautiful baby girl.”",
+   "published": "2026-12-17T19:58:25Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+   "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+   "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+   "published": "2026-12-17T19:58:18Z",
+   "source": "CNBC"
   },
   {
    "title": "WATCH: Woman paralyzed for 12 years walks again using new robotic exoskeleton",
@@ -334,25 +475,18 @@
    "source": "ABC News"
   },
   {
-   "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-   "url": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-   "summary": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
-   "published": "2026-12-17T19:22:20Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Senate and House override Trump's veto of Epstein files bill",
-   "url": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
-   "summary": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report on the final vote tallies and the president's arguments…",
-   "published": "2026-12-17T19:17:53Z",
-   "source": "NBC News"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
    "published": "2026-12-17T19:15:54Z",
    "source": "ABC News"
+  },
+  {
+   "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+   "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+   "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+   "published": "2026-12-17T19:15:04Z",
+   "source": "CNBC"
   },
   {
    "title": "What Is the House of Lords and What Does It Do?",
@@ -367,13 +501,6 @@
    "summary": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
    "published": "2026-12-17T19:04:18Z",
    "source": "NPR"
-  },
-  {
-   "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
-   "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
-   "summary": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
-   "published": "2026-12-17T18:50:46Z",
-   "source": "NBC News"
   },
   {
    "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
@@ -397,39 +524,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "U.K.’s Burnham Plans to Abolish 700-Year-Old House of Lords",
-   "url": "https://www.wsj.com/world/uk/u-k-s-burnham-plans-to-abolish-700-year-old-house-of-lords-628d0dcc?mod=rss_worldnews",
-   "summary": "The planned legislation would be one of the biggest shake-ups of British democracy in centuries.",
-   "published": "2026-12-17T18:08:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "New procrastination research reveals why we do it — and how to prevent it",
-   "url": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028",
-   "summary": "Researchers at NYU developed a mathematical model to explore why we procrastinate, how perfectionism can result in delayed tasks and why certain habits could help.",
-   "published": "2026-12-17T18:05:40Z",
+   "title": "New documentary raises scrutiny over then-Prince Andrew’s role in Jeffrey Epstein scandal",
+   "url": "https://www.nbcnews.com/world/united-kingdom/prince-andrew-jeffrey-epstein-files-documentary-scrutiny-royal-family-rcna615120",
+   "summary": "A new British documentary about Jeffrey Epstein is bringing fresh scrutiny to his relationship with the former Prince Andrew.",
+   "published": "2026-12-17T17:04:57Z",
    "source": "NBC News"
-  },
-  {
-   "title": "What senators learned from Lutnick's testimony on Nvidia AI chip exports",
-   "url": "https://www.nbcnews.com/video/what-senators-learned-from-lutnick-s-testimony-on-nvidia-ai-chip-exports-275454021816",
-   "summary": "During a Senate Banking Committee hearing, lawmakers questioned Commerce Secretary Howard Lutnick on his handling and oversight of Nvidia chip exports that may have been diverted to China. NBC News' reporters have details on what Lutnick had to say about the economic and political impact of…",
-   "published": "2026-12-17T17:34:58Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "International Criminal Court Unseals Arrest Warrants for Two Venezuelan Officials",
-   "url": "https://www.wsj.com/world/americas/international-criminal-court-unseals-arrest-warrants-for-two-venezuelan-officials-23436d04?mod=rss_worldnews",
-   "summary": "The military intelligence officers, who are accused of running secret prisons under Nicolás Maduro, still hold senior positions in the government of Delcy Rodríguez.",
-   "published": "2026-12-17T17:26:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Five countries first to receive cash from UN loss and damage climate fund",
-   "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-   "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-   "published": "2026-12-17T16:38:34Z",
-   "source": "BBC World"
   },
   {
    "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
@@ -446,25 +545,11 @@
    "source": "NPR"
   },
   {
-   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-   "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-   "published": "2026-12-17T15:55:52Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Clean Cooking Eclipses Climate Change for World Leaders",
    "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews",
    "summary": "Plus: 12 hours of terror aboard a tanker attacked twice by Iran, and data centers in Indiana are lowering power bills.",
    "published": "2026-12-17T14:22:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "WATCH: Airport staff gets 5-year-old girl's stuffed otter home",
-   "url": "https://abcnews.com/video/138999459/",
-   "summary": "ABC News' Danny New explains how a group of dedicated airport employees helped reunite a young girl with her otter plushie.",
-   "published": "2026-12-17T12:17:15Z",
-   "source": "ABC News"
   },
   {
    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
@@ -481,40 +566,12 @@
    "source": "NPR"
   },
   {
-   "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-   "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-   "published": "2026-12-17T11:20:14Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-   "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-   "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-   "published": "2026-12-17T10:22:33Z",
-   "source": "NPR"
-  },
-  {
-   "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-   "url": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-   "summary": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
-   "published": "2026-12-17T10:04:30Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats",
    "url": "https://www.wsj.com/world/middle-east/iran-widens-strikes-to-hit-vessels-carrying-everything-from-gas-to-goats-7fbb234b?mod=rss_worldnews",
    "summary": "The escalation has left a trail of damage and injuries but hasn’t stopped the U.S.-backed flow of oil.",
    "published": "2026-12-17T02:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Havana residents decry mountains of rotting trash",
-   "url": "https://www.nbcnews.com/video/havana-residents-decry-mountains-of-rotting-trash-275279941897",
-   "summary": "As heaps of rotting garbage pile up, Cubans worry about the health hazards and are skeptical a new law that allows the government to charge a fee for garbage collection will bring them relief.",
-   "published": "2026-12-15T04:24:20Z",
-   "source": "NBC News"
   }
  ],
- "updated": "2026-12-18T00:47:14Z"
+ "updated": "2026-12-18T09:50:47Z"
 }
