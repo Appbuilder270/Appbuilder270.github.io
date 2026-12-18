@@ -12,109 +12,347 @@
  ],
  "headlines": [
   {
-   "title": "The Fine Line Between Justice and Vengeance | Case by Case | \"48 Hours\" Podcast",
-   "url": "https://www.cbsnews.com/video/121826-48-hours-case-by-case-episode-35/",
-   "summary": "\"48 Hours\" correspondent Erin Moriarty and director Lynn Novick sit down to discuss victims, vengeance, and the meaning of justice in America. Novick explores these topics as in her four-part PBS documentary \"Crime and Punishment in America,\" executive produced by Ken Burns and Sam Pollard. In this…",
-   "published": "2026-12-19T00:00:00Z",
+   "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+   "url": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+   "summary": "Luigi Mangione was sentenced Friday to 35 years and five months in prison in the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+   "published": "2026-12-18T22:10:23Z",
    "source": "CBS News"
+  },
+  {
+   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+   "published": "2026-12-18T22:02:13Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "The Trump administration can’t escape Nvidia: From the Politics Desk",
+   "url": "https://www.nbcnews.com/politics/politics-news/trump-administration-cant-escape-nvidia-politics-desk-rcna615403",
+   "summary": "Welcome to From the Politics Desk, a daily newsletter that brings you the NBC News Politics team’s latest reporting and analysis from the White House, Capitol Hill and the campaign trail.",
+   "published": "2026-12-18T22:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years in UnitedHealthcare CEO killing",
+   "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
+   "summary": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
+   "published": "2026-12-18T21:58:13Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "‘New Age Moses’ charged with defrauding his followers out of millions",
+   "url": "https://www.nbcnews.com/news/us-news/new-age-moses-charged-defrauding-followers-millions-rcna615363",
+   "summary": "A beachfront home in the California resort city of Laguna Beach.",
+   "published": "2026-12-18T21:57:14Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years, 5 months in prison for killing Brian Thompson | Special Report",
+   "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-brian-thompson/",
+   "summary": "Luigi Mangione was sentenced Friday in federal court to 35 years and 5 months in prison in the killing of UnitedHealthcare CEO Brian Thompson. Mangione had pleaded guilty to stalking Thompson, which led to his death in 2024. Tony Dokoupil anchors a CBS News special report.",
+   "published": "2026-12-18T21:56:48Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
+   "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
+   "summary": "After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.",
+   "published": "2026-12-18T21:54:51Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Rihanna testified she was inches from bullet hole in shooting of her L.A. home",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/rihanna-testified-was-inches-bullet-hole-shooting-l-home-rcna615402",
+   "summary": "Rihanna told a Los Angeles grand jury that a bullet came dangerously close to her in a shooting at her home months earlier.",
+   "published": "2026-12-18T21:53:48Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
+   "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+   "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+   "published": "2026-12-18T21:53:16Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Potential 2028 Dem compares ICE-involved shootings to Iran regime slaughter of protesters",
+   "url": "https://www.foxnews.com/politics/potential-2028-dem-compares-ice-involved-shootings-iran-regime-slaughter-protesters",
+   "summary": "Kentucky Gov. Andrew Beshear sparked backlash after comparing ICE shootings to Iran killing protesters on his podcast, fueling 2028 primary buzz.",
+   "published": "2026-12-18T21:49:39Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Manhunt underway for murder suspect who escaped from hospital in scrubs: Police",
+   "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008",
+   "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
+   "published": "2026-12-18T21:49:34Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Appeals court overturns Richard Allen's convictions in Delphi murders",
+   "url": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/",
+   "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
+   "published": "2026-12-18T21:45:55Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+   "published": "2026-12-18T21:45:15Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
+   "summary": "The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.",
+   "published": "2026-12-18T21:41:30Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Luigi Mangione apologizes to his family, Brian Thompson's relatives at sentencing hearing",
+   "url": "https://www.cbsnews.com/video/luigi-mangione-apologizes-to-his-family-brian-thompsons-relatives-at-sentencing-hearing/",
+   "summary": "Luigi Mangione spoke out in court Friday ahead of his sentencing on federal charges for stalking United Healthcare CEO Brian Thompson, which led to his death in 2024. Mangione took responsibility for the crime but called out healthcare companies for being \"too powerful.\" CBS News' Anna Schecter and…",
+   "published": "2026-12-18T21:39:51Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+   "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
+   "published": "2026-12-18T21:38:05Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO Brian Thompson",
+   "url": "https://www.nbcnews.com/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-brian-thompson-275545669585",
+   "summary": "Luigi Mangione was sentenced to more than 35 years in prison by a federal judge after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York street in December 2024. NBC News' Laura Jarrett and Misty Marris explain why this outcome is a win for Mangione and his…",
+   "published": "2026-12-18T21:37:19Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+   "url": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+   "summary": "Lawmakers from Marine Le Pen’s far-right party kept the government afloat, allowing €47 billion in spending cuts and tax increases to pass before year-end",
+   "published": "2026-12-18T21:37:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "LIVE: Luigi Mangione's sentencing hearing: ABC News Live",
+   "url": "https://abcnews.com/video/41463246/",
+   "summary": "24/7 coverage of breaking news and live events",
+   "published": "2026-12-18T21:36:18Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Convictions in Delphi double murder case overturned by appeals court",
+   "url": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868",
+   "summary": "Richard Allen was accused of killing Abby Williams and Libby German in 2017.",
+   "published": "2026-12-18T21:34:35Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "How Two Citigroup Employees Pushed the Bank Into a $1 Billion Russian Scheme",
+   "url": "https://www.wsj.com/finance/banking/how-two-citigroup-employees-pushed-the-bank-into-a-1-billion-russian-scheme-46e0bb5b?mod=rss_worldnews",
+   "summary": "Citi’s staffers led it to lend to a Czech steel mill secretly controlled by a Russian state lender, prosecutors say.",
+   "published": "2026-12-18T21:32:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Rep Luna pushes for ballistics test on alleged second RFK assassination weapon: 'They got away with it'",
+   "url": "https://www.foxnews.com/politics/rep-luna-pushes-ballistics-test-alleged-second-rfk-assassination-weapon-they-got-away-with-it",
+   "summary": "Rep. Anna Paulina Luna says the House declassification task force faces shutdown as California refuses to release original RFK assassination bullets.",
+   "published": "2026-12-18T21:29:42Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+   "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+   "summary": "Prosecutors recommended a life sentence, and Mangione's lawyers asked for no more than 25 years in prison.",
+   "published": "2026-12-18T21:28:48Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "7 last-minute tech gifts your family and friends will be excited to unwrap",
+   "url": "https://www.foxnews.com/lifestyle/7-last-minute-tech-gifts-your-family-friends-excited-unwrap",
+   "summary": "From sunrise alarm clocks for the adults to karaoke machines for the whole family, these last-minute gifts are sure to bring a little extra joy on Christmas morning.",
+   "published": "2026-12-18T21:25:22Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+   "summary": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.",
+   "published": "2026-12-18T21:22:35Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
+   "url": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
+   "summary": "Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.",
+   "published": "2026-12-18T21:20:51Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+   "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+   "published": "2026-12-18T21:18:24Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "WNBA celebrates partnership with foundation that backed transgender athletes in girls' sports",
+   "url": "https://www.foxnews.com/outkick-sports/wnba-celebrates-partnership-foundation-backed-transgender-athletes-girls-sports",
+   "summary": "The WNBA honored the Minnesota Lynx for raising $19,000 for the Women's Foundation of Minnesota, a group that backs transgender athletes in girls sports.",
+   "published": "2026-12-18T21:16:49Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Natalee Holloway’s death under new investigation as Dutch authorities build case against Joran van der Sloot",
+   "url": "https://www.foxnews.com/us/natalee-holloway-death-new-investigation-dutch-authorities-build-case-joran-van-der-sloot",
+   "summary": "Beth Holloway filed a murder complaint against Joran van der Sloot in Amsterdam, and Dutch prosecutors say the Natalee Holloway case is ongoing.",
+   "published": "2026-12-18T21:15:12Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Country singer and lifelong hunter Shane Profitt explains why his music 'all starts in the woods'",
+   "url": "https://www.foxnews.com/outkick-sports/country-singer-lifelong-hunter-shane-profitt-explains-why-his-music-all-starts-woods",
+   "summary": "Shane Profitt keeps a fishing rod in his guitar case, chasing smallmouth bass on the Duck River and drawing song ideas from life in the deer stand.",
+   "published": "2026-12-18T21:06:37Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Focus groups: Voters explain Democratic wins in South Carolina and Kansas — and what they want next",
+   "url": "https://www.nbcnews.com/politics/2026-election/focus-groups-voters-explain-democratic-wins-south-carolina-kansas-want-rcna614917",
+   "summary": "Deep frustration with President Donald Trump and the direction of the country united two disparate groups of midterm voters behind Democrats last month.",
+   "published": "2026-12-18T21:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Missing this year-end retirement deadline can cost you thousands",
+   "url": "https://www.cbsnews.com/news/rmd-deadline-retirees-irs-penalty-vanguard/",
+   "summary": "Americans 73 and older have until Dec. 31 to complete a mandatory withdrawal from their 401(k) accounts or risk getting stuck with a hefty fine.",
+   "published": "2026-12-18T20:56:13Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Ella Langley admits she was terrified of speaking about Jesus in country music industry",
+   "url": "https://www.foxnews.com/entertainment/ella-langley-admits-terrified-speaking-jesus-country-music-industry",
+   "summary": "Ella Langley revealed a terrifying panic attack and an unforgettable Uber ride gave her the courage to stop hiding her faith in Jesus from the world.",
+   "published": "2026-12-18T20:54:08Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "WATCH: Enslaved man’s pottery returned to his family",
+   "url": "https://abcnews.com/video/139041203/",
+   "summary": "The family of “Dave the Potter,” who lived in the 1800s, learned of their ancestor’s famous work through a genealogist.",
+   "published": "2026-12-18T20:52:10Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "First lawsuits filed seeking more Epstein records under new law",
+   "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+   "summary": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law.",
+   "published": "2026-12-18T20:48:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "David Letterman says he would never work for Skydance's David Ellison, calls his staff 'suck-ups'",
+   "url": "https://www.foxnews.com/media/david-letterman-says-never-work-skydance-david-ellison-calls-staff-suck-ups",
+   "summary": "David Letterman says he would never work for Skydance's David Ellison, calling those who do \"suck-ups\" as his CBS feud over Colbert's canceled show rages on.",
+   "published": "2026-12-18T20:40:17Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
+   "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+   "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+   "published": "2026-12-18T20:23:54Z",
+   "source": "BBC World"
   },
   {
    "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
    "url": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
    "summary": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-   "published": "2026-12-18T17:43:00Z",
+   "published": "2026-12-18T20:11:03Z",
    "source": "New York Times"
   },
   {
-   "title": "Luigi Mangione awaits federal sentencing inside NYC courtroom",
-   "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
-   "summary": "Luigi Mangione will be sentenced Friday morning after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
-   "published": "2026-12-18T17:42:30Z",
-   "source": "CBS News"
+   "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
+   "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
+   "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
+   "published": "2026-12-18T20:04:00Z",
+   "source": "Wall Street Journal"
   },
   {
-   "title": "Live Updates: ‘We Are Jacky’ Family and Officials Proclaim at Liang’s Funeral",
-   "url": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
-   "summary": "Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani",
-   "published": "2026-12-18T17:42:05Z",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+   "published": "2026-12-18T19:58:58Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+   "published": "2026-12-18T19:57:35Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+   "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+   "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+   "published": "2026-12-18T19:55:02Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+   "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+   "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+   "published": "2026-12-18T19:25:48Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+   "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+   "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country.",
+   "published": "2026-12-18T19:24:04Z",
    "source": "New York Times"
   },
   {
-   "title": "Brian Thompson's widow describes 'overwhelming grief' in sentencing of Luigi Mangione",
-   "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
-   "summary": "After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.",
-   "published": "2026-12-18T17:40:25Z",
+   "title": "WATCH: Man with hearing loss proposes after his cochlear implant is activated",
+   "url": "https://abcnews.com/video/139042696/",
+   "summary": "Moments after Dr. Reid Kelly’s device was activated, he surprised his girlfriend Kyra with a marriage proposal.",
+   "published": "2026-12-18T19:16:47Z",
    "source": "ABC News"
   },
   {
-   "title": "Fox News AI Newsletter: Residents told to stock up on key supplies",
-   "url": "https://www.foxnews.com/tech/fox-news-ai-newsletter-residents-told-stock-key-supplies",
-   "summary": "Fox News Artificial Intelligence newsletter covers nations urging citizens to stockpile food, water and cash as officials warn digital outages.",
-   "published": "2026-12-18T17:40:17Z",
-   "source": "Fox News"
+   "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+   "published": "2026-12-18T19:09:26Z",
+   "source": "BBC World"
   },
   {
-   "title": "Updated next NFL coach fired odds: Shane Steichen leads a crowded hot seat heading into Week 15",
-   "url": "https://www.foxnews.com/outkick-betting/updated-next-nfl-coach-fired-odds-shane-steichen-leads-crowded-hot-seat-heading-week-15",
-   "summary": "Updated odds on the next NFL head coach to be fired, with Shane Steichen, Aaron Glenn, Todd Bowles and Brian Schottenheimer leading the hot seat board.",
-   "published": "2026-12-18T17:40:09Z",
-   "source": "Fox News"
+   "title": "Eight Charts Showing How Trump’s Trade Breakup Will Outlast Him",
+   "url": "https://www.wsj.com/economy/trade/eight-charts-showing-how-trumps-trade-breakup-will-outlast-him-7494854f?mod=rss_worldnews",
+   "summary": "Watch WSJ Brussels Bureau Chief Dan Michaels explain how Trump’s trade policies have created a long-lasting economic rift between the U.S. and its allies.",
+   "published": "2026-12-18T19:02:00Z",
+   "source": "Wall Street Journal"
   },
   {
-   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-   "published": "2026-12-18T17:37:18Z",
-   "source": "CNBC"
+   "title": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+   "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews",
+   "summary": "Trucking in eggs and importing trees by jet, the emirate is trying to get around Iran’s intensifying attacks on the Strait of Hormuz.",
+   "published": "2026-12-18T18:17:00Z",
+   "source": "Wall Street Journal"
   },
   {
-   "title": "Jobless benefits came \"like clockwork\" until cyberattacks hit",
-   "url": "https://www.cbsnews.com/news/cyberattacks-shut-state-unemployment-systems-benefits/",
-   "summary": "A laid-off Connecticut carpenter who didn't receive her $700 weekly jobless benefit says she's in a \"pretty terrifying\" bind.",
-   "published": "2026-12-18T17:36:48Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-   "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-   "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-   "published": "2026-12-18T17:34:21Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
-   "url": "https://www.foxnews.com/politics/trump-congress-supreme-court-justices-forced-sell-stocks-under-sweeping-bipartisan-proposal",
-   "summary": "The new Gillibrand-Moody bill would force Congress, Trump, the Supreme Court and Fed officials to divest stocks, crypto and memecoins in 90 days.",
-   "published": "2026-12-18T17:27:44Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Heiress tied to pardon controversy appeared at Trump's G20 dinner",
-   "url": "https://www.cbsnews.com/news/billionaire-heiress-trump-pardon-controversy-g20-dinner/",
-   "summary": "Isabela Herrera, who donated millions to a pro-Trump super PAC before her father was pardoned, dined at Mar-a-Lago on Monday.",
-   "published": "2026-12-18T17:18:33Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG",
-   "url": "https://www.foxnews.com/politics/dhs-failed-review-740-flagged-afghans-biden-program-one-parolee-terrorism-record-ig",
-   "summary": "The Inspector General found DHS failed to consistently vet Afghan parolees under Operation Allies Welcome, flagging nearly 94,000 derogatory indicators.",
-   "published": "2026-12-18T17:17:26Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Richard Allen’s Delphi murders convictions tossed in killings of teen girls",
-   "url": "https://www.foxnews.com/us/richard-allen-delphi-murders-convictions-tossed-killings-teen-girls",
-   "summary": "The Indiana Court of Appeals ruled Richard Allen did not get a fair trial in the Delphi murders, barring prosecutors from using his prison confessions.",
-   "published": "2026-12-18T17:14:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Indiana vs. BYU college football playoff preview favors the under 44.5 in first-round matchup",
-   "url": "https://www.foxnews.com/outkick-betting/indiana-vs-byu-college-football-playoff-preview-favors-under-44-5-first-round-matchup",
-   "summary": "Bear Bachmeier's 2,631 passing yards lead the BYU Cougars against the Indiana Hoosiers as the College Football Playoffs first round kicks off.",
-   "published": "2026-12-18T17:12:34Z",
-   "source": "Fox News"
+   "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+   "url": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+   "summary": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
+   "published": "2026-12-18T17:27:15Z",
+   "source": "New York Times"
   },
   {
    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -124,46 +362,11 @@
    "source": "CNBC"
   },
   {
-   "title": "Best Sportsbook Promos for Indiana vs BYU: Claim $2000 in Bonuses Ahead of the College Football Playoff Opener",
-   "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-indiana-vs-byu-claim-2000-bonuses-ahead-college-football-playoff-opener",
-   "summary": "The best sportsbook promos for Indiana vs BYU in the College Football Playoff opener, with more than $2,000 in bonuses from BetMGM, Fanatics, FanDuel, Betr and ParlayPlay.",
-   "published": "2026-12-18T17:09:08Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Appeals court overturns Richard Allen's convictions in Delphi murders",
-   "url": "https://www.cbsnews.com/news/richard-allen-convictions-overturned-delphi-murders-indiana/",
-   "summary": "An Indiana appeals court has overturned Richard Allen's convictions for the 2017 murders of Libby German and Abby Williams in Delphi.",
-   "published": "2026-12-18T17:06:08Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-   "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-   "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-   "published": "2026-12-18T17:02:45Z",
+   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+   "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+   "published": "2026-12-18T17:09:50Z",
    "source": "CNBC"
-  },
-  {
-   "title": "Retailers pull AI toys after tests find talk of sex and knives",
-   "url": "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
-   "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season.",
-   "published": "2026-12-18T17:00:37Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Inside Knoxville’s CFP frenzy as Tennessee and Iowa take their vicious social media feud into Neyland Stadium",
-   "url": "https://www.foxnews.com/outkick-sports/inside-knoxvilles-cfp-frenzy-tennessee-iowa-take-vicious-social-media-feud-neyland-stadium",
-   "summary": "The Tennessee Volunteers and Hawkeyes fanbases waged a two-week social media war before the CFP game at Neyland Stadium, where the winner heads to Dallas.",
-   "published": "2026-12-18T16:59:05Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Convictions in Delphi double murder case overturned by appeals court",
-   "url": "https://abcnews.com/US/convictions-delphi-murder-case-overturned-appeals-court/story?id=139037868",
-   "summary": "Richard Allen was accused of killing Abby Williams and Libby German in 2017.",
-   "published": "2026-12-18T16:58:24Z",
-   "source": "ABC News"
   },
   {
    "title": "Mayor Mamdani and Gov. Hochul pay tribute to Liang 'Jacky' Jie Cai",
@@ -187,74 +390,11 @@
    "source": "ABC News"
   },
   {
-   "title": "WATCH: Soccer star Erling Haaland goes undercover as Santa",
-   "url": "https://abcnews.com/video/139032794/",
-   "summary": "Haaland dressed up as Santa Claus and visited the biggest mall in Manchester, England, handing out Christmas gifts. See the reactions from children as they realize Santa is actually a World Cup star.",
-   "published": "2026-12-18T16:46:37Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "16 migrants, including 8 children, dead in shipwreck off Italian island",
-   "url": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-   "published": "2026-12-18T16:35:53Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Google launches Gemini Helium AI model that can cut coding costs",
-   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-   "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
-   "published": "2026-12-18T16:35:38Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-   "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-   "summary": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
-   "published": "2026-12-18T16:35:37Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Senate passes 5-year farm bill to shore up food and agriculture support",
-   "url": "https://abcnews.com/US/wireStory/senate-nearing-passage-5-year-farm-bill-bolster-139038505",
-   "summary": "The Senate has overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation’s nutrition assistance program",
-   "published": "2026-12-18T16:34:20Z",
-   "source": "ABC News"
-  },
-  {
    "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
    "url": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
    "summary": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
    "published": "2026-12-18T16:34:16Z",
    "source": "New York Times"
-  },
-  {
-   "title": "What defined the health industry in 2026 — and what to expect in 2027",
-   "url": "https://www.cbsnews.com/news/health-news-2026-2027-glp-1-costs-outbreaks/",
-   "summary": "Here's a look back on the health developments that made headlines in 2026, and what might make the news in 2027.",
-   "published": "2026-12-18T16:32:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
-   "url": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
-   "summary": "The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.",
-   "published": "2026-12-18T16:26:21Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-   "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-   "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-   "published": "2026-12-18T16:24:32Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
-   "url": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
-   "summary": "Constellation Energy's strong earnings, nuclear power expansion and growing electricity demand present a buying opportunity as data center concerns weigh on shares.",
-   "published": "2026-12-18T16:23:08Z",
-   "source": "CNBC"
   },
   {
    "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
@@ -278,24 +418,10 @@
    "source": "BBC World"
   },
   {
-   "title": "Senate passes farm bill that delays some SNAP cuts, sending measure to Trump",
-   "url": "https://www.nbcnews.com/politics/congress/senate-passes-farm-bill-delays-snap-cuts-sending-measure-trump-rcna614507",
-   "summary": "The Senate voted 88-9 Friday to pass a sweeping farm bill setting agriculture and food assistance policy for the next five years, sending the measure to President Donald Trump to become law.",
-   "published": "2026-12-18T15:48:34Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
    "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
    "summary": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
-   "published": "2026-12-18T15:46:01Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Five Stunning Prices Approved by Medical Arbitrators",
-   "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-   "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
-   "published": "2026-12-18T15:38:30Z",
+   "published": "2026-12-18T15:46:02Z",
    "source": "New York Times"
   },
   {
@@ -306,32 +432,11 @@
    "source": "NPR"
   },
   {
-   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-   "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-   "published": "2026-12-18T15:16:26Z",
-   "source": "BBC World"
-  },
-  {
    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
    "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
    "summary": "",
    "published": "2026-12-18T15:15:23Z",
    "source": "CNBC"
-  },
-  {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "published": "2026-12-18T14:48:16Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "US man who faced nine execution dates told by judge he can walk free from court",
-   "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-   "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-   "published": "2026-12-18T14:43:54Z",
-   "source": "BBC World"
   },
   {
    "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
@@ -355,13 +460,6 @@
    "source": "NPR"
   },
   {
-   "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
-   "url": "https://www.today.com/video/elizabeth-holmes-files-motion-to-vacate-fraud-conviction-275513413848",
-   "summary": "Lawyers for imprisoned Theranos founder Elizabeth Holmes are requesting her fraud conviction be vacated, accusing the government of suppressing evidence during her trial that she says would vindicate her. NBC’s Liz Kreutz reports for TODAY.",
-   "published": "2026-12-18T13:04:15Z",
-   "source": "NBC News"
-  },
-  {
    "title": "The organization Charlie Kirk founded looks to a post-Trump future",
    "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
    "summary": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
@@ -369,46 +467,11 @@
    "source": "NPR"
   },
   {
-   "title": "What Is the House of Lords and What Does It Do?",
-   "url": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews",
-   "summary": "The British government plans to abolish the second chamber where nobility, bishops and men and women of note have scrutinized legislation for centuries.",
-   "published": "2026-12-18T12:52:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "Justin Timberlake tells documentary he was abused as a toddler",
    "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
    "summary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
    "published": "2026-12-18T12:49:23Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Luigi Mangione to Be Sentenced for Killing UnitedHealthcare CEO",
-   "url": "https://www.today.com/video/luigi-mangione-to-be-sentenced-for-killing-unitedhealthcare-ceo-275511877604",
-   "summary": "Luigi Mangione is set to be sentenced by a federal judge Friday after admitting to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a New York City street in December 2024. Prosecutors have asked for a life sentence, while Mangione’s team have asked for 25 years. NBC’s Sam Brock…",
-   "published": "2026-12-18T12:39:55Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Eight people die as floods hit Tanzania's main city",
-   "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-   "published": "2026-12-18T12:34:50Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Howard Lutnick Shifts Blame for Nvidia Chips Ending Up in China",
-   "url": "https://www.today.com/video/howard-lutnick-says-alice-huang-indictment-coming-very-soon-275511365915",
-   "summary": "A defiant Commerce Secretary Howard Lutnick faced a bipartisan grilling on Capitol Hill over how Nvidia’s AI chips ended up in China, repeatedly trying to blame other Trump administration officials for delaying export restrictions on those chips. NBC’s Ryan Nobles reports for TODAY.",
-   "published": "2026-12-18T12:33:56Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Senate and House Override Trump’s Veto of Epstein Files Bill",
-   "url": "https://www.today.com/video/epstein-files-bill-becomes-law-in-stunning-rebuke-of-trump-275511877514",
-   "summary": "The Republican-led House and Senate voted Thursday to override President Donald Trump’s veto of the Epstein Files bill, with the measure now officially a law. The scale of the rebuke stands out as the largest override of a presidential veto in generations. NBC’s Kelly O’Donnell reports for TODAY.",
-   "published": "2026-12-18T12:24:42Z",
-   "source": "NBC News"
   },
   {
    "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
@@ -423,41 +486,6 @@
    "summary": "A medical team treating Roger, a chimpanzee in Florida, says he is the first of his kind in the world to receive a pacemaker in a first-of-its-kind procedure.",
    "published": "2026-12-18T11:32:14Z",
    "source": "ABC News"
-  },
-  {
-   "title": "WATCH: Major last-mile shipper abruptly suspends US shipments amid holiday peak",
-   "url": "https://abcnews.com/video/139031912/",
-   "summary": "A last-mile shipping company called UniUni has temporarily suspended new U.S. shipments until further notice, according to a notice to retailers.",
-   "published": "2026-12-18T11:17:09Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Why U.S. Allies Want Nuclear-Powered Subs",
-   "url": "https://www.wsj.com/world/asia/why-u-s-allies-want-nuclear-powered-subs-c6a1ce11?mod=rss_worldnews",
-   "summary": "Japan is the latest nation to covet the long-range vessels as Asia-Pacific nations seek a deterrent against China and Russia.",
-   "published": "2026-12-18T11:09:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
-   "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
-   "summary": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
-   "published": "2026-12-18T10:00:50Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-   "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-   "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-   "published": "2026-12-18T08:22:27Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "published": "2026-12-18T07:48:21Z",
-   "source": "BBC World"
   },
   {
    "title": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
@@ -481,34 +509,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Saudi-Owned Vessel Attacked Off East Africa",
-   "url": "https://www.wsj.com/world/middle-east/saudi-owned-vessel-sinks-after-being-attacked-off-east-africa-ba2e507b?mod=rss_worldnews",
-   "summary": "The strike left at least four sailors missing and expanded the danger zone for commercial shipping in the region.",
-   "published": "2026-12-17T21:40:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "LIVE: ABC News Live",
-   "url": "https://abcnews.com/video/41463246/",
-   "summary": "24/7 coverage of breaking news and live events",
-   "published": "2026-12-17T19:15:54Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Errant Strike Inflames Debate Over Israel’s Controversial Presence in Syria",
-   "url": "https://www.wsj.com/world/middle-east/israel-debates-its-position-in-syria-after-errant-strike-kills-u-n-troops-a85934ff?mod=rss_worldnews",
-   "summary": "The strategic value of the buffer zone, established after the Assad regime fell, is questioned even inside Israel after an errant artillery strike killed four United Nations peacekeepers.",
-   "published": "2026-12-17T18:13:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Clean Cooking Eclipses Climate Change for World Leaders",
-   "url": "https://www.wsj.com/business/energy-oil/clean-cooking-eclipses-climate-change-for-world-leaders-36f578d6?mod=rss_worldnews",
-   "summary": "Plus: 12 hours of terror aboard a tanker attacked twice by Iran, and data centers in Indiana are lowering power bills.",
-   "published": "2026-12-17T14:22:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "A rare inside look at Wisconsin Amish Country’s massive measles outbreak",
    "url": "https://www.nbcnews.com/now/video/a-rare-inside-look-at-wisconsin-amish-country-s-massive-measles-outbreak-275323461564",
    "summary": "Wisconsin is in the middle of the nation’s worst measles outbreak in more than three decades. Nonstop house calls from nurses are helping to keep some of the sickest measles patients out of the hospital. NBC News' Erika Edwards reports.",
@@ -516,5 +516,5 @@
    "source": "NBC News"
   }
  ],
- "updated": "2026-12-18T17:45:22Z"
+ "updated": "2026-12-18T22:11:21Z"
 }
