@@ -5,6 +5,7 @@
   "ABC News",
   "CNBC",
   "Fox News",
+  "ESPN",
   "BBC World",
   "NPR",
   "New York Times",
@@ -12,18 +13,333 @@
  ],
  "headlines": [
   {
-   "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
-   "url": "https://www.foxnews.com/outkick-sports/bills-take-down-bears-potential-super-bowl-preview-become-first-team-afc-clinch-playoff-spot",
-   "summary": "The potential Super Bowl preview delivered as the Buffalo Bills-Chicago Bears thriller ended with Josh Allen's four-touchdown night and a playoff berth.",
-   "published": "2026-12-20T05:10:17Z",
+   "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+   "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+   "summary": "The Iran war has shattered confidence in the Strait of Hormuz. Gulf states are making major investments to reduce their dependence on the east-west passageway.",
+   "published": "2026-12-20T12:33:47Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "New Berkshire buys push its Delta stake above 10%",
+   "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+   "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+   "published": "2026-12-20T12:30:21Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+   "summary": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+   "published": "2026-12-20T12:26:37Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Despite Hidalgo's fiery heroics, Irish handed 1st loss of season in Vegas by USC",
+   "url": "https://www.espn.com/womens-college-basketball/story/_/id/50836666/notre-dame-loses-usc-hannah-hidalgo-heroics",
+   "summary": "No. 5 Notre Dame suffered its 1st loss of the season despite an outstanding effort from Hannah Hidalgo, losing 86-75 to No. 4 USC at the Players Era Showcase.",
+   "published": "2026-12-20T12:22:33Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Sources: Packers brass not focused on LaFleur job status amid recent struggles",
+   "url": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
+   "summary": "The Packers are not focused on coach Matt LaFleur's job status and will table any organizational analysis until after the season, according to sources.",
+   "published": "2026-12-20T12:20:39Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Senate passes college sports bill; NCAA calls it 'huge win' for athletes",
+   "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+   "summary": "The U.S. Senate voted 71-27 early Sunday morning to approve the Protect College Sports Act, sending the bill to President Donald Trump in a move the NCAA hailed as \"a huge win\" for student-athletes.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Castellanos' improbable journey ends in heartbreak as Texas Tech falls in 2OT",
+   "url": "https://www.espn.com/college-football/story/_/id/50836154/thomas-castellanos-texas-tech-suffer-heartbreak-cfp-loss-miami",
+   "summary": "After winning another legal battle to take the field, Thomas Castellanos came up one play short of leading Texas Tech past Miami in a 35-33 double-overtime loss.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Miami rallies from brink, stuns Texas Tech in 2OT to reach CFP quarterfinals",
+   "url": "https://www.espn.com/college-football/story/_/id/50835070/mensah-miami-complete-comeback-stun-texas-tech-2ot",
+   "summary": "With a 3.3% chance to win in the final minute of regulation, Miami rallied behind Darian Mensah to beat Texas Tech 35-33 and set up a CFP quarterfinal with Utah.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "NBA to strip Bucks of two first-round picks for Trent deal",
+   "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+   "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Bills outlast Bears, improve to 4-0 against juggernaut NFC North",
+   "url": "https://www.espn.com/nfl/story/_/id/50835505/buffalo-bills-hold-outlast-chicago-bears-get-12-2",
+   "summary": "With another imperfect performance that was simply strong enough to get the job done, the 12-2 Buffalo Bills posted a 34-28 victory over the Chicago Bears at Highmark Stadium on Saturday night, moving to 4-0 this season against the juggernaut NFC North.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+   "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+   "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
+   "published": "2026-12-20T12:20:05Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+   "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+   "published": "2026-12-20T12:15:01Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+   "url": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+   "summary": "As benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+   "published": "2026-12-20T12:10:36Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Kate Middleton calls the shots behind palace doors as Prince William rejects parents’ mistakes: experts",
+   "url": "https://www.foxnews.com/entertainment/kate-middleton-calls-shots-behind-palace-doors-prince-william-rejects-parents-mistakes-experts",
+   "summary": "Royal experts say Kate Middleton \"runs the roost\" behind palace doors, and Prince William embraces her influence after lessons from his parents' marriage.",
+   "published": "2026-12-20T12:00:47Z",
    "source": "Fox News"
   },
   {
-   "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
-   "url": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
-   "summary": "Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.",
-   "published": "2026-12-20T05:09:47Z",
+   "title": "From 'smoke object' to missile lock on thin air: 10 weirdest Pentagon UFO reports",
+   "url": "https://www.foxnews.com/us/smoke-object-missile-lock-thin-air-10-weirdest-pentagon-ufo-reports",
+   "summary": "The Department of War's UAP files include 1952 Pentagon audio of Maj. Gen. John A. Samford saying the Air Force couldn't explain roughly 20% of reports.",
+   "published": "2026-12-20T12:00:07Z",
    "source": "Fox News"
+  },
+  {
+   "title": "Why the Minnesota Vikings can cover against the Detroit Lions on Sunday Night Football",
+   "url": "https://www.foxnews.com/outkick-betting/why-minnesota-vikings-cover-detroit-lions-sunday-night-football",
+   "summary": "Jahmyr Gibbs was limited at Wednesday's practice as the Detroit Lions prepare to face the Minnesota Vikings' top defense on Sunday Night Football.",
+   "published": "2026-12-20T12:00:05Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Border Patrol agent’s murder case tests where deadly force crosses the line into criminal conduct",
+   "url": "https://www.foxnews.com/politics/border-patrol-agent-murder-case-tests-deadly-force-crosses-line-criminal-conduct",
+   "summary": "Border Patrol agent Jesus Ochoa faces two counts of second-degree murder in Minnesota as experts weigh whether Supremacy Clause immunity will shield him.",
+   "published": "2026-12-20T12:00:04Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
+   "url": "https://www.foxnews.com/world/huckabee-predicts-fruitful-trump-eisenkot-ties-touts-us-israel-alliance-highlights-holy-land-christians",
+   "summary": "U.S. Ambassador Mike Huckabee discusses the Trump-Eisenkot summit, the strength of U.S.-Israel relations, the war with Iran and the growing Christian population in the Holy Land.",
+   "published": "2026-12-20T11:59:56Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
+   "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008",
+   "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
+   "published": "2026-12-20T11:45:04Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Jordan executes three men over deadly church shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+   "published": "2026-12-20T11:32:25Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
+   "url": "https://www.foxnews.com/travel/major-online-travel-agency-warns-holiday-travelers-third-party-breach-exposing-passport-id-data",
+   "summary": "Booking.com says a third-party vendor breach may have exposed passports, government IDs and selfies; cybersecurity expert Leeza Garber warns customer data is still at risk.",
+   "published": "2026-12-20T11:30:29Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "url": "https://www.cnbc.com/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports.html",
+   "summary": "The legislation leaves unresolved whether athletes should be classified as employees of their schools, one of the most contentious issues facing college sports.",
+   "published": "2026-12-20T11:29:37Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
+   "url": "https://www.foxnews.com/media/spencer-pratt-wages-war-commies-barnburner-speech-turning-point-usa-americafest",
+   "summary": "Spencer Pratt vowed war on \"commies\" at Turning Point USA's AmericaFest in Phoenix, telling fans the Republican brand \"sucks\" and messaging must change.",
+   "published": "2026-12-20T11:17:57Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
+   "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+   "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
+   "published": "2026-12-20T11:17:31Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "published": "2026-12-20T11:14:22Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "How fire saved eight 5,000-year-old bread loaves from rotting away",
+   "url": "https://www.foxnews.com/food-drink/how-fire-saved-eight-5000-year-old-bread-loaves-rotting-away",
+   "summary": "Eight charred loaves from Seyitömer Mound in Kütahya, Turkey, survived an Early Bronze Age fire and sit on display at the Kütahya museum, showing what a pantry looked like 5,000 years ago.",
+   "published": "2026-12-20T11:00:29Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Senate blocks defense policy bill; approves FISA renewal",
+   "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html",
+   "summary": "",
+   "published": "2026-12-20T10:56:34Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "10 Ways Science Is Under Siege",
+   "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "summary": "President Trump has shaken the American research engine to its core.",
+   "published": "2026-12-20T10:38:02Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "These Objects Defined Culture in 2026. How Many Do You Remember?",
+   "url": "https://www.wsj.com/lifestyle/2026-year-in-culture-objects-quiz-d1455888?mod=rss_worldnews",
+   "summary": "Take this quiz if you kept track of the year’s viral pastries, injectables and watches.",
+   "published": "2026-12-20T10:30:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "The Push for Americans to Buy Homes on Israel’s Most Contested Land",
+   "url": "https://www.wsj.com/us-news/the-push-for-americans-to-buy-homes-on-israels-most-contested-land-5dfbb6bc?mod=rss_worldnews",
+   "summary": "Vetted living-room seminars offer buyers a seamless path into settlement communities, drawing protests and calls for bans in U.S. cities.",
+   "published": "2026-12-20T10:30:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+   "summary": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+   "published": "2026-12-20T10:05:08Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+   "summary": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+   "published": "2026-12-20T10:00:50Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+   "url": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+   "summary": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+   "published": "2026-12-20T10:00:38Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "4 million Americans have no vote in Congress. Who represents them?",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
+   "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
+   "published": "2026-12-20T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "What to know about Trump Accounts — and its $1,000 gift",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
+   "summary": "Some parents are leaving accounts unclaimed because of the association with President Trump and privacy concerns.",
+   "published": "2026-12-20T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "published": "2026-12-20T09:37:08Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Congress approves sweeping overhaul of college sports",
+   "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/",
+   "summary": "The bill establishes national rules governing compensation for athletes and new restrictions on transfers.",
+   "published": "2026-12-20T09:22:04Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Romania accuses Russia of attacking its ships, shoots down drone",
+   "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+   "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+   "published": "2026-12-20T08:42:31Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "url": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
+   "summary": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
+   "published": "2026-12-20T08:28:16Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+   "summary": "The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself.",
+   "published": "2026-12-20T08:27:10Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+   "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+   "summary": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+   "published": "2026-12-20T07:59:33Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
+   "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581",
+   "summary": "Timothée Chalamet used the closing moments of “Saturday Night Live” to call for guardrails on artificial intelligence.",
+   "published": "2026-12-20T07:59:33Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
+   "summary": "Israeli police said protesters hurled stones, lit fireworks, and started a fire on the road, injuring six police officers.",
+   "published": "2026-12-20T07:59:03Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+   "summary": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+   "published": "2026-12-20T06:51:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Serbia seeks international help in explosives blast probe",
+   "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+   "summary": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+   "published": "2026-12-20T06:37:04Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+   "published": "2026-12-20T06:27:11Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+   "published": "2026-12-20T05:26:43Z",
+   "source": "BBC World"
   },
   {
    "title": "This week on \"Sunday Morning\" (Dec. 20)",
@@ -47,46 +363,11 @@
    "source": "CBS News"
   },
   {
-   "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-   "summary": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-   "published": "2026-12-20T04:07:34Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
-   "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
-   "summary": "Brandon Tatum ripped into \"groypers\" and the \"woke right\" at Turning Point USA's AmericaFest in Phoenix, while defending Erika Kirk against critics.",
-   "published": "2026-12-20T03:19:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
-   "url": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-slapped-major-sanctions-cap-circumvention-gary-trent-jr-deal",
-   "summary": "The Milwaukee Bucks' deal with Gary Trent Jr. backfired as the NBA levied a $15 million fine and stripped first-round draft picks over cap circumvention.",
-   "published": "2026-12-20T03:00:16Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
-   "url": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics",
-   "summary": "Tulsi Gabbard says air marshals shadowed her every flight under the Biden administration's Quiet Skies program, calling it a \"gross abuse of power.\"",
-   "published": "2026-12-20T02:56:48Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Chicago Cubs player Matt Shaw declares ‘Jesus has already won’ at TPUSA’s AmericaFest",
-   "url": "https://www.foxnews.com/media/chicago-cubs-third-baseman-matt-shaw-declares-jesus-has-already-won-tpusa-americafest",
-   "summary": "Chicago Cubs third baseman Matt Shaw made a rousing speech about faith at Turning Point USA's annual conference AmericaFest in Phoenix, Arizona.",
-   "published": "2026-12-20T02:47:44Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh",
-   "url": "https://www.foxnews.com/lifestyle/peta-wants-norad-give-rudolph-boot-replace-santas-reindeer-electric-sleigh",
-   "summary": "People for the Ethical Treatment of Animals (PETA) is calling on NORAD to swap Santa's reindeer for an electric sleigh this Christmas Eve holiday season.",
-   "published": "2026-12-20T02:32:57Z",
-   "source": "Fox News"
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "published": "2026-12-20T04:15:07Z",
+   "source": "BBC World"
   },
   {
    "title": "Serbia seeks international help to investigate factory explosion",
@@ -101,13 +382,6 @@
    "summary": "U.S. peace envoys floated to the Kremlin a plan to rethink the continent’s security. Allies asked: Is America still on our side?",
    "published": "2026-12-20T02:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-   "url": "https://www.foxnews.com/world/violent-clashes-rock-tel-aviv-thousands-rally-against-israels-new-government",
-   "summary": "Tel Aviv Saturday saw Benjamin Netanyahu supporters clash with police, block the Ayalon Highway and face water cannons and tear gas, police say.",
-   "published": "2026-12-20T01:56:42Z",
-   "source": "Fox News"
   },
   {
    "title": "WATCH: DOT expects busiest holiday air travel season in 20 years",
@@ -138,20 +412,6 @@
    "source": "CBS News"
   },
   {
-   "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-   "summary": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
-   "published": "2026-12-20T00:45:50Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Vance spars with hecklers as he addresses Turning Point USA crowd",
-   "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
-   "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
-   "published": "2026-12-20T00:45:20Z",
-   "source": "ABC News"
-  },
-  {
    "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
    "summary": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
@@ -164,13 +424,6 @@
    "summary": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
    "published": "2026-12-20T00:13:08Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Police officers injured as Israel anti-government protests turn violent",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "published": "2026-12-20T00:05:23Z",
-   "source": "BBC World"
   },
   {
    "title": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
@@ -194,60 +447,11 @@
    "source": "NBC News"
   },
   {
-   "title": "Plane reported missing in NH found in Canada, pilot may be in Russia",
-   "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
-   "summary": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
-   "published": "2026-12-19T23:37:32Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
-   "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
-   "summary": "A lower-court ruling had found the ban unconstitutional.",
-   "published": "2026-12-19T23:04:51Z",
-   "source": "ABC News"
-  },
-  {
    "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
    "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
    "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
    "published": "2026-12-19T22:31:42Z",
    "source": "NPR"
-  },
-  {
-   "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-   "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-   "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-   "published": "2026-12-19T22:20:01Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-   "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-   "summary": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-   "published": "2026-12-19T22:19:15Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
-   "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
-   "summary": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training. Waltz is set to become the new White House press…",
-   "published": "2026-12-19T22:18:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
-   "url": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
-   "summary": "Vance once again criticized the Republican establishment for cozying up to big business at the expense of everyday Americans.",
-   "published": "2026-12-19T21:56:50Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
-   "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
-   "summary": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
-   "published": "2026-12-19T21:24:53Z",
-   "source": "NBC News"
   },
   {
    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
@@ -257,11 +461,11 @@
    "source": "NPR"
   },
   {
-   "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-   "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-   "published": "2026-12-19T20:04:12Z",
-   "source": "New York Times"
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "published": "2026-12-19T20:38:17Z",
+   "source": "BBC World"
   },
   {
    "title": "Three People Rescued After U.S. Strike on Suspected Drug Boat",
@@ -275,13 +479,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
    "published": "2026-12-19T19:12:38Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "published": "2026-12-19T19:07:20Z",
    "source": "BBC World"
   },
   {
@@ -299,48 +496,6 @@
    "source": "NBC News"
   },
   {
-   "title": "Witness called 911 and reported threat made by San Francisco driver in fatal road rage shooting",
-   "url": "https://www.nbcnews.com/news/us-news/witness-called-911-reported-threat-san-francisco-road-rage-shooting-rcna615470",
-   "summary": "The woman fatally shot by another motorist in San Francisco had been involved in several previous road rage incidents, and at least one witness heard her “screaming that she was going to kill” the man who shot her moments later, police said Friday.",
-   "published": "2026-12-19T18:37:54Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-   "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-   "summary": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-   "published": "2026-12-19T18:17:53Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "4 arrested in connection with fatal shooting of teen camping with friends",
-   "url": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581",
-   "summary": "The victim, 19-year-old Carey Washington \"Wash\" Vinson, was camping with friends when he was struck by gunfire near the Blackwater River in Florida.",
-   "published": "2026-12-19T17:45:25Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "published": "2026-12-19T17:22:40Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-   "published": "2026-12-19T15:59:59Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-   "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-   "summary": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-   "published": "2026-12-19T15:34:18Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
    "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
    "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
@@ -348,24 +503,10 @@
    "source": "CNBC"
   },
   {
-   "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
-   "url": "https://www.cnbc.com/2026/12/19/sp-500-2026-eight-down-months.html",
-   "summary": "\"Stabilization in an a abnormal and resilient market\" is the takeaway from the market this week, said Joe Terranova.",
-   "published": "2026-12-19T14:17:14Z",
-   "source": "CNBC"
-  },
-  {
    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
    "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
    "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
    "published": "2026-12-19T13:00:01Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-   "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-   "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-   "published": "2026-12-19T12:00:01Z",
    "source": "CNBC"
   },
   {
@@ -381,48 +522,6 @@
    "summary": "Former immigrant detainees say the water from the tap made them and their children sick and were forced to buy water at steep costs; the company and ICE deny the allegations.",
    "published": "2026-12-19T11:00:00Z",
    "source": "NBC News"
-  },
-  {
-   "title": "High fuel costs are eating into city budgets, which has a domino effect",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-   "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-   "published": "2026-12-19T11:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
-   "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
-   "summary": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
-   "published": "2026-12-19T10:02:02Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-   "published": "2026-12-19T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-   "url": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed",
-   "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023, according to memo obtained by The Associated Press.",
-   "published": "2026-12-19T07:29:05Z",
-   "source": "NPR"
-  },
-  {
-   "title": "US says thousands of Somali refugees could be deported",
-   "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-   "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-   "published": "2026-12-19T07:27:23Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-   "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
-   "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-   "published": "2026-12-19T04:47:47Z",
-   "source": "BBC World"
   },
   {
    "title": "This 77-Year-Old Granny Fled Russia’s Kill Zone on a Prayer and a Robot Ambulance",
@@ -446,39 +545,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
-   "url": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
-   "summary": "The planned military exercise is part of a broader effort to keep Cuban leaders guessing.",
-   "published": "2026-12-19T01:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
-   "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-   "published": "2026-12-18T23:47:40Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-   "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-   "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-   "published": "2026-12-18T22:13:40Z",
-   "source": "CNBC"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
    "published": "2026-12-18T21:44:02Z",
    "source": "ABC News"
-  },
-  {
-   "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "summary": "The major averages benefited massively from a three-day recovery in the stock market late in the week.",
-   "published": "2026-12-18T21:39:48Z",
-   "source": "CNBC"
   },
   {
    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
@@ -488,24 +559,10 @@
    "source": "CNBC"
   },
   {
-   "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
-   "url": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
-   "summary": "A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.",
-   "published": "2026-12-18T19:46:19Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
    "url": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews",
    "summary": "Trucking in eggs and importing trees by jet, the emirate is trying to get around Iran’s intensifying attacks on the Strait of Hormuz.",
    "published": "2026-12-18T18:17:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "A Gas Crisis Is Keeping Schools Closed and Turning Lights Out in Iran",
-   "url": "https://www.wsj.com/world/middle-east/a-gas-crisis-is-keeping-schools-closed-and-turning-lights-out-in-iran-94d11ddd?mod=rss_worldnews",
-   "summary": "As winter descends, the aftereffects of an Israeli strike on a major gas field at the start of the war are kicking in.",
-   "published": "2026-12-18T02:00:00Z",
    "source": "Wall Street Journal"
   },
   {
@@ -516,5 +573,5 @@
    "source": "NBC News"
   }
  ],
- "updated": "2026-12-20T05:18:05Z"
+ "updated": "2026-12-20T12:37:14Z"
 }
