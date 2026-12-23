@@ -12,102 +12,326 @@
  ],
  "headlines": [
   {
-   "title": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-   "url": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-   "summary": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-   "published": "2026-12-22T19:23:38Z",
+   "title": "Israel's new leader holds first face-to-face meeting with Trump",
+   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+   "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
+   "published": "2026-12-23T01:14:09Z",
    "source": "CBS News"
   },
   {
-   "title": "ASU coach Molly Miller delivers Christmas spirit along with another gift-wrapped win and motivational speech",
-   "url": "https://www.foxnews.com/outkick-sports/asu-coach-molly-miller-delivers-christmas-spirit-gift-wrapped-win-motivational-speech",
-   "summary": "Molly Miller's Grinch sweater set the tone as Arizona State women's basketball stayed undefeated with a 63-56 win over the Utah Utes before Christmas.",
-   "published": "2026-12-22T19:20:32Z",
+   "title": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
+   "url": "https://www.foxnews.com/outkick-sports/craig-carton-dances-chiefs-grave-monday-night-loss-patriots-declares-kansas-city-dynasty-dead",
+   "summary": "Craig Carton claims the Kansas City Chiefs' dynasty is over after Tommy DeVito and the New England Patriots won at Arrowhead, but history says otherwise.",
+   "published": "2026-12-23T01:12:21Z",
    "source": "Fox News"
   },
   {
-   "title": "Trump causes Dem rift with move that has top party figures splintering",
-   "url": "https://www.foxnews.com/politics/trump-causes-dem-rift-move-top-party-figures-splintering",
-   "summary": "Josh Shapiro and Mikie Sherrill broke with fellow Democrats by opting into Trump's federal scholarship tax credit, exposing a sharp rift before Jan. 1.",
-   "published": "2026-12-22T19:20:09Z",
+   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+   "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+   "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+   "published": "2026-12-23T01:11:17Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Former NBA player DeMarcus Cousins and his ex-coach George Karl revive bitter feud with social media jabs",
+   "url": "https://www.foxnews.com/outkick-sports/former-nba-player-demarcus-cousins-ex-coach-george-karl-revive-bitter-feud-social-media-jabs",
+   "summary": "DeMarcus Cousins slammed Denver Nuggets' facility priorities, then traded potshots with George Karl after the ex-coach agreed with his Nikola Jokic take.",
+   "published": "2026-12-23T01:09:13Z",
    "source": "Fox News"
   },
   {
-   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "summary": "On Monday, the S&P 500 extended its largest four-day gain since April 2025.",
-   "published": "2026-12-22T19:17:01Z",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "published": "2026-12-23T01:08:35Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
+   "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+   "summary": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia.",
+   "published": "2026-12-23T00:56:50Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Nothing captures the holiday spirit quite like a brawl at a youth football game where fans join in from stands",
+   "url": "https://www.foxnews.com/outkick-sports/nothing-captures-holiday-spirit-quite-like-brawl-youth-football-game-where-fans-join-stands",
+   "summary": "Video captures a brawl erupting at the Desert Elite Showcase at the College of the Desert, with players and fans joining the chaos on the field.",
+   "published": "2026-12-23T00:56:41Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Netflix star Jade Chan describes ‘terrifying’ NYC powder attack, faults repeat-offender laws",
+   "url": "https://www.foxnews.com/entertainment/netflix-star-jade-chan-describes-terrifying-nyc-powder-attack-faults-repeat-offender-laws",
+   "summary": "Netflix \"Selling the City\" star Jade Chan says a woman threw powder in her face in New York City before an alleged East Harlem subway attack that night.",
+   "published": "2026-12-23T00:49:44Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "If Victor Wembanyama is the next face of the NBA, the league has a big problem in America",
+   "url": "https://www.foxnews.com/outkick-sports/victor-wembanyama-next-face-nba-league-big-problem-america",
+   "summary": "Plenty of Americans watched Victor Wembanyama play the Knicks for an NBA championship, but how many will go out of their way to see him on a Tuesday in February?",
+   "published": "2026-12-23T00:44:59Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "summary": "Investors await fresh inflation data for clues on the Fed's interest rate path after renewed selling pressure in tech stocks",
+   "published": "2026-12-23T00:44:50Z",
    "source": "CNBC"
+  },
+  {
+   "title": "Trump addresses reporters after Eisenkot meeting",
+   "url": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
+   "summary": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
+   "published": "2026-12-23T00:44:27Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+   "published": "2026-12-23T00:43:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+   "published": "2026-12-23T00:35:44Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "How a plumber's son reinvented the mighty bucket",
+   "url": "https://www.cbsnews.com/video/how-plumbers-son-reinvented-mighty-bucket/",
+   "summary": "While many new inventions are emerging from the AI and tech world, a plumber's 26-year-old son reinvented the bucket. Tony Dokoupil has the story.",
+   "published": "2026-12-23T00:35:27Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "SpaceX Starship lands in Texas, completing first full recovery of rocket",
+   "url": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
+   "summary": "SpaceX engineers successfully recovered the rocket's two stages in a first for orbit-class space vehicles.",
+   "published": "2026-12-23T00:34:43Z",
+   "source": "CBS News"
   },
   {
    "title": "Trump confirms deal to sell Red Cross headquarters to his library",
    "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
    "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-   "published": "2026-12-22T19:16:40Z",
+   "published": "2026-12-23T00:33:38Z",
    "source": "CBS News"
   },
   {
-   "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
-   "url": "https://www.cnbc.com/2026/12/22/trump-red-cross-washington-dc-headquarters.html",
-   "summary": "Trump said that the \"main purpose\" of the purchase is to make the Red Cross building \"a part of\" the adjoining White House complex.",
-   "published": "2026-12-22T19:14:19Z",
+   "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+   "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
+   "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials. Dr. Jon LaPook has more on the coronavirus infection.",
+   "published": "2026-12-23T00:27:29Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal",
+   "url": "https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal",
+   "summary": "The NBA Board of Governors unanimously awarded a new expansion team in Las Vegas to the Laurie family, even as gambling scandals rock the league.",
+   "published": "2026-12-23T00:22:07Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+   "url": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "summary": "The S&P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+   "published": "2026-12-23T00:08:45Z",
    "source": "CNBC"
   },
   {
-   "title": "Trump confirms deal to sell Red Cross headquarters to his library foundation",
-   "url": "https://www.cbsnews.com/video/trump-confirms-deal-to-sell-red-cross-headquarters-to-his-library-foundation/",
-   "summary": "President Trump said Tuesday that an agreement has been signed to sell the historic Red Cross headquarters in Washington, D.C., to his own presidential library foundation. CBS News' Jennifer Jacobs has more.",
-   "published": "2026-12-22T19:12:36Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Diego Maradona’s doctors and caregivers sentenced to prison for roles in soccer legend's death",
-   "url": "https://www.foxnews.com/outkick-sports/diego-maradona-doctors-caregivers-sentenced-prison-roles-soccer-legend-death",
-   "summary": "An Argentine court sentenced six healthcare professionals to prison over Diego Maradona's 2020 death, with his neurosurgeon receiving 10 years.",
-   "published": "2026-12-22T19:06:45Z",
+   "title": "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds",
+   "url": "https://www.foxnews.com/deals/wayfair-end-of-year-clearance-sale",
+   "summary": "Wayfair's end-of-year clearance sale slashes furniture, rugs and bedding by up to 86%, with Eddie Bauer flannel sheets 61% off, a Sealy mattress at 60% off and more.",
+   "published": "2026-12-23T00:08:31Z",
    "source": "Fox News"
   },
   {
-   "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
-   "url": "https://www.foxnews.com/world/mike-waltz-calls-signalgate-hullabaloo-he-prepares-face-worlds-media-from-white-house-podium",
-   "summary": "Mike Waltz says Trump has never said a negative word about him, dismissing Signalgate as \"a bunch of hullabaloo\" ahead of his return to the White House.",
-   "published": "2026-12-22T19:02:11Z",
-   "source": "Fox News"
+   "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
+   "url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7?mod=rss_worldnews",
+   "summary": "Vessels languish for years, costing the U.S. and other governments billions of dollars even as they try to build new subs.",
+   "published": "2026-12-23T00:01:00Z",
+   "source": "Wall Street Journal"
   },
   {
-   "title": "Massive storm that pounded West Coast threatening holiday travel across the country",
-   "url": "https://www.cbsnews.com/video/massive-storm-that-pounded-west-coast-threatening-holiday-travel-across-the-country/",
-   "summary": "Forecasts show roughly 300 million people will likely be impacted by a major cross-country storm that's already knocked out power for more than half a million in the Pacific Northwest. CBS News' Rob Marciano and Skyler Henry have more.",
-   "published": "2026-12-22T19:00:01Z",
-   "source": "CBS News"
+   "title": "'We'll see': Trump noncommittal on signing chip export control bill",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+   "summary": "The bill will create two tiers of chips based on metrics established by Congress",
+   "published": "2026-12-22T23:59:10Z",
+   "source": "ABC News"
   },
   {
-   "title": "Television execs think Sean McVay could leave coaching for broadcasting this offseason",
-   "url": "https://www.foxnews.com/outkick-sports/television-execs-think-sean-mcvay-could-leave-coaching-broadcasting-offseason",
-   "summary": "Sean McVay's TV watch is on as Amazon reportedly covets the Rams coach, with Kirk Herbstreit's opt-out clause hinting at the streaming giant's interest.",
-   "published": "2026-12-22T18:57:22Z",
-   "source": "Fox News"
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "published": "2026-12-22T23:56:51Z",
+   "source": "CNBC"
   },
   {
-   "title": "CDC’s measles elimination plan is short on details but long on time",
+   "title": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
+   "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
+   "summary": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
+   "published": "2026-12-22T23:47:09Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "published": "2026-12-22T23:45:21Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "WATCH: How artificial intelligence shaped 2026",
+   "url": "https://abcnews.com/video/139130389/",
+   "summary": "Google tech policy fellow Mike Muse discusses the biggest moments that shaped this year, and AI strategist Alicia Lyttle shares tips on how to use the technology to work smarter.",
+   "published": "2026-12-22T23:28:13Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+   "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+   "published": "2026-12-22T23:21:32Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+   "url": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074",
+   "summary": "Kennedy is known for such novels as \"Ironweed,\" \"Roscoe\" and \"Legs.\"",
+   "published": "2026-12-22T23:19:59Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+   "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+   "summary": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
+   "published": "2026-12-22T22:56:56Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+   "url": "https://abcnews.com/Sports/wireStory/nba-awards-expansion-franchise-las-vegas-join-2029-139131098",
+   "summary": "Las Vegas’ decades-long pursuit of having an NBA franchise is finally over, after the league board of governors voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie to bring a team to the U.S. casino capital",
+   "published": "2026-12-22T22:42:32Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
+   "published": "2026-12-22T22:38:03Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Allies and Rivals Unite Against U.S. Chip Crackdown",
+   "url": "https://www.wsj.com/politics/policy/allies-and-rivals-unite-against-u-s-chip-crackdown-28b6a83c?mod=rss_worldnews",
+   "summary": "Plus, Canada is becoming an escape route for U.S. data-center developers, and how JetBlue’s $3.8 billion bet on Spirit Airlines backfired.",
+   "published": "2026-12-22T22:19:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+   "published": "2026-12-22T22:17:03Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
+   "url": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
+   "summary": "The voices calling for AI regulation are growing louder.",
+   "published": "2026-12-22T22:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+   "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+   "summary": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+   "published": "2026-12-22T21:33:57Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+   "published": "2026-12-22T21:32:03Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+   "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+   "published": "2026-12-22T21:20:44Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+   "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+   "summary": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
+   "published": "2026-12-22T21:05:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+   "published": "2026-12-22T21:00:05Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
+   "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
+   "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
+   "published": "2026-12-22T20:15:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "SpaceX makes historic double catch of Starship rocket",
+   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+   "published": "2026-12-22T20:13:34Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
+   "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=rss_worldnews",
+   "summary": "Oil prices rose in light pre-holiday trading as escalating attacks by Iran and its allies against energy facilities and commercial shipping threaten Middle Eastern exports.",
+   "published": "2026-12-22T20:10:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "The 26 Coolest Scientific Achievements of 2026",
+   "url": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+   "summary": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
+   "published": "2026-12-22T20:09:39Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "What we know about Ukraine's new ballistic missile",
+   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+   "published": "2026-12-22T20:04:03Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Watch: SpaceX scores its first double catch of Starship",
+   "url": "https://www.nbcnews.com/video/watch-spacex-scores-its-first-double-catch-of-starship-275740741685",
+   "summary": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed…",
+   "published": "2026-12-22T20:03:58Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Under Trump, U.S. lost measles elimination status. The CDC’s plan to regain it may take years.",
    "url": "https://www.nbcnews.com/health/health-news/cdcs-measles-elimination-plan-short-details-long-time-rcna615938",
    "summary": "It could take up to seven years for the U.S. to regain its measles-elimination status, the head of the Centers for Disease Control and Prevention, Dr. Erica Schwartz, said Tuesday in a media briefing.",
    "published": "2026-12-22T18:57:07Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Cowboys' Jerry Jones sounds like someone who is ready to make a coaching change after playoff elimination",
-   "url": "https://www.foxnews.com/outkick-sports/cowboys-jerry-jones-sounds-like-someone-ready-make-coaching-change-after-playoff-elimination",
-   "summary": "Jerry Jones said the Dallas Cowboys never anticipated a coaching change this soon, admitting Brian Schottenheimer was a risky hire with little patience allowed.",
-   "published": "2026-12-22T18:56:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Xbox says sign-in and online services have been restored",
-   "url": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/",
-   "summary": "The issue was caused by a \"syncing error\" in its servers, Microsoft's Xbox said on social media on Tuesday.",
-   "published": "2026-12-22T18:56:03Z",
-   "source": "CBS News"
   },
   {
    "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
@@ -117,55 +341,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
-   "url": "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting",
-   "summary": "Gadi Eisenkot will present Donald Trump an olive tree sculpture crafted from Hamas rockets, honoring son Gal, killed in Gaza while rescuing hostages.",
-   "published": "2026-12-22T18:54:48Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Trump Accounts architect launches America.Gives to fund kids in need, pledges $1M match",
-   "url": "https://www.foxnews.com/media/trump-accounts-architect-launches-america-gives-fund-kids-need-pledges-1m-match",
-   "summary": "Invest America CEO Brad Gerstner launches America.Gives, calling it \"the Salvation Army for the 530A accounts,\" while pledging to match the first $1 million donated this week.",
-   "published": "2026-12-22T18:51:51Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "6 people arrested in fatal shooting of 2 American women at Panama farm: Police",
-   "url": "https://abcnews.com/International/6-people-arrested-fatal-shooting-2-american-women/story?id=139124527",
-   "summary": "The bodies of two American citizens were discovered on Nov. 14 on a cacao farm in the Chiriqui Province of southwest Panama, according to Panamanian authorities.",
-   "published": "2026-12-22T18:50:27Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-   "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-   "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January.",
-   "published": "2026-12-22T18:44:50Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "CDC announces plan to regain U.S. measles elimination status",
-   "url": "https://www.cbsnews.com/news/cdc-measles-elimination-status-plan/",
-   "summary": "The United States lost its measles elimination status in November amid thousands of cases in dozens of states.",
-   "published": "2026-12-22T18:32:49Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said.",
-   "published": "2026-12-22T18:25:04Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Democrats question legality of Social Security email to retirees",
-   "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-   "summary": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-   "published": "2026-12-22T18:24:47Z",
-   "source": "CBS News"
-  },
-  {
    "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
    "url": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews",
    "summary": "China, Japan and the Netherlands said the act would hurt the industry and violate countries’ sovereignty.",
@@ -173,25 +348,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Ford sued by families of students who died due to carbon monoxide leak",
-   "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
-   "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-   "published": "2026-12-22T18:08:28Z",
-   "source": "CBS News"
-  },
-  {
    "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
    "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
    "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
    "published": "2026-12-22T18:06:17Z",
    "source": "CNBC"
-  },
-  {
-   "title": "Democratic Sen. Jack Reed calls Hegseth to testify on Iran war",
-   "url": "https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433",
-   "summary": "Reed is planning a series of hearings on the war in the new year.",
-   "published": "2026-12-22T18:00:28Z",
-   "source": "ABC News"
   },
   {
    "title": "Six members of Maradona's medical team guilty of contributing to his death",
@@ -208,13 +369,6 @@
    "source": "New York Times"
   },
   {
-   "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-   "url": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html",
-   "summary": "The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.",
-   "published": "2026-12-22T17:56:56Z",
-   "source": "New York Times"
-  },
-  {
    "title": "CDC releases a measles-response plan, but it's short on specifics",
    "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
    "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles transmission.",
@@ -222,80 +376,10 @@
    "source": "NPR"
   },
   {
-   "title": "Deputy placed on leave after video shows her pulling hair of mother carrying child",
-   "url": "https://abcnews.com/US/florida-deputy-leave-after-video-shows-pulling-hair/story?id=139124132",
-   "summary": "A deputy has been placed on leave after a viral video showed her allegedly pulling a mother’s hair she carried a young child at a University of Miami football game.",
-   "published": "2026-12-22T17:51:02Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-   "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-   "summary": "President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.",
-   "published": "2026-12-22T17:46:18Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-   "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-   "summary": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-   "published": "2026-12-22T17:45:24Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-   "url": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-   "summary": "Cyberattacks and sabotage push NATO allies to study the Nordic “total defense” model, based on cooperation, resilience and long-term preparation.",
-   "published": "2026-12-22T17:22:19Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Houthis and Yemen government trade blame after strike kills 17",
-   "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
-   "published": "2026-12-22T17:11:51Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-   "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-   "summary": "Nike did not give a reason for ending Kevin Durant's deal. Durant attributed the decision to his investment in the Futures Basketball League, a Nike competitor.",
-   "published": "2026-12-22T17:03:30Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
-   "url": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
-   "summary": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.",
-   "published": "2026-12-22T16:58:09Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
    "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
    "summary": "President Donald Trump confirmed his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, saying the move would allow for more White House space.",
    "published": "2026-12-22T16:43:08Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-   "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-   "published": "2026-12-22T16:41:08Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Oil Prices Rise as Escalating Middle East Shipping Risks Threaten Flows",
-   "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=rss_worldnews",
-   "summary": "Oil prices rose Tuesday, with Brent crude holding above $90 a barrel as investors weighed mounting security risks in Middle Eastern waters amid Iran’s escalating campaign against regional shipping.",
-   "published": "2026-12-22T16:35:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "New export controls put global AI chip industry on edge, rattling markets",
-   "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947",
-   "summary": "Strict, new export control laws targeting high-powered AI semiconductors and fears of retaliation from trade partners helped push tech stocks lower Tuesday.",
-   "published": "2026-12-22T16:17:24Z",
    "source": "NBC News"
   },
   {
@@ -306,13 +390,6 @@
    "source": "NPR"
   },
   {
-   "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-   "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-   "summary": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-   "published": "2026-12-22T15:54:21Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
    "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
@@ -320,32 +397,11 @@
    "source": "NPR"
   },
   {
-   "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-   "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-   "summary": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-   "published": "2026-12-22T15:28:27Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "published": "2026-12-22T15:18:27Z",
-   "source": "BBC World"
-  },
-  {
    "title": "WATCH: Americans spending more this holiday season, report finds",
    "url": "https://abcnews.com/video/139117388/",
    "summary": "Holiday spending is up 5.7%, with many Americans choosing to buy online, according to Mastercard's holiday spending report.",
    "published": "2026-12-22T14:55:52Z",
    "source": "ABC News"
-  },
-  {
-   "title": "Hegseth Summoned to Testify Before Senate Panel in January",
-   "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
-   "summary": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.",
-   "published": "2026-12-22T14:47:00Z",
-   "source": "New York Times"
   },
   {
    "title": "As famine looms, the people of the world's youngest nation are losing hope",
@@ -369,24 +425,10 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "published": "2026-12-22T14:07:48Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
    "url": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
    "summary": "Meningitis cases in Gaza quadrupled in 2026 compared to the previous year. Since mid-October, at least 570 cases of suspected meningitis have been reported, according to the World Health Organization.",
    "published": "2026-12-22T14:00:41Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Storms threaten to delay travelers heading home for the holiday",
-   "url": "https://www.today.com/video/storms-threaten-to-delay-travelers-heading-home-for-the-holiday-275716165890",
-   "summary": "Tens of millions of Americans are bracing for a blast of holiday weather, coinciding with what the FAA expects to be the busiest day to fly. It comes as the Pacific Northwest digs out from a massive winter storm on Sunday that forced the cancellation of hundreds of flights. NBC’s Jesse Kirsch…",
-   "published": "2026-12-22T13:54:39Z",
    "source": "NBC News"
   },
   {
@@ -432,20 +474,6 @@
    "source": "BBC World"
   },
   {
-   "title": "Iran blames US for deadly drone strike in Iraq",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-   "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-   "published": "2026-12-22T12:47:13Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
-   "url": "https://www.today.com/video/trump-set-to-meet-israel-s-new-prime-minister-gadi-eisenkot-275710533626",
-   "summary": "President Donald Trump is set to host Israel’s new Prime Minister Gadi Eisenkot at his Mar-a-Lago home to discuss a strategy for the still unresolved war with Iran. Their high-stakes meeting comes after the U.S. launched a strike in Iran that killed four people and protests in Israel rage on…",
-   "published": "2026-12-22T12:30:05Z",
-   "source": "NBC News"
-  },
-  {
    "title": "You Asked About Xi Jinping’s China. Here Are Some Answers.",
    "url": "https://www.wsj.com/world/china/you-asked-about-xi-jinpings-china-here-are-some-answers-01c93bcb?mod=rss_worldnews",
    "summary": "China’s military finds ways around U.S. chip bans as Trump and Xi confront fraying ties and broken trade promises.",
@@ -460,46 +488,11 @@
    "source": "ABC News"
   },
   {
-   "title": "25 books NBC News staffers couldn’t stop talking about this year",
-   "url": "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819",
-   "summary": "The most memorable books don’t always deliver in predictable ways.",
-   "published": "2026-12-22T11:00:43Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "China’s Lock on Critical Minerals Is an Achilles’ Heel for U.S. Policymakers",
-   "url": "https://www.wsj.com/world/asia/chinas-lock-on-critical-minerals-is-an-achilles-heel-for-u-s-policymakers-dfb0d1f8?mod=rss_worldnews",
-   "summary": "Commerce Secretary Howard Lutnick said in testimony last week that the need for strategic metals makes it harder for Washington to restrict chip sales.",
-   "published": "2026-12-22T03:47:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Germany’s Firewall Against the Far Right Is Beginning to Crumble",
-   "url": "https://www.wsj.com/world/europe/germanys-firewall-against-the-far-right-is-beginning-to-crumble-016958bf?mod=rss_worldnews",
-   "summary": "Electoral setbacks have convinced some establishment conservatives to rethink their approach to the antiestablishment AfD.",
-   "published": "2026-12-22T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
    "url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7?mod=rss_worldnews",
    "summary": "Economic penalties have brought together China, Russia, North Korea and Iran, which are working together to undermine U.S. authority.",
    "published": "2026-12-22T02:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "WATCH: Top searches of 2026",
-   "url": "https://abcnews.com/video/139104048/",
-   "summary": "Google search trends expert Amy Eisinger shares the top three trending searches of 2026 and Kevin Allocca, global director of culture and trends at YouTube, shares the top culture moments.",
-   "published": "2026-12-21T22:47:14Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "WATCH: Gas prices dropping as millions hit roads, airports",
-   "url": "https://abcnews.com/video/139093499/",
-   "summary": "Patrick De Haan, head of petroleum analysis at GasBuddy, explains the factors that could cause gas prices to drop even more.",
-   "published": "2026-12-21T15:48:24Z",
-   "source": "ABC News"
   },
   {
    "title": "LIVE: ABC News Live",
@@ -514,7 +507,14 @@
    "summary": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” about the military families who say they are receiving bills they shouldn’t - in some cases - even as they are battling terminal illness.",
    "published": "2026-11-24T23:54:34Z",
    "source": "NBC News"
+  },
+  {
+   "title": "WATCH: Alaska sled dog race raises questions on animal abuse",
+   "url": "https://abcnews.com/video/119274660/",
+   "summary": "The Iditarod is a 1,000-mile race held annually in Alaska. Some argue that the race is a form of animal abuse.",
+   "published": "2025-02-28T03:26:45Z",
+   "source": "ABC News"
   }
  ],
- "updated": "2026-12-22T19:27:45Z"
+ "updated": "2026-12-23T01:28:41Z"
 }
