@@ -5,6 +5,7 @@
   "ABC News",
   "CNBC",
   "Fox News",
+  "ESPN",
   "BBC World",
   "NPR",
   "New York Times",
@@ -12,74 +13,473 @@
  ],
  "headlines": [
   {
-   "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
-   "url": "https://www.foxnews.com/us/wheres-beef-philadelphia-police-investigate-string-meat-truck-thefts",
-   "summary": "Philadelphia police are investigating at least seven meat and seafood truck thefts since September, involving more than $100,000 in stolen cargo.",
-   "published": "2026-12-23T10:19:14Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-   "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-   "summary": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-   "published": "2026-12-23T10:16:02Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "published": "2026-12-23T10:15:38Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
-   "url": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows",
-   "summary": "The Office of the Director of National Intelligence released a ruling finding FBI searches of intercepted communications broke FISA Section 702 rules.",
-   "published": "2026-12-23T10:08:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
-   "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "summary": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
-   "published": "2026-12-23T10:06:04Z",
+   "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+   "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "summary": "The S&P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
+   "published": "2026-12-23T19:08:35Z",
    "source": "CNBC"
   },
   {
-   "title": "Midterm success gives Democrats only one big obstacle to fix pricey power bills",
-   "url": "https://www.foxnews.com/opinion/midterm-success-gives-democrats-one-big-obstacle-fix-pricey-power-bills",
-   "summary": "Pennsylvania Democrats split on permitting reform as the BAAJA aims to cut electricity costs, but a state climate push threatens to reverse the gains.",
-   "published": "2026-12-23T10:00:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Social media acts like a funhouse mirror for Gen Z’s warped view of US economy",
-   "url": "https://www.foxnews.com/opinion/social-media-acts-like-funhouse-mirror-gen-z-warped-view-us-economy",
-   "summary": "Gen Z's doubts about capitalism are shaped by social media algorithms that reward outrage, while inflation and record home prices fuel real anxiety.",
-   "published": "2026-12-23T10:00:24Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "The U.S. is deporting detainees despite serious health risks",
-   "url": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/",
-   "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in transit.",
-   "published": "2026-12-23T10:00:18Z",
+   "title": "Russian missiles slam Ukraine hours before Christmas ceasefire",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-kill-before-christmas-ceasefire/",
+   "summary": "Russian overnight strikes across Ukraine killed at least 17 people and wounded dozens more, including an 8-year-old girl, authorities said.",
+   "published": "2026-12-23T19:07:44Z",
    "source": "CBS News"
   },
   {
-   "title": "Americans pulled together in nation’s darkest hour in 1776. Have we lost that spirit?",
-   "url": "https://www.foxnews.com/opinion/americans-pulled-together-nations-darkest-hour-1776-lost-spirit",
-   "summary": "In 1776, with the United States near collapse, Thomas Paine scrawled \"The American Crisis\" on a drum head, and the words revived a fading revolution.",
-   "published": "2026-12-23T10:00:11Z",
+   "title": "Used Cybertruck prices jump as Tesla prepares to end production",
+   "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
+   "summary": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027.",
+   "published": "2026-12-23T19:07:30Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "3 great edible food gifts for the holidays that can survive the mail",
+   "url": "https://www.foxnews.com/food-drink/3-great-edible-food-gifts-holidays-can-survive-mail",
+   "summary": "Still need Christmas gifts this week for loved ones? Check out these three delicious food ideas for friends and family who enjoy cooking and munching to their hearts' content.",
+   "published": "2026-12-23T19:05:02Z",
    "source": "Fox News"
   },
   {
-   "title": "Women are becoming grandmothers later. What that means for families",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
-   "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-   "published": "2026-12-23T10:00:00Z",
+   "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+   "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+   "summary": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+   "published": "2026-12-23T19:00:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Suspect charged in murder of Michigan teen is illegal immigrant released by Biden admin, sources say",
+   "url": "https://www.foxnews.com/us/suspect-charged-murder-michigan-teen-illegal-immigrant-released-biden-admin-sources-say",
+   "summary": "Sources told Fox News that Eli Emmanuel Nunez Santana, charged in Grecia Paola Sandoval Najera's murder, was caught at the U.S. border and released.",
+   "published": "2026-12-23T18:57:33Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+   "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+   "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+   "published": "2026-12-23T18:56:51Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
+   "published": "2026-12-23T18:50:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Hoosiers star receiver Becker taking next step, entering NFL draft",
+   "url": "https://www.espn.com/college-football/story/_/id/50867620/indiana-receiver-charlie-becker-enter-2027-nfl-draft",
+   "summary": "Indiana wide receiver Charlie Becker, who was third in the FBS with 1,409 receiving yards and 15 touchdowns this season, says he will enter the NFL draft.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "FBS schools owe $148 million to ex-head coaches this season",
+   "url": "https://www.espn.com/college-football/story/_/id/50867220/fbs-schools-owe-148-million-ex-head-football-coaches-season",
+   "summary": "FBS schools owe former head football coaches more than $148 million in so-called dead money for the 2026 season, according to data compiled by ESPN.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Highly coveted Cal QB Sagapolutele plans to enter transfer portal, sources say",
+   "url": "https://www.espn.com/college-football/story/_/id/50866927/sources-cal-qb-sagapolutele-plans-enter-transfer-portal",
+   "summary": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter the transfer portal, sources confirmed to ESPN.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "UCLA hoops coach rips 'discriminatory' PCSA: Isn't football, 'so nobody cares'",
+   "url": "https://www.espn.com/mens-college-basketball/story/_/id/50867017/ucla-coach-rips-discriminatory-protect-college-sports-act",
+   "summary": "UCLA men's basketball coach Mick Cronin says the Protect College Sports Act is \"discriminatory\" for capping roster limits at 20% for international players.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Retired UFC star Poirier says he has 'irreversible damage' to his brain",
+   "url": "https://www.espn.com/mma/story/_/id/50867706/ex-ufc-star-poirier-says-irreversible-brain-damage",
+   "summary": "Retired UFC star Dustin Poirier says he has \"irreversible damage\" to his brown as a result of his MMA fighting career.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Sources: Eagles QB Milton's season over due to high ankle sprain",
+   "url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+   "summary": "Eagles quarterback Joe Milton III's season is over because of his high ankle sprain, sources told NFL Network's Ian Rapoport.",
+   "published": "2026-12-23T18:46:21Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Trump Will Sign Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+   "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+   "summary": "To pass the enormous spending bill, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president is also set to sign an executive order aimed at rooting out fraud.",
+   "published": "2026-12-23T18:44:19Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "published": "2026-12-23T18:43:15Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+   "published": "2026-12-23T18:43:07Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Woman and her dogs rescued after 2 days stuck in car in snow",
+   "url": "https://www.cbsnews.com/news/washington-woman-dogs-rescued-snow-car/",
+   "summary": "A woman and her dogs were rescued in Washington state this week, two days after they became stranded in the woman's car, which was trapped in heavy snow.",
+   "published": "2026-12-23T18:40:35Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Former NYPD Joint Terrorism Task Force member details ‘proper steps’ for safety at Christmas, New Year events",
+   "url": "https://www.foxnews.com/us/former-nypd-joint-terrorism-task-force-member-details-proper-steps-safety-christmas-new-years-events",
+   "summary": "Retired NYPD detective Tom Smith urges situational awareness at Christmas markets and New Year's Eve events after safety warnings were issued for Europe.",
+   "published": "2026-12-23T18:28:28Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+   "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
+   "summary": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
+   "published": "2026-12-23T18:26:34Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal",
+   "url": "https://www.cbsnews.com/video/filings-reveal-chinas-pursuit-of-500-million-in-nvidia-chips/",
+   "summary": "In the past three years, Chinese companies have made deals to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China -- and disclosed those arrangements in public filings, a CBS News analysis has found. CBS News' Josh Boswell reports.",
+   "published": "2026-12-23T18:23:37Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
+   "url": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "published": "2026-12-23T18:21:09Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Mother of Memphis football player speaks out after son’s fatal medical emergency at practice",
+   "url": "https://www.foxnews.com/outkick-sports/mother-memphis-football-player-speaks-out-after-sons-fatal-medical-emergency-practice",
+   "summary": "Xavier Miles' mother Charlene says the Memphis Tigers lineman had sickle cell anemia and suffered shortness of breath before dying after practice.",
+   "published": "2026-12-23T18:17:30Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Choose wisely: Protect College Sports Act raises the stakes for athletes chasing transfer portal paydays",
+   "url": "https://www.foxnews.com/outkick-sports/choose-wisely-protect-college-sports-act-raises-stakes-athletes-chasing-transfer-portal-paydays",
+   "summary": "Cal quarterback Jaron-Keawe Sagapolutele is leaving the Bears and could command millions in the transfer portal as the Protect College Sports Act looms.",
+   "published": "2026-12-23T18:14:35Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "summary": "SpaceX said it found unauthorized drone use by Ukraine on its Starlink network after Elon Musk's company throttled speed limits for the service.",
+   "published": "2026-12-23T18:14:15Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+   "url": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "summary": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
+   "published": "2026-12-23T18:09:00Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+   "url": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
+   "summary": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
+   "published": "2026-12-23T17:58:35Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+   "url": "https://www.nbcnews.com/tech/crypto/uae-investors-donate-stake-trump-backed-crypto-venture-democratic-over-rcna616162",
+   "summary": "A group of United Arab Emirates investors led by the country’s national security adviser have left their position in the Trump family’s crypto group, as scrutiny of the president’s crypto dealings is expected to ramp up.",
+   "published": "2026-12-23T17:58:35Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "State declares state of emergency ahead of holiday storm",
+   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+   "summary": "Heavy snow and strong winds threatened more travel disruption in parts of the Midwest on Wednesday morning and elsewhere this week.",
+   "published": "2026-12-23T17:55:18Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
+   "published": "2026-12-23T17:54:37Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
+   "url": "https://www.nbcnews.com/news/us-news/missing-man-found-dead-creek-brooklyn-nightclub-rcna616129",
+   "summary": "A man who went missing after visiting a Brooklyn nightclub last week was found dead in a nearby creek Tuesday, police said Wednesday.",
+   "published": "2026-12-23T17:51:34Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+   "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+   "summary": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+   "published": "2026-12-23T17:48:13Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump says planned purchase of government-owned Red Cross HQ would be 'a donation'",
+   "url": "https://abcnews.com/Politics/trump-planned-purchase-government-owned-red-cross-hq/story?id=139141369",
+   "summary": "Trump acknowledged that the controversial $25 million sale may not necessarily go through.",
+   "published": "2026-12-23T17:40:45Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "ICE officer who fatally shot Colombian father in Maine is fired over policy violation",
+   "url": "https://www.nbcnews.com/news/us-news/ice-officer-fatally-shot-colombian-father-maine-fired-policy-violation-rcna616136",
+   "summary": "The ICE officer who fatally shot a 25-year-old Colombian father in Maine in July has been fired, according to the Department of Homeland Security.",
+   "published": "2026-12-23T17:33:45Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
+   "url": "https://www.foxnews.com/outkick-sports/kevin-durant-nike-sneakers-surge-resale-action-shocking-split-company",
+   "summary": "Kevin Durant says Nike dropped him over his Futures League investment, and StockX reports sales of his sneakers are up 150% since the news broke.",
+   "published": "2026-12-23T17:32:37Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "'We don't get handouts like that': Why Philly's embrace of LeBron differs from L.A.'s",
+   "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+   "summary": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship with L.A.",
+   "published": "2026-12-23T17:31:03Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+   "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
+   "summary": "Sen. Rand Paul's Festivus report flags prison yoga, beagle studies and \"wine mom\" research as he claims over $2 trillion in federal waste and fraud.",
+   "published": "2026-12-23T17:30:40Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Which positions will be most plentiful (or most barren) in this year's transfer portal?",
+   "url": "https://www.foxnews.com/outkick-sports/positions-plentiful-barren-years-transfer-portal",
+   "summary": "The college football transfer portal opens January 4, with deep classes at defensive back and offensive tackle, but quarterbacks will be scarce and pricey.",
+   "published": "2026-12-23T17:26:03Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "NBA Power Rankings: The holiday wish list for each of the 30 teams",
+   "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "summary": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's rankings.",
+   "published": "2026-12-23T17:22:50Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+   "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
+   "published": "2026-12-23T17:22:47Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
+   "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+   "published": "2026-12-23T17:19:49Z",
    "source": "NPR"
+  },
+  {
+   "title": "As Money Moves ends, here's how to get more financial advice from Jill and Mark",
+   "url": "https://www.cbsnews.com/video/money-moves-ends-how-to-get-more-financial-advice/",
+   "summary": "Money Moves is ending, but you can still get jargon-free, judgment-free financial advice on the Jill on Money podcast.",
+   "published": "2026-12-23T17:00:04Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+   "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+   "published": "2026-12-23T16:56:28Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+   "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+   "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+   "published": "2026-12-23T16:54:36Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "WATCH: Tips to save on gift cards for Christmas",
+   "url": "https://abcnews.com/video/139144872/",
+   "summary": "ABC News' Becky Worley shares gift card deals to help shoppers save on last-minute holiday purchases.",
+   "published": "2026-12-23T16:38:46Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: SpaceX completes historic ‘double catch’",
+   "url": "https://abcnews.com/video/139144349/",
+   "summary": "SpaceX completed what it calls “the holy grail of rocketry” recovering both the Starship booster and spacecraft for reuse for the first time.",
+   "published": "2026-12-23T16:38:25Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "WATCH: Checking in with boy adopted right before Christmas",
+   "url": "https://abcnews.com/video/139144776/",
+   "summary": "The Thomas family and 10-year-old King have given new meaning to “home for the holidays” this Christmas.",
+   "published": "2026-12-23T16:33:30Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+   "url": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+   "summary": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+   "published": "2026-12-23T16:24:24Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "A timeline of the Karen Read case",
+   "url": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
+   "summary": "Here's a look at how events have unfolded in the Karen Read case.",
+   "published": "2026-12-23T16:21:57Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+   "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+   "published": "2026-12-23T16:02:19Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "How to watch the last supermoon of the year",
+   "url": "https://abcnews.com/Technology/wireStory/watch-supermoon-year-139148438",
+   "summary": "The last supermoon of the year will soon shine in December skies",
+   "published": "2026-12-23T15:50:53Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "published": "2026-12-23T15:26:37Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+   "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
+   "published": "2026-12-23T15:15:40Z",
+   "source": "NPR"
+  },
+  {
+   "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
+   "url": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
+   "summary": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
+   "published": "2026-12-23T15:09:16Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+   "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
+   "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
+   "published": "2026-12-23T15:06:47Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Republicans are losing faith in the economy under Trump, surveys show",
+   "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
+   "published": "2026-12-23T15:03:18Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Winter storms wreak havoc on holiday travel",
+   "url": "https://www.today.com/video/winter-storms-wreak-havoc-on-holiday-travel-275787845877",
+   "summary": "As holiday travel hits its peak with millions on the move, massive storm systems are wreaking havoc across the country, triggering reported tornadoes in Texas, twister sightings in Oklahoma and a blizzard warning for the upper Midwest.",
+   "published": "2026-12-23T14:59:39Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+   "summary": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
+   "published": "2026-12-23T14:11:24Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Here’s How the United States Is Ruling Venezuela",
+   "url": "https://www.nytimes.com/article/venezuela-government-us-trump.html",
+   "summary": "Nearly a year after a U.S. raid that captured Venezuela’s president, the Trump administration is in charge of major decisions and much of the country’s oil revenue.",
+   "published": "2026-12-23T13:52:52Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "published": "2026-12-23T12:36:17Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+   "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+   "published": "2026-12-23T12:14:37Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+   "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
+   "published": "2026-12-23T11:41:43Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+   "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
+   "published": "2026-12-23T11:41:34Z",
+   "source": "NPR"
+  },
+  {
+   "title": "‘He was Hollywood’: Tributes pour in for Clint Eastwood",
+   "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
+   "summary": "Tributes have poured in for Clint Eastwood after the news of his death was announced Tuesday, with friends and co-stars recalling the artistry, humility and generosity shown by the towering Hollywood icon.",
+   "published": "2026-12-23T11:16:33Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "published": "2026-12-23T11:09:01Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
+   "url": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261",
+   "summary": "Even Santa might be counting his macros this year.",
+   "published": "2026-12-23T11:00:00Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "U.A.E. Royal Cuts Ties With Trump Crypto Firm as Democrats Scrutinize Investment",
+   "url": "https://www.wsj.com/world/u-a-e-royal-cuts-ties-with-trump-crypto-firm-as-democrats-scrutinize-investment-f5a4606a?mod=rss_worldnews",
+   "summary": "Plus, Wall Street is cashing in like never before on an Asian stock boom, and our travel columnist shares how she leveled up her loyalty status in two quick Vegas trips.",
+   "published": "2026-12-23T10:50:00Z",
+   "source": "Wall Street Journal"
   },
   {
    "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
@@ -96,104 +496,6 @@
    "source": "NPR"
   },
   {
-   "title": "Trump upended education in America. What can a new Congress do about it?",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "summary": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
-   "published": "2026-12-23T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
-   "url": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
-   "summary": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
-   "published": "2026-12-23T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
-   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-   "published": "2026-12-23T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-   "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-   "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-   "published": "2026-12-23T09:46:16Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
-   "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
-   "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
-   "published": "2026-12-23T09:46:13Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
-   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
-   "published": "2026-12-23T09:44:20Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-   "summary": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
-   "published": "2026-12-23T09:42:10Z",
-   "source": "NPR"
-  },
-  {
-   "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-   "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-   "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-   "published": "2026-12-23T09:38:46Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "published": "2026-12-23T09:34:19Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
-   "url": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
-   "summary": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
-   "published": "2026-12-23T09:13:22Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
-   "summary": "A ballistic missile attack in Kyiv resulted in damage across the Ukrainian capital, according to the city's mayor.",
-   "published": "2026-12-23T09:09:28Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "published": "2026-12-23T08:46:15Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-   "published": "2026-12-23T08:33:19Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-   "published": "2026-12-23T08:04:26Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
    "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
    "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
@@ -201,95 +503,11 @@
    "source": "BBC World"
   },
   {
-   "title": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
-   "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-   "summary": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.",
-   "published": "2026-12-23T07:51:06Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-   "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
-   "summary": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role.",
-   "published": "2026-12-23T07:39:18Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
-   "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
-   "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
-   "published": "2026-12-23T07:17:30Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-   "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-   "summary": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
-   "published": "2026-12-23T06:16:44Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-   "published": "2026-12-23T06:15:28Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-   "published": "2026-12-23T06:11:14Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "summary": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
-   "published": "2026-12-23T05:16:05Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
-   "url": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor",
-   "summary": "Arnold Schwarzenegger recalls how Clint Eastwood went from his childhood idol to his close friend and mentor, writing, \"They never met Clint.\"",
-   "published": "2026-12-23T05:11:32Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-   "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-   "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-   "published": "2026-12-23T04:34:00Z",
-   "source": "CBS News"
-  },
-  {
    "title": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles",
    "url": "https://www.wsj.com/world/china/the-year-record-exports-couldnt-fix-chinas-broader-economic-troubles-39c0b860?mod=rss_worldnews",
    "summary": "Exports powered growth in 2026, but property-market woes and an investment crunch dragged on the economy.",
    "published": "2026-12-23T04:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-   "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-   "summary": "Clint Eastwood has died at 96, ABC News confirmed.",
-   "published": "2026-12-23T03:40:42Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html",
-   "summary": "In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.",
-   "published": "2026-12-23T03:16:02Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump says 'no immediate plan' for new military action against Iran",
-   "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
-   "summary": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
-   "published": "2026-12-23T03:11:07Z",
-   "source": "CNBC"
   },
   {
    "title": "In Ukraine’s Far West Lies an Island of Normalcy—as Far From Russia as Possible",
@@ -306,25 +524,11 @@
    "source": "ABC News"
   },
   {
-   "title": "Clint Eastwood, Hollywood icon, dies at 96 | Special Report",
-   "url": "https://www.cbsnews.com/video/clint-eastwood-hollywood-icon-dies-at-96-special-report/",
-   "summary": "Clint Eastwood, the film icon famous for Spaghetti Westerns and Oscar-winning directorial work, has died at 96. Jessi Mitchell anchors a CBS News special report.",
-   "published": "2026-12-23T02:16:04Z",
-   "source": "CBS News"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
    "published": "2026-12-23T02:14:07Z",
    "source": "ABC News"
-  },
-  {
-   "title": "Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More",
-   "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html",
-   "summary": "Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.",
-   "published": "2026-12-23T02:01:33Z",
-   "source": "New York Times"
   },
   {
    "title": "Attacks Spread Across Persian Gulf, as Targets in Iraq and Kuwait Are Hit",
@@ -334,95 +538,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
-   "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
-   "summary": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
-   "published": "2026-12-23T01:54:16Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-   "published": "2026-12-23T01:36:07Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-   "published": "2026-12-23T01:18:57Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-   "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-   "summary": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-   "published": "2026-12-23T01:11:17Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "published": "2026-12-23T01:08:35Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-   "published": "2026-12-23T00:36:26Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Major storm threatens holiday travel coast-to-coast",
-   "url": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976",
-   "summary": "Winter weather is already disrupting travel for millions of Americans headed home for the holidays, with snow snarling roads in California and flight delays lingering in Seattle. NBC News’ Jesse Kirsch reports.",
-   "published": "2026-12-23T00:11:42Z",
-   "source": "NBC News"
-  },
-  {
    "title": "The Costly Fleets of Retired Nuclear Submarines Clogging Up Docks",
    "url": "https://www.wsj.com/world/europe/the-costly-fleets-of-retired-nuclear-submarines-clogging-up-docks-586cd9b7?mod=rss_worldnews",
    "summary": "Vessels languish for years, costing the U.S. and other governments billions of dollars even as they try to build new subs.",
    "published": "2026-12-23T00:01:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
-   "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
-   "summary": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
-   "published": "2026-12-22T23:47:09Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "SpaceX makes historic rocket catch",
-   "url": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572",
-   "summary": "It was a double catch today for Elon Musk’s SpaceX when the Starship rocket was caught by steel launch pad arms just a day after the rocket’s booster was also caught. The double catch is considered a major step forward for spaceship reusability. NBC News’ Tom Costello reports on what the feat means…",
-   "published": "2026-12-22T23:41:22Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "WATCH: How artificial intelligence shaped 2026",
-   "url": "https://abcnews.com/video/139130389/",
-   "summary": "Google tech policy fellow Mike Muse discusses the biggest moments that shaped this year, and AI strategist Alicia Lyttle shares tips on how to use the technology to work smarter.",
-   "published": "2026-12-22T23:28:13Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-   "summary": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
-   "published": "2026-12-22T22:56:56Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-   "summary": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
-   "published": "2026-12-22T22:38:03Z",
-   "source": "CNBC"
   },
   {
    "title": "Allies and Rivals Unite Against U.S. Chip Crackdown",
@@ -432,34 +552,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
-   "url": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
-   "summary": "The voices calling for AI regulation are growing louder.",
-   "published": "2026-12-22T22:00:00Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-   "published": "2026-12-22T21:20:44Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-   "url": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-   "summary": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-   "published": "2026-12-22T21:00:05Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Cubans describe life amid a severe water shortage: ‘Constant stress to be able to live’",
-   "url": "https://www.nbcnews.com/world/cuba/cubans-describe-life-severe-water-shortage-constant-stress-able-live-rcna615331",
-   "summary": "HAVANA — Six months ago, the pipes in Ediurmis Aroche’s apartment ran dry.",
-   "published": "2026-12-22T20:15:00Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Oil Prices Rise as Middle East Shipping Risks Escalate",
    "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-escalating-middle-east-shipping-risks-threaten-flows-5e0bae13?mod=rss_worldnews",
    "summary": "Oil prices rose in light pre-holiday trading as escalating attacks by Iran and its allies against energy facilities and commercial shipping threaten Middle Eastern exports.",
@@ -467,54 +559,19 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
-   "url": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
-   "summary": "Five other members of the sports icon’s medical team were also convicted in a case that gripped Argentina.",
-   "published": "2026-12-22T18:55:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-   "url": "https://www.cnbc.com/2026/12/22/nvidia-is-trading-at-a-steep-discount-im-not-passing-up-this-opportunity.html",
-   "summary": "Nvidia's steep valuation discount and strong earnings growth present a compelling buying opportunity despite political and leadership uncertainty.",
-   "published": "2026-12-22T18:06:17Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "WATCH: Americans spending more this holiday season, report finds",
-   "url": "https://abcnews.com/video/139117388/",
-   "summary": "Holiday spending is up 5.7%, with many Americans choosing to buy online, according to Mastercard's holiday spending report.",
-   "published": "2026-12-22T14:55:52Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Meningitis cases quadruple in Gaza amid intense flooding and storms",
-   "url": "https://www.nbcnews.com/health/health-news/meningitis-cases-quadruple-gaza-flooding-storms-rcna615825",
-   "summary": "Meningitis cases in Gaza quadrupled in 2026 compared to the previous year. Since mid-October, at least 570 cases of suspected meningitis have been reported, according to the World Health Organization.",
-   "published": "2026-12-22T14:00:41Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "WATCH: Man's NBA dream finally comes true",
-   "url": "https://abcnews.com/video/139116923/",
-   "summary": "ABC News' Danny New talks to John Ukomadu, a basketball forward who made his NBA debut with the Washington Wizards two years after paying $250 to attend an open tryout.",
-   "published": "2026-12-22T11:47:14Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "25 books NBC News staffers couldn’t stop talking about this year",
-   "url": "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819",
-   "summary": "The most memorable books don’t always deliver in predictable ways.",
-   "published": "2026-12-22T11:00:43Z",
-   "source": "NBC News"
-  },
-  {
    "title": "America’s 20-Year Sanctions Strategy Is No Longer Stopping Its Adversaries",
    "url": "https://www.wsj.com/world/us-sanctions-effectiveness-11e5f2c7?mod=rss_worldnews",
    "summary": "Economic penalties have brought together China, Russia, North Korea and Iran, which are working together to undermine U.S. authority.",
    "published": "2026-12-22T02:00:00Z",
    "source": "Wall Street Journal"
+  },
+  {
+   "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+   "url": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991",
+   "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get…",
+   "published": "2026-12-16T12:55:35Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-23T10:26:06Z"
+ "updated": "2026-12-23T19:09:04Z"
 }
