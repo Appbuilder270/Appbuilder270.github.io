@@ -12,18 +12,277 @@
  ],
  "headlines": [
   {
-   "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-   "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-   "summary": "High winds briefly halted flights at airports in the New York City area on Thursday.",
-   "published": "2026-12-24T18:53:15Z",
+   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "published": "2026-12-25T01:21:15Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Inside NORAD's Santa tracker",
+   "url": "https://www.cbsnews.com/video/inside-norads-santa-tracker/",
+   "summary": "NORAD has been tracking Santa's gift-laden flight across the globe for 71 years now, a tradition that began with a snafu on a Sear's catalogue and a phone call to a top secret Cold War hotline. Matt Gutman reports on how the tradition began and the volunteers that keep it going.",
+   "published": "2026-12-25T01:17:12Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Food banks struggling to keep up with spiking demand",
+   "url": "https://www.cbsnews.com/video/food-banks-struggling-to-keep-up-with-spiking-demand/",
+   "summary": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
+   "published": "2026-12-25T01:09:56Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Miami Heat says dancer is \"awake and alert\" after collapsing during halftime show",
+   "url": "https://www.cbsnews.com/video/miami-heat-says-dancer-is-awake-and-alert-after-collapsing-during-halftime-show/",
+   "summary": "A dancer collapsed Wednesday while she was performing at halftime of the Miami Heat's game against the Chicago Bulls. The Heat says the dancer is \"awake and alert\" and undergoing further evaluation. Skyler Henry reports.",
+   "published": "2026-12-25T01:07:55Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Bucky Irving fuels return speculation with Instagram changes, hopeful message: 'Rainy days don’t last forever'",
+   "url": "https://www.foxnews.com/outkick-sports/bucky-irving-fuels-return-speculation-instagram-changes-hopeful-message-rainy-days-dont-last-forever",
+   "summary": "Bucky Irving broke his silence on Instagram with a hopeful message as his Tampa Bay Buccaneers status remains unchanged ahead of Week 16 vs the Falcons.",
+   "published": "2026-12-25T01:06:17Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+   "url": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+   "summary": "Across the island, there is anxiety, uncertainty and, in some cases, optimism about the prospect of U.S. military action.",
+   "published": "2026-12-25T01:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Cuban ambassador on talks with U.S., potential military action",
+   "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
+   "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
+   "published": "2026-12-25T00:59:17Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump says he'll sign bill to tighten AI chip export restrictions",
+   "url": "https://www.cbsnews.com/video/trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions/",
+   "summary": "President Trump said Thursday he would sign a bill that tightens restrictions on enforcement of AI chip exports. He'd earlier expressed reservations about the bill because he said it would provoke a large-scale trade war with China. Jonah Kaplan reports.",
+   "published": "2026-12-25T00:56:06Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Major cross-country Christmas storm snarling holiday travel plans for millions",
+   "url": "https://www.cbsnews.com/video/major-cross-country-christmas-storm-snarling-holiday-travel-plans-for-millions/",
+   "summary": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
+   "published": "2026-12-25T00:55:31Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump says he'll sign chip export control bill that Congress passed unanimously",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+   "summary": "President Trump said Thursday that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.",
+   "published": "2026-12-25T00:50:09Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
+   "url": "https://www.foxnews.com/us/savannah-guthrie-marks-christmas-bring-her-home-plea-nancy-guthrie-remains-missing",
+   "summary": "Savannah Guthrie shared a Christmas Eve tribute to missing mother Nancy Guthrie, writing \"Bring her home,\" as the Arizona abduction case nears 11 months.",
+   "published": "2026-12-25T00:48:18Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+   "published": "2026-12-25T00:47:02Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "published": "2026-12-25T00:22:25Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "WATCH: How to save holiday leftovers and make last-minute sides",
+   "url": "https://abcnews.com/video/139173568/",
+   "summary": "Jamila Robinson, editor-in-chief of Bon Appétit and Epicurious, shares tips for keeping holiday leftovers fresh, last-minute side dishes and holiday etiquette.",
+   "published": "2026-12-25T00:20:11Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
+   "url": "https://www.foxnews.com/outkick-sports/ticket-prices-continue-plunge-eagles-texans-kick-off-christmas-eve",
+   "summary": "Philadelphia Eagles Christmas Eve tickets vs. the Houston Texans are selling for just $19, the cheapest ever on TickPick for a regular-season game.",
+   "published": "2026-12-25T00:15:01Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
+   "url": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965",
+   "summary": "In a now viral video, a delivery driver in Massachusetts made sure one girl’s Christmas wish came true. NBC News’ Steve Patterson reports.",
+   "published": "2026-12-25T00:10:40Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+   "url": "https://www.foxnews.com/media/trump-trying-draw-democrats-impeaching-him-early-house-democrat-warns",
+   "summary": "Florida Democratic Rep. Jared Moskowitz said President Donald Trump is trying to bait Democrats into impeaching him, urging his party to focus on affordability.",
+   "published": "2026-12-25T00:00:56Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+   "url": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+   "summary": "Donald Trump called Cuba a \"failed nation\" as the number of U.S. troops grows at Guantanamo Bay, saying Marco Rubio has been speaking with Havana about military threats.",
+   "published": "2026-12-24T23:59:05Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Trump says he will sign chips export control bill",
+   "url": "https://www.nbcnews.com/nightly-news/video/trump-says-he-will-sign-chips-export-control-bill-275871813800",
+   "summary": "President Trump says he will sign the chip export bill that sailed through Congress with unanimous votes in both chambers. NBC News Julie Tsirkin reports.",
+   "published": "2026-12-24T23:52:34Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
+   "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
+   "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
+   "published": "2026-12-24T23:39:27Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Winter storm delays thousands of flights on Christmas Eve",
+   "url": "https://www.nbcnews.com/nightly-news/video/winter-storm-delays-thousands-of-flights-on-christmas-eve-275872837560",
+   "summary": "With a winter storm packing snow and ice, a Delta plane slid off the taxiway at Minneapolis-Saint Paul International Airport, delaying flights for hours. Adding to the misery, thousands of flights were delayed and hundreds cancelled nationwide, according to FlightAware. NBC News’ Jesse Kirsch…",
+   "published": "2026-12-24T23:37:14Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
+   "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+   "summary": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
+   "published": "2026-12-24T23:34:00Z",
    "source": "New York Times"
   },
   {
-   "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
-   "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
-   "summary": "A Delta Air Lines plane slid off the runway on Thursday amid snowy conditions at Minneapolis-Saint Paul International Airport.",
-   "published": "2026-12-24T18:51:13Z",
+   "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+   "url": "https://www.foxnews.com/outkick-sports/jake-paul-suffers-second-straight-sixth-round-loss-shocking-christmas-eve-knockout",
+   "summary": "Cédric Doumbé stunned Jake Paul with a sixth-round KO on Christmas Eve after trailing 48-47 on ESPN's unofficial scorecard heading into the sixth.",
+   "published": "2026-12-24T23:32:37Z",
    "source": "Fox News"
+  },
+  {
+   "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+   "url": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+   "summary": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
+   "published": "2026-12-24T23:17:53Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "U.S. military to provide planes to support Trump's deportation efforts",
+   "url": "https://www.cbsnews.com/news/pentagon-memos-us-military-planes-national-guard-deportation/",
+   "summary": "The Defense Department has approved 800 flight hours for the immigration enforcement efforts through September of 2027, a Pentagon memo said.",
+   "published": "2026-12-24T23:13:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "WATCH: Tips to keep pets safe from holiday hazards",
+   "url": "https://abcnews.com/video/139174399/",
+   "summary": "Dr. Tina Wismer with the ASPCA Poison Control discusses what to know about keeping every member of the household safe this holiday season.",
+   "published": "2026-12-24T23:11:03Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+   "published": "2026-12-24T23:06:11Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
+   "url": "https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series",
+   "summary": "Major League Baseball's letter to Congress claims the league lost money for seven seasons despite record revenues near $13 billion and a salary cap push.",
+   "published": "2026-12-24T23:02:22Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Business is booming in the year-round Christmas town",
+   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+   "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+   "published": "2026-12-24T22:35:24Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+   "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+   "summary": "High winds briefly halted flights at airports in the New York City area on Thursday.",
+   "published": "2026-12-24T22:29:44Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
+   "url": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html",
+   "summary": "A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.",
+   "published": "2026-12-24T22:14:35Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
+   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+   "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+   "published": "2026-12-24T21:54:32Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Arrest made 56 years after Colorado teen found dead",
+   "url": "https://abcnews.com/US/75-year-man-arrested-charged-murder-colorado-teen/story?id=139166692",
+   "summary": "Marilee Burt, 15, was found dead in 1970 in Deer Creek Canyon, Colorado.",
+   "published": "2026-12-24T21:30:48Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "published": "2026-12-24T21:27:24Z",
+   "source": "NPR"
+  },
+  {
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "published": "2026-12-24T20:56:02Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "published": "2026-12-24T20:54:43Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+   "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+   "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+   "published": "2026-12-24T19:39:49Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "published": "2026-12-24T19:16:27Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+   "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+   "summary": "Simultaneous king tides could cause coastal flooding.",
+   "published": "2026-12-24T18:57:24Z",
+   "source": "New York Times"
   },
   {
    "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
@@ -31,34 +290,6 @@
    "summary": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
    "published": "2026-12-24T18:49:25Z",
    "source": "New York Times"
-  },
-  {
-   "title": "Megaspeed to face charges in Singapore",
-   "url": "https://www.cbsnews.com/video/megaspeed-to-face-charges-in-singapore/",
-   "summary": "Authorities in Singapore plan to charge former Nvidia partner Megaspeed with money laundering, according to court documents.",
-   "published": "2026-12-24T18:46:15Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
-   "url": "https://www.foxnews.com/tech/ai-newsletter-tech-leaders-doomsday-retreats",
-   "summary": "Stay up to date on the latest AI technology advancements and learn about the challenges and opportunities AI presents now and for the future.",
-   "published": "2026-12-24T18:45:04Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
-   "url": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
-   "summary": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
-   "published": "2026-12-24T18:40:46Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Steve Cohen wins his first title as a professional sports team owner, and did it at a bargain in WTGL",
-   "url": "https://www.foxnews.com/outkick-sports/steve-cohen-wins-first-title-professional-sports-team-owner-bargain-wtgl",
-   "summary": "Steve Cohen watched New York Golf Club sweep Motor City Golf Club 2-0 in the WTGL Finals, delivering a trophy in year one of his $20 million franchise.",
-   "published": "2026-12-24T18:40:06Z",
-   "source": "Fox News"
   },
   {
    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
@@ -75,97 +306,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Wicked winter weather freezes some holiday plans",
-   "url": "https://www.cbsnews.com/video/wicked-winter-weather-freezes-some-holiday-plans/",
-   "summary": "Many Americans are bracing for travel difficulties this Christmas Eve amid a widespread storm system. CBS News' Lilia Luciano reports, plus meteorologist Tony Sadiku has the forecast.",
-   "published": "2026-12-24T18:38:06Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Packers linebacker can now wishes us all a Merry Christmas after regaining his two front teeth",
-   "url": "https://www.foxnews.com/outkick-sports/packers-linebacker-wishes-merry-christmas-regaining-two-front-teeth",
-   "summary": "Ty'Ron Hopper got his front teeth back after losing them tackling Jaylen Wright in the Packers' 28-7 Miami Dolphins win, vowing to wear a mouthpiece.",
-   "published": "2026-12-24T18:35:01Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Holiday gifts that could quietly track you and your family",
-   "url": "https://www.foxnews.com/tech/holiday-gifts-quietly-track-you-family",
-   "summary": "Smart rings, smartwatches and smart TVs can reveal your parents' sleep, health and viewing habits. Here's how to lock down their privacy settings.",
-   "published": "2026-12-24T18:33:32Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Trump says he will sign export controls bill into law",
-   "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
-   "summary": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
-   "published": "2026-12-24T18:32:41Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
-   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-   "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-   "published": "2026-12-24T18:32:29Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Officer who used Taser on 70-year-old woman wasn't fully certified",
-   "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
-   "summary": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
-   "published": "2026-12-24T18:32:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "OpenAI's Altman warns AI has reached turning point, urges stronger federal oversight",
-   "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410",
-   "summary": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas",
-   "published": "2026-12-24T18:31:09Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief’s murder",
-   "url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
-   "summary": "The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
-   "published": "2026-12-24T18:30:18Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
-   "url": "https://www.foxnews.com/world/uk-schools-christmas-lunch-sparks-wider-debate-over-britains-cultural-identity",
-   "summary": "Prominent educator Katharine Birbalsingh discusses Britain's changing culture after parents learned only halal turkey was served at a school Christmas lunch.",
-   "published": "2026-12-24T18:28:26Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "bet365 Bonus Code FOXNEWS: Claim $200 in Bonus Bets Before Jake Paul vs Cédric Doumbé",
-   "url": "https://www.foxnews.com/outkick-betting/bet365-bonus-code-foxnews-claim-200-bonus-bets-before-jake-paul-vs-cedric-doumbe",
-   "summary": "bet365 bonus code FOXNEWS gives new users $200 in bonus bets, win or lose, after a $10 bet on Jake Paul vs Cédric Doumbé on Christmas Eve.",
-   "published": "2026-12-24T18:20:35Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Urgent Christmas Eve spacewalk begins space station repair",
-   "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-   "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-   "published": "2026-12-24T17:57:08Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Ukraine and Russia accuse each other of violating holiday truce",
-   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
-   "summary": "Russia and Ukraine agreed to a U.S.-brokered series of three 48-hour ceasefires over the Catholic and Orthodox Christmas and New Year period.",
-   "published": "2026-12-24T17:54:25Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "WATCH: NBA's 'Dunk the Halls' set for Christmas Day",
-   "url": "https://abcnews.com/video/139166480/",
-   "summary": "The NBA is getting ready to spread Christmas cheer with its third annual \"Dunk the Halls\" broadcast on Christmas Day.",
-   "published": "2026-12-24T17:50:46Z",
-   "source": "ABC News"
-  },
-  {
    "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
    "url": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
    "summary": "As the toy industry continues to benefit from a combination of tailwinds, stocks like Mattel, Five Below and Spin Master are bound for a boost, analysts say.",
@@ -173,38 +313,17 @@
    "source": "CNBC"
   },
   {
-   "title": "Trump will sign sweeping export controls bill despite reservations",
-   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-   "summary": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-   "published": "2026-12-24T17:38:30Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Trump will sign sweeping export controls bill despite reservations",
-   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-   "summary": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-   "published": "2026-12-24T17:38:30Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
-   "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
-   "summary": "Simultaneous king tides could cause coastal flooding.",
-   "published": "2026-12-24T17:37:11Z",
-   "source": "New York Times"
+   "title": "WATCH: National Geographic reveals top travel destinations for 2027",
+   "url": "https://abcnews.com/video/139167266/",
+   "summary": "ABC News' Sam Champion highlights picks from National Geographic's annual \"Best of the World\" list, featuring scenic nature escapes to vibrant cities.",
+   "published": "2026-12-24T17:46:26Z",
+   "source": "ABC News"
   },
   {
    "title": "WATCH: Astronauts conduct Christmas Eve spacewalk",
    "url": "https://abcnews.com/video/139170557/",
    "summary": "Two astronauts are spending the holidays in space and for an important reason. Former astronaut Susan Kilrain explains the details behind the holiday mission.",
    "published": "2026-12-24T17:32:09Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "WATCH: NORAD gearing up to track Santa",
-   "url": "https://abcnews.com/video/139165895/",
-   "summary": "Gen. Gregory Guillot from the North American Aerospace Defense Command discusses how his team is getting prepared to track Santa's journey around the world.",
-   "published": "2026-12-24T17:26:47Z",
    "source": "ABC News"
   },
   {
@@ -229,32 +348,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-   "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-   "summary": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-   "published": "2026-12-24T16:45:13Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Investors feel holiday cheer, but how long will the good times last?",
-   "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
-   "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
-   "published": "2026-12-24T16:44:02Z",
-   "source": "CBS News"
-  },
-  {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "published": "2026-12-24T16:40:54Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-   "published": "2026-12-24T16:35:47Z",
-   "source": "CBS News"
   },
   {
    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
@@ -271,25 +369,11 @@
    "source": "NBC News"
   },
   {
-   "title": "Business is booming in the year-round Christmas town",
-   "url": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-   "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-   "published": "2026-12-24T16:08:01Z",
-   "source": "CNBC"
-  },
-  {
    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
    "published": "2026-12-24T15:31:12Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Ukraine and Russia both claim violations to Christmas ceasefire",
-   "url": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
-   "summary": "A two-day Christmas ceasefire has gone into effect between the Russian and Ukrainian militaries, but both sides are already accusing the other of violating the agreement. NBC News’ Raf Sanchez reports on what Ukraine’s President Zelenskyy is saying and the likelihood of the ceasefire holding.",
-   "published": "2026-12-24T15:29:23Z",
-   "source": "NBC News"
   },
   {
    "title": "Ukraine, Russia Begin Fragile Christmas Truce",
@@ -299,18 +383,18 @@
    "source": "Wall Street Journal"
   },
   {
+   "title": "Gaza deaths rise under new Israeli government as U.N. warns of dire winter conditions",
+   "url": "https://www.nbcnews.com/world/middle-east/gaza-death-rise-israel-eisenkot-new-government-winter-rain-flooding-rcna616267",
+   "summary": "The number of dead in Gaza since new Israeli Prime Minister Gadi Eisenkot took power rose by six overnight into Thursday, the Palestinian Health Ministry said.",
+   "published": "2026-12-24T14:40:44Z",
+   "source": "NBC News"
+  },
+  {
    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
    "published": "2026-12-24T14:40:34Z",
    "source": "NPR"
-  },
-  {
-   "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-   "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-   "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-   "published": "2026-12-24T14:22:48Z",
-   "source": "BBC World"
   },
   {
    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
@@ -320,20 +404,6 @@
    "source": "CNBC"
   },
   {
-   "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-   "url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-   "summary": "These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.",
-   "published": "2026-12-24T14:02:37Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
-   "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
-   "summary": "Both Ukraine and Russia alleged ceasefire violations during the first of three 48-hour holiday truces on Thursday, with the agreement broadly appearing to be holding.",
-   "published": "2026-12-24T14:02:15Z",
-   "source": "ABC News"
-  },
-  {
    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
    "url": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
    "summary": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
@@ -341,46 +411,11 @@
    "source": "CNBC"
   },
   {
-   "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
-   "url": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
-   "summary": "OpenAI said on Wednesday it would adopt tighter conditions in resuming internal use of an experimental AI model that built a virtual world ​for a group wedding.",
-   "published": "2026-12-24T13:10:13Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Deadly holiday storm hits East Coast after pummeling Midwest",
-   "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
-   "summary": "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s Sam Brock reports for TODAY.",
-   "published": "2026-12-24T13:06:59Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-   "published": "2026-12-24T12:52:12Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Megaspeed is facing criminal charges in Singapore",
    "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
    "summary": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asset.",
    "published": "2026-12-24T12:40:02Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
-   "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
-   "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
-   "published": "2026-12-24T12:35:23Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "WATCH: This boy runs his own Christmas tree farm",
-   "url": "https://abcnews.com/video/139164234/",
-   "summary": "For the past four years, a 12-year-old boy has been running his own Christmas tree business called Fairmount Farm, named after the street where his New Jersey home and storefront are located.",
-   "published": "2026-12-24T12:31:12Z",
-   "source": "ABC News"
   },
   {
    "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
@@ -395,13 +430,6 @@
    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
    "published": "2026-12-24T11:30:18Z",
    "source": "NPR"
-  },
-  {
-   "title": "Australian mainland set for first white Christmas in 20 years",
-   "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
-   "published": "2026-12-24T11:29:05Z",
-   "source": "BBC World"
   },
   {
    "title": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
@@ -439,27 +467,6 @@
    "source": "NPR"
   },
   {
-   "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-   "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-   "summary": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-   "published": "2026-12-24T10:00:51Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Listen to NPR's favorite student podcasts from fourth graders",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
-   "summary": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
-   "published": "2026-12-24T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-   "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
-   "published": "2026-12-24T10:00:00Z",
-   "source": "NPR"
-  },
-  {
    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
    "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
@@ -481,25 +488,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Trump Is Weighing Military Strikes in Cuba as Top Advisers Urge Caution",
-   "url": "https://www.wsj.com/politics/national-security/trump-is-weighing-military-strikes-in-cuba-as-top-advisers-debate-risks-10c13f0f?mod=rss_worldnews",
-   "summary": "The president suggested in an interview that while a strike could resemble the Venezuelan operation, Cuba has “a beautiful coastline” but “no oil.”",
-   "published": "2026-12-24T04:29:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "Iraq Feels the Squeeze as American Pressure on Iran Builds",
    "url": "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews",
    "summary": "U.S. pressure on Tehran and Iranian attacks on ships at anchor are posing a challenge for Baghdad’s leaders as they try to disarm militias at home.",
    "published": "2026-12-24T01:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Inside Elon Musk’s Relationship With Jensen Huang",
-   "url": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
-   "summary": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
-   "published": "2026-12-23T10:02:41Z",
-   "source": "New York Times"
   },
   {
    "title": "LIVE: ABC News Live",
@@ -514,7 +507,14 @@
    "summary": "Iraq said a drone strike killed a commander of an Iranian-backed militia, while Iran launched missiles at Kuwait.",
    "published": "2026-12-23T01:57:00Z",
    "source": "Wall Street Journal"
+  },
+  {
+   "title": "Great Americans: A conversation with iconic singer Darlene Love",
+   "url": "https://www.nbcnews.com/nightly-news/video/great-americans-a-conversation-with-iconic-singer-darlene-love-275556933731",
+   "summary": "NBC News’ Tom Llamas sits down with singer Darlene Love to talk about her journey in music, and the iconic Christmas song that’s come to define her career.",
+   "published": "2026-12-19T00:07:05Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-24T18:56:15Z"
+ "updated": "2026-12-25T01:27:00Z"
 }
