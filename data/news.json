@@ -12,11 +12,186 @@
  ],
  "headlines": [
   {
+   "title": "This week on \"Sunday Morning\" (Dec. 27)",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "published": "2026-12-26T21:55:50Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Powerful storm heads toward the Northeast this weekend",
+   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
+   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
+   "published": "2026-12-26T21:51:06Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "EPA sensors may have missed Iowa lead azide plume, scientists say",
+   "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+   "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
+   "published": "2026-12-26T21:39:48Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "published": "2026-12-26T21:38:10Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Fire rips through retirement home killing 14 on Christmas Day: report",
+   "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+   "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread.",
+   "published": "2026-12-26T21:17:32Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+   "published": "2026-12-26T21:04:40Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Couples warned against 5 sneaky relationship habits that erode trust and intimacy",
+   "url": "https://www.foxnews.com/lifestyle/couples-warned-against-5-sneaky-relationship-habits-erode-trust-intimacy",
+   "summary": "As Americans set New Year's resolutions, therapist Robin Hamilton shares five relationship habits to drop, from keeping score to fighting to win.",
+   "published": "2026-12-26T21:03:47Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
+   "url": "https://www.foxnews.com/media/jk-rowling-gushes-hbo-harry-potter-reboot-shuts-down-casting-backlash-christmas-x-spree",
+   "summary": "Author J.K. Rowling gave the new HBO \"Harry Potter\" series a Christmas Day family verdict, calling Dominic McLaughlin and Arabella Stanton outstanding.",
+   "published": "2026-12-26T20:56:01Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
+   "url": "https://www.foxnews.com/outkick-sports/amid-backlash-agent-packers-zaire-franklin-releases-statement-saying-injury-bears-star-not-intentional",
+   "summary": "Zaire Franklin's agent Drew Rosenhaus said the Green Bay Packers linebacker didn't intend to injure Kyle Monangai, calling Franklin a a high character player.",
+   "published": "2026-12-26T20:54:58Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "published": "2026-12-26T20:45:16Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Tacko Fall palms Kevin Hart's head like a basketball in viral moment before Lakers-76ers game",
+   "url": "https://www.foxnews.com/outkick-sports/tacko-fall-palms-kevin-hart-head-like-basketball-viral-moment-lakers-76ers-game",
+   "summary": "Kevin Hart got his head palmed by 7-foot-6 Tacko Fall before the Lakers took on LeBron James and the Philadelphia 76ers on Christmas Day in Los Angeles.",
+   "published": "2026-12-26T20:35:08Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Commanders vs. Vikings best bets: Washington +7 and two Kirk Cousins props for Saturday night",
+   "url": "https://www.foxnews.com/outkick-betting/commanders-vs-vikings-best-bets-washington-7-kirk-cousins-props-saturday-night",
+   "summary": "Commanders vs. Vikings picks for Saturday night: Washington +7, Kirk Cousins over 250 passing yards and an interception prop to sweat.",
+   "published": "2026-12-26T20:34:12Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
+   "url": "https://www.foxnews.com/health/popular-flu-drug-linked-worse-outcomes-certain-severely-ill-patients-study-finds",
+   "summary": "A REMAP-CAP trial published in The Lancet found Tamiflu, or oseltamivir, showed no survival benefit and a possible signal of harm in critically ill flu patients.",
+   "published": "2026-12-26T20:30:57Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+   "published": "2026-12-26T20:26:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
+   "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
+   "summary": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
+   "published": "2026-12-26T20:06:22Z",
+   "source": "New York Times"
+  },
+  {
    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
    "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
    "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-   "published": "2026-12-26T17:42:30Z",
+   "published": "2026-12-26T20:05:20Z",
    "source": "CNBC"
+  },
+  {
+   "title": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
+   "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
+   "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
+   "published": "2026-12-26T20:01:47Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
+   "url": "https://www.foxnews.com/media/incoming-dem-socialist-slammed-appearing-criticize-police-jacky-liang-death",
+   "summary": "Podcast host Rich Zeoli blasts Rep.-elect Darializa Avila Chevalier's remarks on policing after Jacky Liang's fatal subway beating as NYC logs its eleventh transit murder of 2026.",
+   "published": "2026-12-26T19:56:27Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Potential nor'easter could cause another holiday travel headache",
+   "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+   "published": "2026-12-26T19:32:34Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "US Navy warship spotted near Cuba",
+   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+   "published": "2026-12-26T19:27:14Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Four killed, including three children, in stabbing in Florida apartment",
+   "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
+   "published": "2026-12-26T19:17:00Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "published": "2026-12-26T19:03:59Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
+   "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
+   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's Brandi Carlile performing \"You Without Me.\"",
+   "published": "2026-12-26T18:59:18Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "published": "2026-12-26T18:27:47Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
+   "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/",
+   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's Brandi Carlile with the title track.",
+   "published": "2026-12-26T17:45:29Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Brandi Carlile shares inspiration behind Grammy-nominated album, \"Returning to Myself\"",
+   "url": "https://www.cbsnews.com/video/brandi-carlile-shares-inspiration-behind-grammy-nominated-album-returning-to-myself/",
+   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other nominations. She shares the album's story.",
+   "published": "2026-12-26T17:42:00Z",
+   "source": "CBS News"
   },
   {
    "title": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
@@ -24,20 +199,6 @@
    "summary": "When he was just 17, Highland Park High School band director Josh Chodoroff attended a 1957 Louis Armstrong concert, secretly recording the show for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One…",
    "published": "2026-12-26T17:30:31Z",
    "source": "CBS News"
-  },
-  {
-   "title": "Bengals vs. Colts best bets: A Jonathan Taylor prop and a plus-money Ja'Marr Chase sprinkle",
-   "url": "https://www.foxnews.com/outkick/bengals-vs-colts-best-bets-jonathan-taylor-prop-plus-money-jamarr-chase-sprinkle",
-   "summary": "Bengals vs. Colts picks for Saturday: Why we like the Under 53.5, Jonathan Taylor's rushing prop and a plus-money Ja'Marr Chase sprinkle.",
-   "published": "2026-12-26T17:29:38Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
-   "url": "https://www.foxnews.com/media/jd-vance-merry-fraudmas-puts-fraudsters-notice-watchdog-calls-government-blind-eye",
-   "summary": "Vice President JD Vance's \"Merry Fraudmas\" posts spotlight major federal fraud busts as State Financial Officers Foundation CEO OJ Oleka praises the crackdown on taxpayer abuse.",
-   "published": "2026-12-26T17:22:08Z",
-   "source": "Fox News"
   },
   {
    "title": "WATCH: Biggest travel trends for 2027",
@@ -61,34 +222,6 @@
    "source": "ABC News"
   },
   {
-   "title": "US warship spotted headed for Cuba",
-   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-   "published": "2026-12-26T17:18:41Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-   "published": "2026-12-26T17:15:53Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Russian strikes kill at least 5, injure 20 in Ukraine as Christmas ceasefire expires",
-   "url": "https://abcnews.com/International/russian-strikes-kill-2-injure-20-ukraine-after/story?id=139184448",
-   "summary": "Russia launched ballistic missiles and 73 drones at Ukraine overnight, killing at least five people and injuring 20 others, Ukrainian authorities said.",
-   "published": "2026-12-26T17:14:25Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "published": "2026-12-26T17:13:59Z",
-   "source": "CBS News"
-  },
-  {
    "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
    "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
@@ -96,46 +229,18 @@
    "source": "NPR"
   },
   {
-   "title": "Busy beavers protect a London tube station from floodwaters",
-   "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
-   "summary": "The Ealing Beaver Project brought beavers to London to help solve a problem at a tube station. Upstream from areas prone to flooding, the busy urban mammals mitigate the deluge by doing what they do best -- building dams.",
-   "published": "2026-12-26T17:03:24Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation",
-   "url": "https://www.foxnews.com/entertainment/star-trek-william-shatner-broke-living-truck-shows-cancellation",
-   "summary": "William Shatner watched Neil Armstrong walk on the moon from a truck, broke after a divorce, months after signing a Starship Enterprise model at NASA.",
-   "published": "2026-12-26T17:00:20Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Decadent holiday dishes with Chef Daniel Boulud",
-   "url": "https://www.cbsnews.com/video/decadent-holiday-dishes-with-chef-daniel-boulud/",
-   "summary": "Chef Daniel Boulud has won multiple James Beard Awards and runs several Michelin-starred restaurants. He shares his story over French favorites and nostalgic holiday treats at New York City's Brasserie Boulud.",
-   "published": "2026-12-26T16:57:12Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry for Bengals vs Colts",
-   "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-claim-50-deposit-match-up-100-mystery-free-entry-bengals-vs-colts",
-   "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Bengals vs Colts on Saturday.",
-   "published": "2026-12-26T16:55:15Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East",
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
    "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as storms threaten both coasts with heavy rain, flooding, strong winds and snow through the beginning of the workweek.",
+   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
    "published": "2026-12-26T16:53:08Z",
    "source": "NBC News"
   },
   {
-   "title": "Best Sportsbook Promo Codes for Today's NFL Doubleheader, Bengals vs Colts, Commanders vs Vikings",
-   "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promo-codes-todays-nfl-doubleheader-bengals-vs-colts-commanders-vs-vikings",
-   "summary": "The best sportsbook promo codes for Saturday's NFL doubleheader, Bengals vs Colts and Commanders vs Vikings, with more than $2,000 in bonuses from BetMGM, Fanatics, FanDuel, bet365 and Betr.",
-   "published": "2026-12-26T16:50:08Z",
-   "source": "Fox News"
+   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
+   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
+   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
+   "published": "2026-12-26T16:53:08Z",
+   "source": "NBC News"
   },
   {
    "title": "Houthi Attack Kills 2 in Saudi Capital",
@@ -152,20 +257,6 @@
    "source": "BBC World"
   },
   {
-   "title": "Are flying cars ready to take off?",
-   "url": "https://www.cbsnews.com/video/are-flying-cars-ready-to-take-off/",
-   "summary": "Bay Area startup Alef wants to get flying cars up in the air. Itay Hod reports.",
-   "published": "2026-12-26T16:40:46Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Bengals-Colts",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-when-betting-bengals-colts",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Bengals vs Colts on Saturday.",
-   "published": "2026-12-26T16:40:14Z",
-   "source": "Fox News"
-  },
-  {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
    "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
@@ -178,41 +269,6 @@
    "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
    "published": "2026-12-26T16:37:42Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Trump administration warns American tourists of reported Christmas ban in Maldives",
-   "url": "https://www.foxnews.com/world/trump-administration-warns-americans-tourists-reported-christmas-ban-maldives",
-   "summary": "The State Department is vowing to help U.S. citizens after a reported Maldives directive called for banning Christmas celebrations across the island nation.",
-   "published": "2026-12-26T16:36:45Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Farmers seek new generation to pass on agriculture businesses",
-   "url": "https://www.cbsnews.com/video/farmers-seek-new-generation-to-pass-on-agriculture-businesses/",
-   "summary": "Land-link programs help experienced farmers and landowners find young farmers who want to take over or learn the agriculture business. Ian Lee reports.",
-   "published": "2026-12-26T16:35:29Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "BetMGM Bonus Code FOXNEWS: Cover Your First Bengals vs Colts Bet Today up to $1500",
-   "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-bengals-vs-colts-bet-today-up-1500",
-   "summary": "BetMGM bonus code FOXNEWS covers new users' first Bengals vs Colts bet up to $1,500 on Saturday at Lucas Oil Stadium on NFL Network.",
-   "published": "2026-12-26T16:34:23Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Exclusive discounts from CBS Mornings Deals",
-   "url": "https://www.cbsnews.com/video/cbs-mornings-deals-122626/",
-   "summary": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-   "published": "2026-12-26T16:24:53Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Hospital food has an unsavory reputation. Chefs at this children's hospital want to change that.",
-   "url": "https://www.cbsnews.com/video/hospital-food-has-an-unsavory-reputation-chefs-at-this-childrens-hospital-want-to-change-that/",
-   "summary": "The kitchen team at Intermountain Health Primary Children's Hospital in Utah is working to serve young patients nutritious and delicious options in hopes of improving some of their hardest days.",
-   "published": "2026-12-26T16:21:17Z",
-   "source": "CBS News"
   },
   {
    "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
@@ -227,13 +283,6 @@
    "summary": "Three children and a woman were stabbed to death at an apartment complex in St.",
    "published": "2026-12-26T15:42:46Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-   "published": "2026-12-26T15:37:45Z",
-   "source": "New York Times"
   },
   {
    "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
@@ -299,18 +348,18 @@
    "source": "CNBC"
   },
   {
-   "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-   "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-   "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
-   "published": "2026-12-26T13:11:02Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "published": "2026-12-26T13:05:14Z",
    "source": "BBC World"
+  },
+  {
+   "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+   "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
+   "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+   "published": "2026-12-26T13:04:49Z",
+   "source": "New York Times"
   },
   {
    "title": "Perspective: Another year, another chat with the man in the big red suit",
@@ -318,20 +367,6 @@
    "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
    "published": "2026-12-26T13:00:00Z",
    "source": "NPR"
-  },
-  {
-   "title": "Death toll in Congo's Ebola outbreak surpasses 7,000 people",
-   "url": "https://abcnews.com/International/wireStory/death-toll-congos-ebola-outbreak-surpasses-7000-people-139184347",
-   "summary": "Congo's Ebola outbreak has claimed over 7,000 lives",
-   "published": "2026-12-26T12:10:38Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "published": "2026-12-26T12:10:29Z",
-   "source": "BBC World"
   },
   {
    "title": "Boko Haram attack kills dozens of Chadian soldiers",
@@ -345,13 +380,6 @@
    "url": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
    "summary": "Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.",
    "published": "2026-12-26T10:00:31Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump Kept a Coal Plant Open. Now Its Neighbors Fear for Their Wells.",
-   "url": "https://www.nytimes.com/2026/12/26/climate/trump-kept-a-coal-plant-open-now-its-neighbors-fear-for-their-wells.html",
-   "summary": "A coal ash pond on the property has been leaking metals into the groundwater for years. Now, its closure may be delayed until 2031.",
-   "published": "2026-12-26T10:00:19Z",
    "source": "New York Times"
   },
   {
@@ -383,13 +411,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Japan's defence minister admits failures over soldier's death",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "published": "2026-12-26T05:10:00Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Who Is Actually Running Cuba? These Are the Key Figures to Know",
    "url": "https://www.wsj.com/world/americas/who-is-actually-running-cuba-these-are-the-key-figures-to-know-13fff048?mod=rss_worldnews",
    "summary": "Power is spread among the island’s ruling family, top officials of the Communist Party, and the generals who run the armed forces and security services.",
@@ -404,24 +425,10 @@
    "source": "NBC News"
   },
   {
-   "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-   "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-   "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-   "published": "2026-12-26T00:02:20Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
    "url": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
    "summary": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
    "published": "2026-12-25T23:50:18Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Severe flooding hits Northeast and South Georgia",
-   "url": "https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942",
-   "summary": "A powerful holiday storm triggered major flooding across the country, leading to a state of emergency in Georgia and thousands of power outages in the Northeast. NBC News’ Sam Brock reports.",
-   "published": "2026-12-25T23:36:48Z",
    "source": "NBC News"
   },
   {
@@ -437,13 +444,6 @@
    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
    "published": "2026-12-25T22:23:20Z",
    "source": "NPR"
-  },
-  {
-   "title": "Bruce Willis' wife calls for US dementia registry",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-   "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-   "published": "2026-12-25T21:01:04Z",
-   "source": "BBC World"
   },
   {
    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
@@ -516,5 +516,5 @@
    "source": "Wall Street Journal"
   }
  ],
- "updated": "2026-12-26T17:44:38Z"
+ "updated": "2026-12-26T22:03:09Z"
 }
