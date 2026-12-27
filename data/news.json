@@ -5,6 +5,7 @@
   "ABC News",
   "CNBC",
   "Fox News",
+  "ESPN",
   "BBC World",
   "NPR",
   "New York Times",
@@ -12,18 +13,305 @@
  ],
  "headlines": [
   {
-   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
-   "published": "2026-12-27T05:20:03Z",
+   "title": "Spacewalkers make second attempt to disconnect jammed coolant line",
+   "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+   "summary": "Spacewalkers are attempting an improvised \"plan B\" to restore lost cooling to critical space station systems.",
+   "published": "2026-12-27T13:34:51Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Your iPhone just got smarter with 5 new Siri tricks",
+   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
+   "summary": "Apple's iOS 27.3 lets Siri organize trip photos, move up to 1,000 emails at once and reschedule a meeting, but not every iPhone supports these AI tricks.",
+   "published": "2026-12-27T13:32:39Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+   "summary": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+   "published": "2026-12-27T13:25:19Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Big questions, takeaways from Saturday's NFL games: Can Commanders make playoffs?",
+   "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
+   "summary": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out of each game on Saturday.",
+   "published": "2026-12-27T13:15:30Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
+   "url": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes",
+   "summary": "A gunman remains at large after firing inside New Jersey's American Dream mall, triggering a shelter-in-place order and a five-hour police sweep.",
+   "published": "2026-12-27T13:02:10Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+   "url": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+   "summary": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
+   "published": "2026-12-27T13:01:00Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Cuba is not Iran — it is the next Venezuela, and Trump should finish the job",
+   "url": "https://www.foxnews.com/opinion/cuba-not-iran-next-venezuela-trump-should-finish-job",
+   "summary": "As Washington tightens sanctions and deploys troops to Guantánamo Bay, Havana's collapsing grid and food shortages expose a regime running out of time.",
+   "published": "2026-12-27T13:00:38Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
+   "url": "https://www.foxnews.com/politics/russian-soldier-defected-ukraine-reveals-putin-troops-keep-fighting-despite-heavy-casualties",
+   "summary": "Dmitry Zaguzin, who spied for Ukraine before defecting, says fear and money, not patriotism, keep Russian soldiers fighting Vladimir Putin's war.",
+   "published": "2026-12-27T13:00:25Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Florida woman arrested 56 years after husband's headless body found on rural New York roadside",
+   "url": "https://www.foxnews.com/us/florida-woman-arrested-56-years-after-husband-headless-body-found-rural-new-york-roadside",
+   "summary": "Darleen Allen, 86, faces a murder charge after DNA identified her husband Clyde A. Coppage's headless, handless body found on a New York road in 1970.",
+   "published": "2026-12-27T13:00:22Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Dementia prevention doesn’t require $100K a year, says man facing triple Alzheimer’s risk",
+   "url": "https://www.foxnews.com/health/dementia-prevention-doesnt-require-100k-year-says-man-facing-triple-alzheimers-risk",
+   "summary": "Cedric Gousseau of BetterBrain warns that dementia prevention clinics can cost $100,000 a year, but says lifestyle changes can cut cognitive decline risk.",
+   "published": "2026-12-27T13:00:15Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Cousins hears boos after late pick costs Vikings shot to clinch playoff berth",
+   "url": "https://www.espn.com/nfl/story/_/id/50889752/kirk-cousins-late-int-costs-vikings-shot-clinch-playoff-berth",
+   "summary": "Vikings fans booed Kirk Cousins and the offense after his late interception cost Minnesota a second straight chance to clinch a playoff berth in the 17-10 loss.",
+   "published": "2026-12-27T12:59:42Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "published": "2026-12-27T12:53:59Z",
    "source": "BBC World"
   },
   {
-   "title": "Hezbollah's top military commander killed in Israeli air strike",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "published": "2026-12-27T05:17:18Z",
+   "title": "Snowboarder who ended long-running Team USA drought explains why he chose to compete for America over Italy",
+   "url": "https://www.foxnews.com/outkick-sports/snowboarder-ended-long-running-team-usa-drought-explains-why-chose-compete-america-over-italy",
+   "summary": "Alessandro Barbieri became the first American man to win a snowboard halfpipe World Cup since Shaun White in 2018, thanks to a daring double McTwist.",
+   "published": "2026-12-27T12:50:31Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Buccaneers RB Irving not expected to play again this season, sources say",
+   "url": "https://www.espn.com/nfl/story/_/id/50890541/sources-bucky-irving-not-expected-play-again-season",
+   "summary": "Buccaneers running back Bucky Irving is not expected to play again this season, league sources told ESPN.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Sources shed light on embattled McCarthy's controversial OT sequence",
+   "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+   "summary": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Star QBs face looming questions as NFL braces for potentially historic offseason",
+   "url": "https://www.espn.com/nfl/story/_/id/50885832/nfl-braces-historically-busy-offseason-qbs",
+   "summary": "The upcoming offseason could potentially be the busiest in NFL history in terms of quarterback movement.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+   "url": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+   "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble in his team's 24-20 loss to the Buffalo Bills on Friday.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Sources: Maye likely to practice next week, could play for Pats in Week 18",
+   "url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
+   "summary": "Patriots QB Drake Maye is likely to begin practicing next week and could return to play in Week 18, sources told NFL Network.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
+   "url": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+   "summary": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath.",
+   "published": "2026-12-27T12:49:20Z",
+   "source": "ESPN"
+  },
+  {
+   "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+   "url": "https://www.foxnews.com/world/zelenskyy-accuses-russia-deadly-overnight-strikes-energy-residential-targets-looks-response",
+   "summary": "Volodymyr Zelenskyy says Russia's strikes on Ukraine's energy infrastructure killed four and wounded 12, hitting regions from Zaporizhzhia to Odesa.",
+   "published": "2026-12-27T12:43:23Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "published": "2026-12-27T12:01:12Z",
    "source": "BBC World"
+  },
+  {
+   "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+   "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+   "published": "2026-12-27T12:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+   "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military aircraft deployed to Florida.",
+   "published": "2026-12-27T10:23:45Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+   "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
+   "published": "2026-12-27T10:20:13Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+   "url": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "summary": "The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.",
+   "published": "2026-12-27T10:01:46Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+   "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+   "published": "2026-12-27T10:01:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "How Ukraine Is Fighting Russia Around the World",
+   "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+   "summary": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+   "published": "2026-12-27T10:01:00Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Have We Been Thinking About Dementia Care All Wrong?",
+   "url": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+   "summary": "The world’s first “dementia village” helps residents embrace the “dignity of risk.”",
+   "published": "2026-12-27T10:00:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+   "published": "2026-12-27T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "The president is now in charge of picking the head of the Copyright Office",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+   "published": "2026-12-27T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Beirut flights to resume after street protests stopped air travel",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "published": "2026-12-27T09:18:03Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "published": "2026-12-27T09:13:58Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "published": "2026-12-27T08:33:11Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Israeli military kills Hezbollah commander, group says",
+   "url": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+   "summary": "Hezbollah said its military commander Abu Issa, whose full name was Mohammed Ali Sharf, was killed in an Israeli strike on Mount Lebanon.",
+   "published": "2026-12-27T07:53:10Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+   "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+   "published": "2026-12-27T07:31:29Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+   "published": "2026-12-27T07:26:19Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+   "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+   "published": "2026-12-27T07:17:21Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "url": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+   "summary": "Prime Minister Gadi Eisenkot ​has said he would ensure the right to protest but has vowed to crack down on the ensuing violence.",
+   "published": "2026-12-27T07:11:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "\"48 Hours\" show schedule",
+   "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "published": "2026-12-27T07:05:15Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+   "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+   "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
+   "published": "2026-12-27T07:05:14Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Notable Deaths in 2026",
+   "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+   "summary": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+   "published": "2026-12-27T07:02:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Help Find Molly Bish's Killer",
+   "url": "https://www.cbsnews.com/video/122626-48-hours-help-find-molly-bishs-killer/",
+   "summary": "With her sister's murder long unsolved, a woman turns to TikTok pleading for leads. Can you help? \"48 Hours\" correspondent Erin Moriarty reports.",
+   "published": "2026-12-27T07:00:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+   "published": "2026-12-27T06:00:01Z",
+   "source": "CNBC"
   },
   {
    "title": "Will Serbia’s New Government Take On Russia?",
@@ -31,13 +319,6 @@
    "summary": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
    "published": "2026-12-27T05:01:22Z",
    "source": "New York Times"
-  },
-  {
-   "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
-   "url": "https://www.foxnews.com/outkick-sports/kirk-cousins-disastrous-fourth-quarter-interception-sinks-vikings-commanders-keep-playoff-hopes-alive",
-   "summary": "Kirk Cousins' late interception sealed the Minnesota Vikings' fate against the Washington Commanders, marking his eighth straight game with a pick.",
-   "published": "2026-12-27T04:55:15Z",
-   "source": "Fox News"
   },
   {
    "title": "Israel says it targeted Hezbollah's chief of staff in strike",
@@ -61,39 +342,11 @@
    "source": "CBS News"
   },
   {
-   "title": "\"48 Hours\" show schedule",
-   "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
-   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "published": "2026-12-27T04:00:34Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "published": "2026-12-27T03:59:34Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
-   "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
-   "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
-   "published": "2026-12-27T03:58:14Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
-   "url": "https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away",
-   "summary": "Pitt defensive tackle Josh Pittman delivered a bizarre Superman-style punch during a scuffle in the final seconds of the Fenway Bowl at Fenway Park.",
-   "published": "2026-12-27T03:45:54Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "U.S. lawmakers warn Trump against military action in Cuba",
-   "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-   "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-   "published": "2026-12-27T03:04:37Z",
-   "source": "CBS News"
+   "title": "10 Ways Science Is Under Siege",
+   "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+   "summary": "President Trump has shaken the American research engine to its core.",
+   "published": "2026-12-27T03:13:57Z",
+   "source": "New York Times"
   },
   {
    "title": "See How China’s Navy Is Advancing in the Pacific",
@@ -117,41 +370,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Pending closure of New York City's Plaza Hotel raises questions",
-   "url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
-   "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
-   "published": "2026-12-27T02:50:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-   "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
-   "published": "2026-12-27T02:42:33Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "North America's largest cathedral revives a cherished tradition",
-   "url": "https://www.cbsnews.com/video/north-americas-largest-cathedral-revives-a-cherished-tradition/",
-   "summary": "The Cathedral of St. John the Divine in New York City, the largest cathedral in North America, is bringing back its giant Nativity puppets for the first time since a fire destroyed the original puppets in 2019. Evyn Moon has the story.",
-   "published": "2026-12-27T02:40:09Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
-   "url": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite",
-   "summary": "Chandler Reliford of Illinois died after a tick bite led to Powassan virus, seizures and paralysis, as U.S. cases hit a record high in 2025, data show.",
-   "published": "2026-12-27T02:11:01Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
-   "url": "https://www.foxnews.com/outkick-sports/sharks-captain-macklin-celebrini-addresses-controversial-tekashi-6ix9ine-locker-room-visit",
-   "summary": "Macklin Celebrini says the San Jose Sharks had no knowledge of Tekashi 6ix9ine's history before the locker room visit and apologizes to unhappy fans.",
-   "published": "2026-12-27T02:00:15Z",
-   "source": "Fox News"
-  },
-  {
    "title": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
    "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
    "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
@@ -159,46 +377,11 @@
    "source": "ABC News"
   },
   {
-   "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
-   "url": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
-   "summary": "Joe Burrow threw four touchdowns, his 14th such career game, as the Cincinnati Bengals beat the Indianapolis Colts 41-23 to seize control of the AFC North.",
-   "published": "2026-12-27T01:25:10Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "DOJ intensifies criminal probe into Ilhan Omar’s citizenship as woman tied to lawmaker fights subpoena: report",
-   "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
-   "summary": "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says.",
-   "published": "2026-12-27T01:04:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
-   "url": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers",
-   "summary": "Anthony Richardson threw four interceptions and lost a fumble against the Cincinnati Bengals, then hurt his left elbow as the Colts fell behind by 18.",
-   "published": "2026-12-27T00:52:22Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "published": "2026-12-27T00:40:13Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Storms threaten post-holiday rush home",
    "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
    "summary": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
    "published": "2026-12-27T00:07:14Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
-   "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-   "summary": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
-   "published": "2026-12-27T00:02:46Z",
-   "source": "New York Times"
   },
   {
    "title": "U.S. warship spotted near Cuba as Trump weighs military action",
@@ -229,13 +412,6 @@
    "source": "NPR"
   },
   {
-   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "published": "2026-12-26T23:03:13Z",
-   "source": "BBC World"
-  },
-  {
    "title": "US Navy warship spotted near Cuba",
    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
    "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
@@ -264,38 +440,10 @@
    "source": "CNBC"
   },
   {
-   "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-   "summary": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-   "published": "2026-12-26T20:18:06Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
-   "url": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-   "summary": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
-   "published": "2026-12-26T20:07:48Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
-   "url": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
-   "summary": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
-   "published": "2026-12-26T20:06:22Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-   "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-   "summary": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
-   "published": "2026-12-26T20:05:20Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "published": "2026-12-26T19:03:59Z",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+   "published": "2026-12-26T20:45:16Z",
    "source": "BBC World"
   },
   {
@@ -327,13 +475,6 @@
    "source": "NPR"
   },
   {
-   "title": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-   "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-   "summary": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
-   "published": "2026-12-26T16:53:08Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Houthi Attack Kills Two in Saudi Capital",
    "url": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
    "summary": "The missile strike comes as the kingdom targets the Iranian-backed rebels’ energy infrastructure and the war escalates.",
@@ -346,34 +487,6 @@
    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
    "published": "2026-12-26T16:48:08Z",
    "source": "BBC World"
-  },
-  {
-   "title": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-   "published": "2026-12-26T16:37:42Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-   "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-   "published": "2026-12-26T16:14:23Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-   "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-   "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-   "published": "2026-12-26T15:10:21Z",
-   "source": "NPR"
-  },
-  {
-   "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-   "url": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-   "summary": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
-   "published": "2026-12-26T14:58:09Z",
-   "source": "New York Times"
   },
   {
    "title": "WATCH: Smart money moves for 2027",
@@ -397,55 +510,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "published": "2026-12-26T13:05:14Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-   "url": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-   "summary": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
-   "published": "2026-12-26T13:04:49Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Perspective: Another year, another chat with the man in the big red suit",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-   "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-   "published": "2026-12-26T13:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Neighborhood Restaurants Are Being Starved",
-   "url": "https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html",
-   "summary": "Indie restaurants are being hurt by industry consolidation among their suppliers.",
-   "published": "2026-12-26T12:00:09Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Boko Haram attack kills dozens of Chadian soldiers",
-   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
-   "published": "2026-12-26T11:32:03Z",
-   "source": "NPR"
-  },
-  {
-   "title": "How one family went from auto shop owners to environmental campaigners",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-   "published": "2026-12-26T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Ahead of 2028, Vance navigates the VP trap",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-   "published": "2026-12-26T10:00:00Z",
-   "source": "NPR"
-  },
-  {
    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
@@ -460,18 +524,18 @@
    "source": "Wall Street Journal"
   },
   {
+   "title": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
+   "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
+   "published": "2026-12-26T01:09:23Z",
+   "source": "NBC News"
+  },
+  {
    "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
    "url": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
    "summary": "Officials say a Russian military aircraft breached its skies on Friday, after a cruise missile was shot down earlier in the week.",
    "published": "2026-12-25T22:58:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-   "url": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
-   "summary": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
-   "published": "2026-12-25T16:38:12Z",
-   "source": "CNBC"
   },
   {
    "title": "While Fighting the U.S. Abroad, Iran Wages a Relentless War on Dissent at Home",
@@ -488,20 +552,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
-   "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
-   "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
-   "published": "2026-12-24T16:30:46Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-   "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-   "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-   "published": "2026-12-24T14:18:35Z",
-   "source": "CNBC"
-  },
-  {
    "title": "Iraq Feels the Squeeze as American Pressure on Iran Builds",
    "url": "https://www.wsj.com/world/middle-east/iraq-feels-the-squeeze-as-american-pressure-on-iran-builds-a20bd4af?mod=rss_worldnews",
    "summary": "U.S. pressure on Tehran and Iranian attacks on ships at anchor are posing a challenge for Baghdad’s leaders as they try to disarm militias at home.",
@@ -514,7 +564,14 @@
    "summary": "24/7 coverage of breaking news and live events",
    "published": "2026-12-23T02:14:07Z",
    "source": "ABC News"
+  },
+  {
+   "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+   "url": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991",
+   "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get…",
+   "published": "2026-12-16T12:55:35Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-27T05:59:35Z"
+ "updated": "2026-12-27T13:38:11Z"
 }
