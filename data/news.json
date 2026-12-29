@@ -12,158 +12,354 @@
  ],
  "headlines": [
   {
-   "title": "South Florida reactions to U.S. military strike in Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/",
-   "summary": "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration.",
-   "published": "2026-12-28T22:34:04Z",
-   "source": "CBS News"
+   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+   "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+   "published": "2026-12-29T06:57:28Z",
+   "source": "NPR"
   },
   {
-   "title": "The history of U.S. tensions with Cuba",
-   "url": "https://www.cbsnews.com/video/a-brief-history-of-us-tensions-cuba/",
-   "summary": "The U.S. strikes on Cuba came after a steady buildup of U.S. forces in the region over the past few weeks, not to mention decades of brewing tensions. CBS News' Errol Barnett takes a look back and Sam Vinograd has more on the current situation.",
-   "published": "2026-12-28T22:32:03Z",
-   "source": "CBS News"
+   "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+   "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+   "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+   "published": "2026-12-29T06:29:50Z",
+   "source": "NPR"
   },
   {
-   "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
-   "summary": "Weapons experts say the images posted by President Trump appeared to be of short- to medium-range systems that were unlikely to pose an immediate security risk to the mainland United States.",
-   "published": "2026-12-28T22:30:18Z",
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "published": "2026-12-29T06:20:47Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "WATCH: Powerful nor'easter forces 1,000+ flight cancellations",
+   "url": "https://abcnews.com/video/139222922/",
+   "summary": "More than 60 million people are in the path of a powerful nor'easter – crippling the rush home after Christmas – while an extreme atmospheric river soaks California.",
+   "published": "2026-12-29T06:19:48Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Several dead as powerful storm hits East Coast with rain and snow",
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095010/powerful-storm-east-coast",
+   "summary": "At least three people were killed Monday in a powerful storm that barreled through the East Coast, knocking down trees and power lines. Meanwhile, the next potent storm system was forecast to arrive Tuesday in Northern California.",
+   "published": "2026-12-29T06:16:19Z",
+   "source": "NPR"
+  },
+  {
+   "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+   "url": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
+   "summary": "The three major indexes ended Monday's trading lower, beginning a holiday-shortened week in negative territory.",
+   "published": "2026-12-29T06:06:26Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "published": "2026-12-29T05:17:31Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+   "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+   "published": "2026-12-29T05:11:42Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Blatant no-call hurts Giants' comeback bid as Lions escape with win in primetime: 'I'm shocked'",
+   "url": "https://www.foxnews.com/outkick-sports/blatant-no-call-hurts-giants-comeback-bid-lions-escape-win-primetime-shocked",
+   "summary": "Troy Aikman said he was shocked no flag came on D.J. Reed's apparent grab of Malik Nabers late in the primetime \"Monday Night Football\" matchup.",
+   "published": "2026-12-29T05:03:47Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+   "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+   "summary": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+   "published": "2026-12-29T05:01:12Z",
    "source": "New York Times"
   },
   {
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-   "summary": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
-   "published": "2026-12-28T22:22:30Z",
+   "title": "Plane crashes in Nigeria, killing 4",
+   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+   "summary": "Officials in Nigeria say that a plane has crashed while on approach to an airport in the southeastern city of Owerri, killing four people and leaving one injured",
+   "published": "2026-12-29T04:56:03Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "published": "2026-12-29T04:42:42Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Man, 75, charged in 1970 cold case killing of Colorado cheerleader",
+   "url": "https://www.nbcnews.com/news/us-news/man-charged-1970-cold-case-killing-colorado-cheerleader-rcna616851",
+   "summary": "A 75-year-old man has been charged with murder and kidnapping in the 1970 killing of Colorado high school cheerleader Marilee Burt, prosecutors announced Monday.",
+   "published": "2026-12-29T04:19:23Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "South Florida reactions to U.S. military strike in Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-military-strike-updates-south-florida-reactions/",
+   "summary": "The U.S. military carried out airstrikes against Cuba starting at 2 a.m. on Monday, Dec. 28, 2026, following weeks of anticipated action by the Trump administration.",
+   "published": "2026-12-29T04:17:48Z",
    "source": "CBS News"
   },
   {
-   "title": "PAUL MAURO: American victims deserve justice. Cuba must return our fugitives",
-   "url": "https://www.foxnews.com/opinion/paul-mauro-american-victims-deserve-justice-cuba-must-return-fugitives",
-   "summary": "A 2023 congressional resolution estimated more than 70 American fugitives found sanctuary in Cuba, including FALN bombmaker William Guillermo Morales.",
-   "published": "2026-12-28T22:20:16Z",
+   "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+   "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
+   "summary": "Falling trees killed two people in Virginia and a driver in New York. The storm knocked out power for thousands of customers in several states.",
+   "published": "2026-12-29T04:17:40Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Detroit Lions have second player hospitalized during a game this season as collision forces safety out of game",
+   "url": "https://www.foxnews.com/outkick-sports/detroit-lions-second-player-hospitalized-during-game-season-collision-forces-safety-out",
+   "summary": "Detroit Lions safety Brian Branch was taken by ambulance to a Detroit hospital for evaluation after a collision with Giants quarterback J.J. McCarthy.",
+   "published": "2026-12-29T04:09:00Z",
    "source": "Fox News"
+  },
+  {
+   "title": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order, DHS says",
+   "url": "https://www.foxnews.com/us/illegal-immigrant-accused-texas-murder-lengthy-criminal-history-deportation-order-dhs",
+   "summary": "DHS tells FOX News Maynor Neptaly Betancourth-Bonilla from Honduras faces a murder charge in Richardson, Texas, after a prior manslaughter case.",
+   "published": "2026-12-29T03:58:57Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Wife of Mexico soccer star Julian Quinones dies days after couple celebrated Christmas together",
+   "url": "https://www.foxnews.com/outkick-sports/wife-mexico-soccer-star-julian-quinones-dies-days-after-couple-celebrated-christmas-together",
+   "summary": "Julian Quinones' club Al Qadsiah confirmed the death of his wife, Ana Gabriela Amato, days after the couple shared Christmas photos from Monterrey.",
+   "published": "2026-12-29T03:46:16Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "published": "2026-12-29T03:44:43Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Democrats call Cuba strikes \"reckless\" as most Republicans approve",
+   "url": "https://www.cbsnews.com/news/cuba-strikes-trump-havana-congress-reactions-war-powers/",
+   "summary": "President Trump's decision to order predawn airstrikes on Cuba early Monday drew outrage from Democrats and pushback from a handful of Republicans — though GOP leaders backed the operation.",
+   "published": "2026-12-29T03:40:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Maps show where nor'easter could cause holiday travel headache",
+   "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "summary": "At least three people have been killed by downed trees in the mid-Atlantic and Northeast.",
+   "published": "2026-12-29T03:09:54Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "published": "2026-12-29T03:03:56Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+   "summary": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+   "published": "2026-12-29T03:01:02Z",
+   "source": "New York Times"
   },
   {
    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-   "summary": "The FAA banned U.S. airlines from Cuban airspace until Monday afternoon due to risks posed by the military operation.",
-   "published": "2026-12-28T22:18:43Z",
+   "summary": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
+   "published": "2026-12-29T02:50:05Z",
    "source": "CBS News"
   },
   {
-   "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-   "url": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-   "summary": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-   "published": "2026-12-28T22:15:01Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Rep. Rob Menendez says strikes on Cuba without involving Congress are unconstitutional",
-   "url": "https://www.cbsnews.com/video/rep-rob-menendez-says-strikes-on-cuba-without-involving-congress-are-unconstitutional/",
-   "summary": "Rep. Rob Menendez, a New Jersey Democrat and the grandson of Cuban immigrants, joins CBS News to discuss President Trump's decision to launch strikes against Cuba.",
-   "published": "2026-12-28T22:05:51Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-   "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
-   "published": "2026-12-28T22:02:35Z",
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+   "published": "2026-12-29T02:47:37Z",
    "source": "CNBC"
   },
   {
    "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
    "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
    "summary": "Investigators say there's no indication the Sikh community was intentionally targeted in Sunday's mass shooting at a temple in Northern California.",
-   "published": "2026-12-28T22:02:00Z",
+   "published": "2026-12-29T02:38:49Z",
    "source": "CBS News"
   },
   {
-   "title": "Cuban Americans celebrate in Miami after U.S. strikes on Cuba",
-   "url": "https://www.cbsnews.com/video/cuban-americans-celebrate-in-miami-after-u-s-strikes-on-cuba/",
-   "summary": "Cuban Americans took to the streets of Miami, Florida, to celebrate the U.S. military strikes against Cuba on Monday. CBS News' Cristian Benavides has more.",
-   "published": "2026-12-28T21:50:00Z",
+   "title": "Carmelo Hayes, Cruz Montana bring tag team gold to 946 as duo stays hot",
+   "url": "https://www.foxnews.com/outkick-sports/carmelo-hayes-cruz-montana-bring-tag-team-gold-946-duo-stays-hot",
+   "summary": "Cruz Montana pinned Je'Von Evans with Spin the Block as Carmelo Hayes and the 946, aided by Jaida Parker, captured the World Tag Team Championship on Raw.",
+   "published": "2026-12-29T02:28:23Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "California school board member who campaigned on protecting students from ICE resigns amid 32 felony charges",
+   "url": "https://www.foxnews.com/media/california-school-board-member-who-campaigned-protecting-students-from-ice-resigns-amid-32-felony-charges",
+   "summary": "Jacqueline Inda Karlsen resigned from the Santa Barbara Unified board eight days after taking office following her arrest on 32 felony charges.",
+   "published": "2026-12-29T02:19:25Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "The 32 Minutes From Order to Impact: See How the U.S. Struck Cuba",
+   "url": "https://www.wsj.com/world/the-32-minutes-from-order-to-impact-see-how-the-u-s-struck-cuba-155a4c86?mod=rss_worldnews",
+   "summary": "Video, photos, flight-tracking data and satellite imagery show how the overnight attack on a Havana shipyard unfolded.",
+   "published": "2026-12-29T02:19:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
+   "url": "https://www.foxnews.com/us/nypd-employee-accused-rape-identified-illegal-immigrant-following-ice-arrest",
+   "summary": "A New York City traffic agent accused of rape was detained by immigration officials on Christmas Eve, according to the Department of Homeland Security.",
+   "published": "2026-12-29T02:14:47Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Videos show U.S. strikes on Cuba and pictures reveal aftermath",
+   "url": "https://www.cbsnews.com/video/videos-show-us-strikes-cuba-pictures-reveal-aftermath/",
+   "summary": "The U.S. struck Cuba on Monday, with President Trump saying it was due to a \"new and deadly threat.\" Videos captured the moments of explosions and pictures showed the extent of the damage.",
+   "published": "2026-12-29T02:09:00Z",
    "source": "CBS News"
   },
   {
-   "title": "ChatGPT-suggested hiking shortcut reportedly sends solo hiker toward cliff before devastating 30-foot fall",
-   "url": "https://www.foxnews.com/us/chatgpt-suggested-hiking-shortcut-sends-solo-hiker-cliff-devastating-30-foot-fall",
-   "summary": "Scott DeCordova was seriously injured while descending California's Carson Peak after using a ChatGPT-generated route, prompting an overnight rescue.",
-   "published": "2026-12-28T21:46:31Z",
+   "title": "Villanova suspends Devin Royal indefinitely after arrest for driving 143 mph, fleeing police",
+   "url": "https://www.foxnews.com/outkick-sports/villanova-suspends-devin-royal-indefinitely-arrest-driving-143-mph-fleeing-police",
+   "summary": "Devin Royal faces two felony counts after Ohio troopers clocked his Corvette at 143 mph on Interstate 70, and Villanova has suspended him indefinitely.",
+   "published": "2026-12-29T01:57:27Z",
    "source": "Fox News"
   },
   {
-   "title": "Cuba's UN ambassador denounces US strikes: 'No justification'",
-   "url": "https://abcnews.com/International/cubas-ambassador-denounces-us-strikes-justification/story?id=139218697",
-   "summary": "Ambassador Ernesto Soberón Guzmán said that anyone who claims that Cuba plans to attack the U.S. \"is lying.\"",
-   "published": "2026-12-28T21:44:53Z",
+   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+   "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+   "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+   "published": "2026-12-29T01:41:10Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "\"Wishing Wall\" invites you to get involved in the Times Square ball drop from anywhere",
+   "url": "https://www.cbsnews.com/video/wishing-wall-invites-involved-times-square-ball-drop-from-anywhere/",
+   "summary": "The \"Wishing Wall\" invites people to jot down their hopes and dreams for 2027, which gets printed onto the confetti used to ring in the new year in Times Square, showering down on a million or so people. Tony Dokoupil has the story.",
+   "published": "2026-12-29T00:35:43Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Reaction pours in after U.S. launches 'precision strike' on Cuba",
+   "url": "https://www.nbcnews.com/nightly-news/video/reaction-pours-in-after-u-s-launches-precision-strike-on-cuba-275994181838",
+   "summary": "President Trump explained his reasoning for launching an attack on a military facility in a Havana port from his Mar-A-Lago resort in Florida. He warned Cuba that if the country retaliates, it will face an “overwhelming attack.” Many in the Cuban American community in Miami celebrated the Trump…",
+   "published": "2026-12-29T00:34:10Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
+   "summary": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+   "published": "2026-12-29T00:15:50Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Millions face flood alerts from Virginia to Maine",
+   "url": "https://www.nbcnews.com/nightly-news/video/millions-face-flood-alerts-from-virginia-to-maine-275993157572",
+   "summary": "A powerful Nor’easter slammed the Northeast wreaking havoc on holiday travel. In Virginia, snow and ice caused dangerous road conditions as emergency crews in Massachusetts raced to rescue a stranded driver. NBC News’ Steve Patterson reports from the storm zone.",
+   "published": "2026-12-29T00:03:48Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "published": "2026-12-29T00:02:30Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "The Online Gig Economy Is Supercharging Organized Crime",
+   "url": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?mod=rss_worldnews",
+   "summary": "Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.",
+   "published": "2026-12-29T00:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: A look back at the stories that mattered in 2026",
+   "url": "https://abcnews.com/video/139218300/",
+   "summary": "A look back at the defining stories of 2026, from major events at home and abroad to the decisions and turning points that affected Americans' lives.",
+   "published": "2026-12-28T23:38:48Z",
    "source": "ABC News"
   },
   {
-   "title": "Jake Paul unsure about boxing future after back-to-back knockout losses: 'Can I stay in there?'",
-   "url": "https://www.foxnews.com/outkick-sports/jake-paul-unsure-boxing-future-back-to-back-knockout-losses-can-i-stay-there",
-   "summary": "Jake Paul said he's unsure if he'll fight again after back-to-back knockout losses, including to Cedric Doumbe, with a potential KSI bout looming.",
-   "published": "2026-12-28T21:36:07Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Kyle Shanahan apparently learned nothing from losing a Super Bowl to the Kansas City Chiefs",
-   "url": "https://www.foxnews.com/outkick-sports/kyle-shanahan-apparently-learned-nothing-losing-super-bowl-kansas-city-chiefs",
-   "summary": "J.J. Watt said the 49ers can't win a Super Bowl playing the way they did against the Chiefs, and Kyle Shanahan has already put that theory to the test.",
-   "published": "2026-12-28T21:32:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Trump administration’s purported Cuba drone photos fuel skepticism",
-   "url": "https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557",
-   "summary": "Some experts say the drones in the photos wouldn't pose a threat to the U.S.",
-   "published": "2026-12-28T21:32:22Z",
-   "source": "ABC News"
+   "title": "Submit Your Questions About the Strike",
+   "url": "https://www.wsj.com/world/live-q-and-a-cuba-us-strikes-4561d4b2?mod=rss_worldnews",
+   "summary": "Join our reporters for a real-time written Q&A on Tuesday, Dec. 29 from 2:30 to 3:30 p.m. ET. WSJ subscribers can submit their questions below beforehand.",
+   "published": "2026-12-28T23:27:00Z",
+   "source": "Wall Street Journal"
   },
   {
    "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
    "url": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
    "summary": "Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.",
-   "published": "2026-12-28T21:30:18Z",
+   "published": "2026-12-28T23:25:29Z",
    "source": "New York Times"
+  },
+  {
+   "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
+   "summary": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.",
+   "published": "2026-12-28T23:22:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+   "url": "https://www.wsj.com/world/trump-calls-cuba-strike-phase-one-as-officials-question-the-drone-rationale-1ccc78e8?mod=rss_worldnews",
+   "summary": "Plus, Iran rebuffed Washington’s latest effort to end the war, and municipal bonds are offering stock-like returns at a fraction of the risk.",
+   "published": "2026-12-28T23:14:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+   "published": "2026-12-28T23:12:47Z",
+   "source": "NPR"
+  },
+  {
+   "title": "'Reckless warmongering': Congress demands answers on Cuba strikes",
+   "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370",
+   "summary": "Trump announced overnight that the U.S. military launched strikes on Cuba targeting the Caribbean nation's alleged drone and missile program.",
+   "published": "2026-12-28T23:05:22Z",
+   "source": "ABC News"
   },
   {
    "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
    "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
    "summary": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-   "published": "2026-12-28T21:29:53Z",
+   "published": "2026-12-28T22:50:08Z",
    "source": "New York Times"
   },
   {
-   "title": "REBECCA GRANT: F-35 stealth strike stops Cuba's drone threat 90 miles from US",
-   "url": "https://www.foxnews.com/opinion/rebecca-grant-f-35-stealth-strike-stops-cuba-drone-threat-90-miles-us",
-   "summary": "President Donald J. Trump hailed the \"motherlode\" after U.S. Air Force F-35A stealth fighters struck Havana warehouses packed with attack drones.",
-   "published": "2026-12-28T21:28:22Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Family of exiles detained in Cuba worried they have been \"disappeared\"",
-   "url": "https://www.cbsnews.com/news/cuban-exiles-detained-disappeared-us-military-strikes-trump/",
-   "summary": "Amijail Sanchez Gonzalez and five other men have been detained in Cuban custody since February. Cuban authorities have accused them of conducting \"an infiltration for terrorist purposes.\"",
-   "published": "2026-12-28T21:27:42Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Marco Rubio’s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
-   "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
-   "summary": "It is unclear how the U.S. strike will reverberate politically for the secretary of state, who is seen by Republicans as a strong presidential contender.",
-   "published": "2026-12-28T21:23:12Z",
+   "title": "After U.S. Strikes Cuba, Trump Warns ‘We’re Not Finished’",
+   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+   "summary": "The predawn strike on a Cuban facility that the Trump administration says contained offensive weaponry comes as the president pushes for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+   "published": "2026-12-28T22:42:56Z",
    "source": "New York Times"
   },
   {
-   "title": "Cubans fear U.S. strikes will make life harder as power, water and food shortages worsen",
-   "url": "https://www.nbcnews.com/world/cuba/cubans-fear-us-strikes-will-make-life-harder-power-water-food-shortage-rcna616758",
-   "summary": "Following the strikes, one resident said people were “afraid of war,” while she noted people want change in the country, citing “hours and hours without power.”",
-   "published": "2026-12-28T21:18:09Z",
-   "source": "NBC News"
+   "title": "Cuba vows defiance after U.S. military strikes",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+   "published": "2026-12-28T21:59:07Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+   "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+   "published": "2026-12-28T21:56:21Z",
+   "source": "NPR"
   },
   {
    "title": "Cuba Targets Dissent With Arrests, Surveillance and Snitching",
@@ -173,39 +369,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
-   "url": "https://www.foxnews.com/outkick-sports/tennessee-titans-linebacker-stood-raiders-quarterback-spot-scary-scene-week-16-game",
-   "summary": "Anthony Hill Jr bizarrely lined up behind Fernando Mendoza at the goal line, and his head coach said it was a deliberate offsides ploy – not a head injury.",
-   "published": "2026-12-28T21:07:57Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "USC's Las Vegas Bowl hopes against Ole Miss in serious jeopardy as Luke Wafle reportedly considering transfer",
-   "url": "https://www.foxnews.com/outkick-sports/uscs-las-vegas-bowl-hopes-ole-miss-serious-jeopardy-luke-wafle-reportedly-considering-transfer",
-   "summary": "USC Trojans star freshman Luke Wafle did not travel to the Las Vegas Bowl against Ole Miss amid reports he is considering a transfer despite his contract.",
-   "published": "2026-12-28T21:06:20Z",
-   "source": "Fox News"
-  },
-  {
    "title": "In Miami, joy over Trump’s Cuba strikes mixed with fear of the unknown",
    "url": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783",
    "summary": "MIAMI — Cuban exiles and their sons, daughters and grandchildren filled the streets of Little Havana before sunrise Monday, celebrating what they hope will be the dawn of a new era in their ancestral homeland.",
    "published": "2026-12-28T21:04:25Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-   "url": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-   "summary": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
-   "published": "2026-12-28T20:54:24Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
-   "url": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
-   "summary": "President Donald Trump's Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
-   "published": "2026-12-28T20:52:52Z",
-   "source": "Fox News"
   },
   {
    "title": "LIVE: ABC News Live",
@@ -215,24 +383,17 @@
    "source": "ABC News"
   },
   {
-   "title": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-   "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-   "summary": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control.",
-   "published": "2026-12-28T20:48:11Z",
-   "source": "New York Times"
+   "title": "Putin admits Russian cruise missile entered Finnish airspace",
+   "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+   "summary": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+   "published": "2026-12-28T20:03:17Z",
+   "source": "BBC World"
   },
   {
    "title": "The housing market is still struggling, but prices keep rising. Here's why",
    "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
    "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
    "published": "2026-12-28T19:56:55Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-   "summary": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
-   "published": "2026-12-28T19:49:20Z",
    "source": "CNBC"
   },
   {
@@ -250,6 +411,13 @@
    "source": "NPR"
   },
   {
+   "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+   "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+   "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+   "published": "2026-12-28T19:00:14Z",
+   "source": "BBC World"
+  },
+  {
    "title": "WATCH: Celebrations in Little Havana, Florida after U.S. strikes in Cuba",
    "url": "https://abcnews.com/video/139217117/",
    "summary": "ABC News' Omar Villafranca is on the ground in Little Havana in Florida as Cuban-Americans react to the U.S. strikes on the island.",
@@ -264,53 +432,11 @@
    "source": "ABC News"
   },
   {
-   "title": "US stocks fall following US strikes on Cuba, pullback in big tech stocks",
-   "url": "https://abcnews.com/Business/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204696",
-   "summary": "Stocks are down in afternoon trading on Wall Street after the U.S. announced strikes on Cuba’s drone and missile program",
-   "published": "2026-12-28T18:26:16Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
-   "url": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "published": "2026-12-28T18:21:59Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
-   "published": "2026-12-28T18:11:48Z",
-   "source": "CNBC"
-  },
-  {
    "title": "Iran Rejects U.S. Move for Direct Negotiations Over War",
    "url": "https://www.wsj.com/world/middle-east/iran-rejects-u-s-move-for-direct-negotiations-over-war-06d918db?mod=rss_worldnews",
    "summary": "New letter from Vice President JD Vance and Treasury Secretary Scott Bessent sought fresh talks to break monthslong deadlock.",
    "published": "2026-12-28T17:03:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-   "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-   "summary": "American Airlines operates more flights between the U.S. and Cuba than any U.S. airline.",
-   "published": "2026-12-28T16:52:31Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "url": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-   "published": "2026-12-28T16:42:44Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-   "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-   "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
-   "published": "2026-12-28T16:39:21Z",
-   "source": "New York Times"
   },
   {
    "title": "WATCH: Countdown to ‘New Year’s Rockin’ Eve’",
@@ -327,41 +453,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland'",
-   "url": "https://www.nbcnews.com/video/trump-defends-cuba-strike-saying-weapons-program-was-direct-threat-to-our-homeland-275953221841",
-   "summary": "During a press conference, President Trump said the U.S. struck a \"weapons program\" in Cuba that was developing drones and missiles. The president criticized Cuba's \"corrupt\" government and said the program was a \"direct threat to our homeland.\"",
-   "published": "2026-12-28T15:05:30Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-   "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-   "published": "2026-12-28T15:00:24Z",
-   "source": "NPR"
-  },
-  {
-   "title": "What We Know About the U.S. Strike on Cuba",
-   "url": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews",
-   "summary": "The strike marked the first direct military confrontation between the U.S. and Cuba’s military on the island nation.",
-   "published": "2026-12-28T14:54:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-   "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
-   "published": "2026-12-28T14:33:25Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "The race for the AFC’s final playoff spots just got messy",
-   "url": "https://www.nbcnews.com/sports/nfl/race-afcs-final-playoff-spots-just-got-messy-rcna616690",
-   "summary": "The race for the final NFL playoff spots often comes down to which teams are playing the best in the season’s final weeks.",
-   "published": "2026-12-28T14:00:41Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Trump met with pushback after calling Taiwan part of China",
    "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
    "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
@@ -369,102 +460,11 @@
    "source": "NBC News"
   },
   {
-   "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
-   "url": "https://www.wsj.com/world/china/with-trump-criticism-u-s-chip-bill-strikes-nerves-in-china-and-taiwan-5da4bf8f?mod=rss_worldnews",
-   "summary": "Trump’s protest against legislation intended to keep China from getting advanced semiconductors raised the prospect that U.S. relationships with Beijing and Taiwan are in trouble.",
-   "published": "2026-12-28T12:33:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Travel Delays Pile Up as Storms Impact Flights Nationwide",
-   "url": "https://www.today.com/video/travel-delays-pile-up-during-post-christmas-crush-275947589532",
-   "summary": "Millions along the East Coast are getting pummeled by a powerful Nor’easter, throwing a wrench into the start of a busy holiday week as Americans return home. NBC’s Maggie Vespa reports and TODAY’s Dylan Dreyer tracks the forecast.",
-   "published": "2026-12-28T12:30:53Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers",
-   "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel",
-   "summary": "President Trump said the military strike against Cuba eliminated its drone and missile program. And, Megaspeed faces charges over alleged illegal chip transfers.",
-   "published": "2026-12-28T12:24:34Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-   "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-   "published": "2026-12-28T11:48:20Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Remembering the actors, writers and artists we lost in 2026",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
-   "summary": "As 2026 comes to a close, we're taking a moment to remember some of the cultural icons we lost this year — the actors, writers and artists who helped us laugh, made us cry, and expanded our thinking.",
-   "published": "2026-12-28T11:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "published": "2026-12-28T10:58:53Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "The Embarrassing Nicknames of Mexico’s Drug Lords",
-   "url": "https://www.wsj.com/world/americas/mexicos-drug-lords-nicknames-el-chapo-64813307?mod=rss_worldnews",
-   "summary": "Aliases often last a lifetime in the criminal underworld. That’s bad news for “La Barbie” and “El Winnie Pooh.”",
-   "published": "2026-12-28T10:30:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-   "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy",
-   "published": "2026-12-28T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-   "published": "2026-12-28T08:29:23Z",
-   "source": "BBC World"
-  },
-  {
    "title": "U.S. launches military strike on Cuba",
    "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
    "summary": "The United States launched military strikes against Cuba early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the island’s communist leadership.",
    "published": "2026-12-28T07:24:25Z",
    "source": "NBC News"
-  },
-  {
-   "title": "Japan executes man who stabbed 19 people in a care home",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-   "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-   "published": "2026-12-28T07:15:27Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-   "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
-   "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
-   "published": "2026-12-28T06:07:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "WATCH: Astronauts perform emergency spacewalk",
-   "url": "https://abcnews.com/video/139200860/",
-   "summary": "Two astronauts spent more than six hours outside the International Space Station to replace a critical cooling pump.",
-   "published": "2026-12-28T05:14:32Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "published": "2026-12-28T03:37:58Z",
-   "source": "BBC World"
   },
   {
    "title": "Serbia's student-led movement declares victory in presidential election",
@@ -478,13 +478,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
    "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
    "published": "2026-12-28T01:13:42Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-   "published": "2026-12-27T23:05:52Z",
    "source": "BBC World"
   },
   {
@@ -514,7 +507,14 @@
    "summary": "From teeth whitening strips to everyday sneakers and cleaners, these are the products NBC Selected readers clicked on and bought most in 2026.",
    "published": "2026-12-22T18:15:41Z",
    "source": "NBC News"
+  },
+  {
+   "title": "Are Christmas Lights on Cars Cheerful or Hazardous?",
+   "url": "https://www.today.com/video/christmas-lights-on-your-car-could-put-you-on-the-naughty-list-275359301991",
+   "summary": "Is there a such thing as too much holiday cheer? A new trend that involves wrapping cars in festive string lights is stirring up trouble on the roads and could put drivers on the naughty list. Police departments nationwide now warn too many LED on the streets could impair other motorists and get…",
+   "published": "2026-12-16T12:55:35Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-28T22:42:30Z"
+ "updated": "2026-12-29T07:24:16Z"
 }
