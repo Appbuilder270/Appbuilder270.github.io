@@ -12,59 +12,416 @@
  ],
  "headlines": [
   {
+   "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
+   "published": "2026-12-30T17:05:46Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
+   "url": "https://www.foxnews.com/us/five-nypd-officers-responding-911-call-injured-during-apparent-stabbing",
+   "summary": "Five New York Police Department officers were injured after a man stabbed one in the neck during a Washington Heights encounter; the suspect is in custody.",
+   "published": "2026-12-30T16:58:15Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "MICHAEL RUIZ: NYPD slams serial killer fears as 'conspiracy theory' ahead of New Year's Eve ball drop",
+   "url": "https://www.foxnews.com/us/michael-ruiz-nypd-slams-serial-killer-fears-conspiracy-theory-ahead-new-years-eve-ball-drop",
+   "summary": "Councilman Phil Wong pressed the NYPD to explore serial killer fears after Keith Nakanishi became the fourth man found dead in Newtown Creek in three years.",
+   "published": "2026-12-30T16:57:14Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+   "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+   "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+   "published": "2026-12-30T16:56:36Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "WATCH: Baby hippo's special debut",
+   "url": "https://abcnews.com/video/139257940/",
+   "summary": "Visitors to the Metro Richmond Zoo in Virginia got to experience the public debut of a rare, endangered baby pygmy hippopotamus.",
+   "published": "2026-12-30T16:56:09Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+   "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+   "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
+   "published": "2026-12-30T16:55:31Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
+   "url": "https://www.foxnews.com/deals/fox-news-deals-newsletter-december-30",
+   "summary": "From a mini chainsaw to a cozy heated blanket, these reader favorites are still up for grabs — and they’re all on sale.",
+   "published": "2026-12-30T16:45:45Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Fallout grows from U.S. strikes on Cuba",
+   "url": "https://www.cbsnews.com/video/fallout-grows-from-u-s-strikes-on-cuba/",
+   "summary": "President Trump continued to defend the U.S. strikes on Cuba amid international backlash. During a U.N. Security Council emergency meeting, U.S. Ambassador to the U.N. Mike Waltz said Trump was \"damn right to give that order\" to attack. CBS News contributor Elliot Ackerman joins to discuss.",
+   "published": "2026-12-30T16:42:19Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes",
+   "url": "https://www.foxnews.com/media/mike-waltz-clashes-cnn-host-laughable-idea-cuba-wasnt-threat-before-strikes",
+   "summary": "U.N. Ambassador Mike Waltz called the idea that Cuba's drones were purely defensive \"laughable,\" citing a State Department report spanning decades on CNN.",
+   "published": "2026-12-30T16:40:02Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Cyclist calls cops on driver, then dashcam changes everything",
+   "url": "https://www.foxnews.com/tech/cyclist-calls-cops-driver-dash-cam-changes-everything",
+   "summary": "Dashcam footage helped Park City's Pierce Kempton get his $130 traffic ticket dismissed after cyclist Gary Peacock opened his car door three times.",
+   "published": "2026-12-30T16:36:58Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Person missing in water off San Diego after boat tries to avoid Coast Guard",
+   "url": "https://www.cbsnews.com/news/person-missing-water-off-san-diego-near-border-boat-tries-avoid-coast-guard/",
+   "summary": "The Coast Guard said it has stopped searching for a person who went missing in waters off San Diego, after their boat tried to avoid law enforcement while crossing the maritime border.",
+   "published": "2026-12-30T16:36:39Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
+   "summary": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
+   "published": "2026-12-30T16:34:22Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells",
+   "url": "https://www.foxnews.com/deals/bowflex-adjustable-dumbbells-deal",
+   "summary": "BowFlex SelectTech 552 adjustable dumbbells are $71 off for the New Year, dropping to their lowest price of the year with 15 weight settings.",
+   "published": "2026-12-30T16:33:41Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Investors brace for Fed minutes that could give insight on inflation battle",
+   "url": "https://www.cbsnews.com/video/investors-brace-for-fed-minutes-that-could-give-insight-on-inflation-battle/",
+   "summary": "The Federal Reserve on Wednesday is expected to release its minutes from its most recent policy meeting, which could give some insight on how it plans to tackle inflation in 2027. CBS News contributor J.D. Durkin joins to discuss.",
+   "published": "2026-12-30T16:32:05Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
+   "url": "https://www.foxnews.com/us/lawyer-oregon-cop-killed-woman-traveling-holidays-says-key-facts-havent-released",
+   "summary": "Burns Police officer Dustin Beers' lawyer says key facts in the Katie Timmerman shooting remain undisclosed as the Oregon State Police probe continues.",
+   "published": "2026-12-30T16:27:54Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+   "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
+   "published": "2026-12-30T16:27:31Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
+   "published": "2026-12-30T16:26:04Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+   "published": "2026-12-30T16:25:19Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "summary": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+   "published": "2026-12-30T16:20:44Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
+   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
+   "summary": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
+   "published": "2026-12-30T16:20:06Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Russia, Ukraine conduct massive prisoner swap ahead of New Year ceasefire",
+   "url": "https://www.cbsnews.com/video/russia-ukraine-conduct-massive-prisoner-swap-ahead-of-new-year-ceasefire/",
+   "summary": "Russia and Ukraine conducted a major prisoner swap on Wednesday, hours after Moscow launched deadly airstrikes. CBS News' Leigh Kiniry has more.",
+   "published": "2026-12-30T16:19:37Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+   "url": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
+   "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
+   "published": "2026-12-30T16:18:18Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
+   "url": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/",
+   "summary": "The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.",
+   "published": "2026-12-30T16:17:28Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+   "published": "2026-12-30T16:12:12Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "published": "2026-12-30T16:05:16Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+   "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
+   "summary": "Kim Jong Un vowed to expand North Korea's nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington.",
+   "published": "2026-12-30T16:04:25Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+   "url": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
+   "summary": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
+   "published": "2026-12-30T15:35:46Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+   "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+   "summary": "The latest attacks have drawn condemnation from countries around the world.",
+   "published": "2026-12-30T15:35:16Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "published": "2026-12-30T15:32:19Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
+   "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "published": "2026-12-30T15:31:37Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "27 ways to change your life in 2027",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
+   "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
+   "published": "2026-12-30T15:18:47Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
+   "url": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697",
+   "summary": "Gucci and its parent company Kering are facing backlash after leaked videos showed executives making contentious remarks about luxury customers",
+   "published": "2026-12-30T15:05:50Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+   "published": "2026-12-30T14:46:48Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "WATCH: Study documents all the bugs living in our homes",
+   "url": "https://abcnews.com/video/139256779/",
+   "summary": "A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.",
+   "published": "2026-12-30T14:43:35Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
+   "published": "2026-12-30T13:54:41Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
+   "published": "2026-12-30T13:48:53Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+   "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+   "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+   "published": "2026-12-30T13:33:52Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "U.A.E. Says Co-Pilot in FlyDubai Attack Made Video Praising Al Qaeda",
+   "url": "https://www.wsj.com/world/middle-east/u-a-e-says-co-pilot-in-flydubai-attack-made-video-praising-al-qaeda-9cab3df1?mod=rss_worldnews",
+   "summary": "Prosecutors describe the airman as having claimed responsibility for the attack in footage filmed before the attempted hijack.",
+   "published": "2026-12-30T13:31:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+   "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+   "summary": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+   "published": "2026-12-30T13:25:09Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Meta AI Chief Apologizes for Calling Humans ‘Stupid,’ Using Slur",
+   "url": "https://www.today.com/video/meta-ai-chief-apologizes-over-leaked-remarks-from-private-event-276083269550",
+   "summary": "Meta’s AI chief, Alexandr Wang, is apologizing for remarks he made at a private event in which he reportedly used a slur to disparage human intelligence. The New York Times reported that it obtained audio of Wang referring to humans as “stupid” on the recording along with other offensive terms.",
+   "published": "2026-12-30T13:20:38Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+   "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+   "published": "2026-12-30T12:46:19Z",
+   "source": "NPR"
+  },
+  {
+   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+   "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+   "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
+   "published": "2026-12-30T12:31:35Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
+   "url": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558",
+   "summary": "President Donald Trump is standing by the strikes on Cuba even as the attack draws fiery criticism from key allies. Meanwhile, Democrats are promising to vote on a new war powers resolution when they take control of Congress. NBC’s Monica Alba reports for TODAY.",
+   "published": "2026-12-30T12:28:14Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Storm expected to drench California; Yosemite to temporarily close",
+   "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+   "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
+   "published": "2026-12-30T12:20:46Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+   "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+   "published": "2026-12-30T12:19:32Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Millions Across US Brace for Historic Winter Storms",
+   "url": "https://www.today.com/video/millions-across-us-brace-for-historic-winter-storms-276077637918",
+   "summary": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan…",
+   "published": "2026-12-30T12:12:08Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "In 2026, filmmaking turned to the artifice of storytelling",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger",
+   "summary": "As reality and fiction blended with the proliferation of AI, storytellers went meta: Reality TV stars broke the fourth wall. Nathan Fielder went behind the scenes. Digger tricked us all.",
+   "published": "2026-12-30T12:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "The College Football Playoff is back. Who will advance to the final four?",
+   "url": "https://www.nbcnews.com/sports/college-football/college-football-playoff-results-texas-georgia-wake-forest-notre-dame-rcna616838",
+   "summary": "The CFP quarterfinals begin Wednesday, as only eight teams remain in a quest to be crowned college football’s national champion.",
+   "published": "2026-12-30T11:01:41Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+   "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+   "summary": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.",
+   "published": "2026-12-30T10:56:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "published": "2026-12-30T10:47:35Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Five moments that defined the U.S.-Cuba relationship",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+   "published": "2026-12-30T10:45:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
+   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+   "published": "2026-12-30T10:19:31Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
+   "published": "2026-12-30T10:18:27Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "How the social safety net has shrunk under Trump",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+   "published": "2026-12-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+   "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+   "published": "2026-12-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+   "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+   "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+   "published": "2026-12-30T10:00:00Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
+   "url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
+   "summary": "The North Korean leader left the door open to a meeting with President Trump but set the bar high.",
+   "published": "2026-12-30T08:46:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+   "published": "2026-12-30T08:25:19Z",
+   "source": "BBC World"
+  },
+  {
    "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
    "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
    "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
    "published": "2026-12-30T06:44:35Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "published": "2026-12-30T06:44:16Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "published": "2026-12-30T06:23:11Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "WATCH: Baby's hippo's debut at Virginia zoo draws big crowds",
-   "url": "https://abcnews.com/video/139246683/",
-   "summary": "A rare, endangered baby Pygmy hippopotamus made his debut at the Metro Richmond Zoo. Born just before Christmas, the zoo is now calling on the public to help name him.",
-   "published": "2026-12-30T06:20:26Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-   "published": "2026-12-30T06:20:15Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "published": "2026-12-30T06:07:04Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-   "summary": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
-   "published": "2026-12-30T06:06:05Z",
-   "source": "NPR"
-  },
-  {
-   "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
-   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
-   "published": "2026-12-30T06:00:01Z",
    "source": "CNBC"
   },
   {
@@ -75,102 +432,11 @@
    "source": "ABC News"
   },
   {
-   "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-   "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
-   "summary": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups.",
-   "published": "2026-12-30T05:42:09Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-   "published": "2026-12-30T05:31:38Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Officials say storm could force decision on whether to postpone Rose Parade",
-   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
-   "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
-   "published": "2026-12-30T05:24:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-   "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-   "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-   "published": "2026-12-30T05:09:28Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Adoption rights campaigner Philomena Lee dies",
-   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-   "published": "2026-12-30T05:07:00Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "published": "2026-12-30T05:01:05Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-   "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
-   "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
-   "published": "2026-12-30T04:58:03Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
-   "url": "https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants",
-   "summary": "Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.",
-   "published": "2026-12-30T04:40:04Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "published": "2026-12-30T04:37:33Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-   "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
-   "summary": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
-   "published": "2026-12-30T04:26:43Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
-   "url": "https://www.foxnews.com/outkick-sports/kentucky-mearah-oneal-daughter-shaquille-oneal-drops-career-high-hall-fame-father-courtside",
-   "summary": "Me'Arah O'Neal dropped a career-high 27 points as Shaquille O'Neal watched courtside, powering the Kentucky Wildcats to an 81-42 rout of Kent State.",
-   "published": "2026-12-30T04:00:47Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "published": "2026-12-30T03:43:45Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
-   "url": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
-   "summary": "Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda.",
-   "published": "2026-12-30T03:07:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
-   "url": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still",
-   "summary": "Chevy Chase says he's on the mend after a heart issue caused weight loss, as wife Jayni Chase revealed he's enjoying a new medical marijuana prescription.",
-   "published": "2026-12-30T03:02:20Z",
-   "source": "Fox News"
+   "title": "WATCH: Video shows terrifying close call between train and car in Rochester, New York",
+   "url": "https://abcnews.com/video/139246684/",
+   "summary": "A driver made a wrong turn and became stuck on the railroad, police say, just as a train was barreling down the tracks. The driver and two passengers were able to escape seconds before the collision.",
+   "published": "2026-12-30T05:08:51Z",
+   "source": "ABC News"
   },
   {
    "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
@@ -178,48 +444,6 @@
    "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
    "published": "2026-12-30T03:00:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "published": "2026-12-30T02:58:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
-   "url": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters",
-   "summary": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
-   "published": "2026-12-30T02:42:19Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
-   "url": "https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce",
-   "summary": "Former Atlanta Falcons linebacker Jonathan Massaquoi died Tuesday at 38, the team announced. A cause of death has not been made public as tributes pour in.",
-   "published": "2026-12-30T02:40:06Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "published": "2026-12-30T02:28:36Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Baby pygmy hippo born at Virginia zoo just before Christmas makes public debut",
-   "url": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455",
-   "summary": "The hippo, which is still unnamed, was born at the Metro Richmond Zoo, in Moseley, Virginia, on Dec. 21.",
-   "published": "2026-12-30T02:23:39Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump says weapons in Cuba could have come from Iran",
-   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
-   "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other nations.",
-   "published": "2026-12-30T02:11:45Z",
-   "source": "NBC News"
   },
   {
    "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
@@ -236,137 +460,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Cuba backlash puts distance between US and European allies",
-   "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-   "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-   "published": "2026-12-30T01:33:11Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-   "summary": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
-   "published": "2026-12-30T01:13:03Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "The end of the world? Why some experts are worried - and others aren't",
-   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
-   "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
-   "published": "2026-12-30T01:03:49Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Paid early access to Trump posts likely unconstitutional, judge says",
-   "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-   "summary": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
-   "published": "2026-12-30T01:01:42Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "New details emerge after woman killed by Oregon police officer",
-   "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-   "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-   "published": "2026-12-30T00:46:20Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "It's the Golden Age of streaming for animal lovers",
-   "url": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
-   "summary": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
-   "published": "2026-12-30T00:41:33Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
-   "url": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/",
-   "summary": "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
-   "published": "2026-12-30T00:36:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
-   "url": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/",
-   "summary": "2026 is roaring to a close with hard-hitting weather on both coasts. Monday's nor'easter killed at least several people, mostly from falling trees. In the West, a cascade of storms is coming, threatening to unleash floods and snow. Rob Marciano covers it all.",
-   "published": "2026-12-30T00:29:00Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "U.S. flu cases on the rise amid holiday gatherings",
-   "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
-   "summary": "Heading into New Year's weekend, health officials are warning that the flu is spreading. Dr. Jon LaPook has more.",
-   "published": "2026-12-30T00:23:21Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-   "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
-   "summary": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
-   "published": "2026-12-30T00:21:26Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Frontier Airlines plane swept in New York after bomb threat and no explosives found",
-   "url": "https://abcnews.com/Business/wireStory/frontier-airlines-plane-swept-new-york-after-bomb-139246777",
-   "summary": "Firefighters and police have searched a Frontier Airlines plane after the pilot told the tower somebody from Detroit had called in a possible bomb threat",
-   "published": "2026-12-29T23:11:36Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Democrats Rework Their Congressional Agenda After Attack on Cuba",
-   "url": "https://www.wsj.com/tech/ai/democrats-rework-their-congressional-agenda-after-attack-on-cuba-fb0e69ef?mod=rss_worldnews",
-   "summary": "Plus, Google says its Gemini AI model was hacked last week, and Ukraine is turning to robots to keep its soldiers alive.",
-   "published": "2026-12-29T22:49:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-   "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-   "summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
-   "published": "2026-12-29T22:24:29Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "UN Condemns U.S. Strikes while Miami cheers",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
-   "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
-   "published": "2026-12-29T22:11:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
-   "summary": "According to a new congressional report, an organ procurement organization in New Jersey and a hospital in New York have engaged in unethical actions.",
-   "published": "2026-12-29T22:08:49Z",
-   "source": "NPR"
-  },
-  {
    "title": "Energy & Utilities Roundup: Market Talk",
    "url": "https://www.wsj.com/business/energy-oil/energy-utilities-roundup-market-talk-036fe6b6?mod=rss_worldnews",
    "summary": "Find insight on oil futures and European energy stocks in the latest Market Talks covering the Energy & Utilities sector.",
    "published": "2026-12-29T22:01:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Texas Landowners push back against the Trump administration's border wall plans",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
-   "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
-   "published": "2026-12-29T21:46:38Z",
-   "source": "NPR"
-  },
-  {
-   "title": "The last working day for Link, the hospital dog",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
-   "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri",
-   "published": "2026-12-29T21:46:35Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Life goes on in Havana the day after",
-   "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-   "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
-   "published": "2026-12-29T21:41:24Z",
-   "source": "NPR"
   },
   {
    "title": "Cubans tell of anxiety and fears over what could follow US strikes",
@@ -376,95 +474,11 @@
    "source": "BBC World"
   },
   {
-   "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-   "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-   "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
-   "published": "2026-12-29T21:30:47Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
-   "published": "2026-12-29T21:08:46Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "WATCH: Baby Fever: Animal Edition",
-   "url": "https://abcnews.com/video/139241143/",
-   "summary": "Move over, celebrities! There's a new crew stealing the spotlight, and they're covered in fur, fluff and a little bit of blubber.",
-   "published": "2026-12-29T21:07:43Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Elizabeth Holmes' new defense team attempts last-ditch legal effort",
-   "url": "https://www.nbcnews.com/now/video/elizabeth-holmes-new-defense-team-attempts-last-ditch-legal-effort-276052549589",
-   "summary": "Attorneys for Theranos founder Elizabeth Holmes asked to vacate her conviction after accessing what they described as critical data that is central to her defense. The judge has set another hearing for February 9. NBC News' Morgan Chesky reports on today's courtroom proceedings.",
-   "published": "2026-12-29T21:02:24Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
    "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
    "summary": "Oil futures fell as continued oil flows out of the Persian Gulf tempered concerns about Iran’s stepped up attacks on shipping and rejection of direct talks with the U.S. to end the Middle East conflict.",
    "published": "2026-12-29T20:47:00Z",
    "source": "Wall Street Journal"
-  },
-  {
-   "title": "Spacewalk to replace faulty pump on ISS successful",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
-   "summary": "Astronauts Joshua Kutryk and Anil Menon have completed a spacewalk — their third in the last week — to repair a cooling system that failed last week on the International Space Station.",
-   "published": "2026-12-29T20:40:14Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
-   "summary": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
-   "published": "2026-12-29T20:28:26Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-   "url": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-   "summary": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
-   "published": "2026-12-29T20:23:58Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "WATCH: 'The Year' celebrates the heroes of 2026",
-   "url": "https://abcnews.com/video/139232873/",
-   "summary": "\"GMA\" co-anchor Robin Roberts previews the annual primetime special, highlighting extraordinary acts of courage that captured the nation's attention.",
-   "published": "2026-12-29T20:04:10Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-   "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-   "summary": "Open cast mines are spreading in western Turkey, putting prehistoric cave paintings — and villagers' health — at risk",
-   "published": "2026-12-29T20:01:21Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Years of U.S. Sanctions Didn’t Stop This Man From Helping Iran",
-   "url": "https://www.wsj.com/world/middle-east/iran-us-sanctions-oil-singapore-dc6047e3?mod=rss_worldnews",
-   "summary": "Mansoor Gandhi’s business is servicing ships idled off the Singapore coast. For years, that has included tankers carrying Iranian oil.",
-   "published": "2026-12-29T17:31:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-   "url": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
-   "summary": "Presidential hopefuls usually focus on domestic issues like the cost of living, crime or healthcare.",
-   "published": "2026-12-29T17:26:06Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
-   "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
-   "summary": "Elon Musk, Dario Amodei of Anthropic, Sundar Pichai of Alphabet, Sam Altman of OpenAI and Mark Zuckerberg of Meta will appear before House lawmakers Feb. 9.",
-   "published": "2026-12-29T16:50:33Z",
-   "source": "NBC News"
   },
   {
    "title": "WATCH: Which stars will dominate the Grammys in 2027?",
@@ -474,17 +488,10 @@
    "source": "ABC News"
   },
   {
-   "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-   "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
-   "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
-   "published": "2026-12-29T15:37:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Papal Pup! Pope Leo Welcomes a Chow Chow Named Max",
-   "url": "https://www.today.com/video/holy-chow-pope-leo-welcomes-new-puppy-named-max-276027461782",
-   "summary": "Pope Leo XIV has a fluffy new addition to his household: a 6-month old Chow Chow named Max, gifted anonymously to the pontiff.",
-   "published": "2026-12-29T14:15:58Z",
+   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
+   "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
+   "summary": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
+   "published": "2026-12-29T12:43:36Z",
    "source": "NBC News"
   },
   {
@@ -495,26 +502,19 @@
    "source": "NBC News"
   },
   {
-   "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-   "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
-   "summary": "NBC News sports editor Greg Rosenstein and reporters Rohan Nadkarni and Andrew Greif choose their biggest sports moments of the year and offer a glimpse at what to expect in 2027.",
-   "published": "2026-12-29T11:01:00Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "The Best Longevity Advice of 2026",
-   "url": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
-   "summary": "These nine tips are backed by research and surprisingly simple.",
-   "published": "2026-12-29T10:00:24Z",
-   "source": "New York Times"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
    "published": "2026-12-28T20:49:25Z",
    "source": "ABC News"
+  },
+  {
+   "title": "Air Force veteran wages new battle for healthcare coverage",
+   "url": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661",
+   "summary": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” on the Pentagon’s healthcare program for military service members, veterans, and their families, Tricare. John Milan of Louisiana served for more than two decades but then found himself stuck with tens of thousands of dollars of…",
+   "published": "2026-12-23T00:36:29Z",
+   "source": "NBC News"
   }
  ],
- "updated": "2026-12-30T06:49:29Z"
+ "updated": "2026-12-30T17:08:50Z"
 }
