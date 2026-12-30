@@ -12,32 +12,340 @@
  ],
  "headlines": [
   {
-   "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-   "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "summary": "The Nasdaq Composite gave up its early Santa rally gains on Tuesday, while the Dow Jones Industrial Average and S&P 500 remain in the green for the period.",
-   "published": "2026-12-30T17:05:46Z",
+   "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+   "url": "https://www.foxnews.com/us/hazardous-materials-fire-texas-forces-evacuation-orders-black-smoke-fills-sky",
+   "summary": "The Brazos County Sheriff's Office ordered residents within a half-mile to flee a fire with hazardous materials after an explosion at the GilfMex facility.",
+   "published": "2026-12-30T23:37:45Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+   "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "summary": "The S&P 500 and Nasdaq Composite both dropped 0.8% during the regular session, while the Dow slid nearly 1%.",
+   "published": "2026-12-30T23:34:30Z",
    "source": "CNBC"
   },
   {
-   "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
-   "url": "https://www.foxnews.com/us/five-nypd-officers-responding-911-call-injured-during-apparent-stabbing",
-   "summary": "Five New York Police Department officers were injured after a man stabbed one in the neck during a Washington Heights encounter; the suspect is in custody.",
-   "published": "2026-12-30T16:58:15Z",
+   "title": "New details emerge after woman killed by Oregon police officer",
+   "url": "https://www.cbsnews.com/news/katie-timmerman-shot-killed-oregon-police-officer-unarmed-investigators-say/",
+   "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
+   "published": "2026-12-30T23:33:42Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
+   "url": "https://www.foxnews.com/outkick-sports/shedeur-sanders-scolds-reporters-asking-browns-teammate-tough-questions-struggles-easy-one",
+   "summary": "A reporter had a pretty good source on how Shedeur Sanders felt about losing to the Ravens, and that source went on the record just two questions earlier.",
+   "published": "2026-12-30T23:29:21Z",
    "source": "Fox News"
   },
   {
-   "title": "MICHAEL RUIZ: NYPD slams serial killer fears as 'conspiracy theory' ahead of New Year's Eve ball drop",
-   "url": "https://www.foxnews.com/us/michael-ruiz-nypd-slams-serial-killer-fears-conspiracy-theory-ahead-new-years-eve-ball-drop",
-   "summary": "Councilman Phil Wong pressed the NYPD to explore serial killer fears after Keith Nakanishi became the fourth man found dead in Newtown Creek in three years.",
-   "published": "2026-12-30T16:57:14Z",
+   "title": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
+   "url": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/",
+   "summary": "The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.",
+   "published": "2026-12-30T23:26:47Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
+   "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
+   "summary": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
+   "published": "2026-12-30T23:25:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "California braces for torrential rain, life-threatening flooding and mountain snow",
+   "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+   "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
+   "published": "2026-12-30T23:24:50Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
+   "url": "https://www.foxnews.com/media/detroit-reparations-official-cites-wealth-gap-slavery-cause-cash-checks-black-americans",
+   "summary": "Former Detroit Reparations Task Force co-chair Cidney Calloway says cash payments are needed to address slavery and America's racial wealth gap.",
+   "published": "2026-12-30T23:23:06Z",
    "source": "Fox News"
   },
   {
-   "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-   "url": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-   "summary": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-   "published": "2026-12-30T16:56:36Z",
+   "title": "Bucky Irving implores followers to 'quit all the rumors,' gives new commitment to Buccaneers",
+   "url": "https://www.foxnews.com/outkick-sports/bucky-irving-implores-followers-quit-rumors-gives-new-commitment-buccaneers",
+   "summary": "Bucky Irving says \"Tampa is home\" in a stunning reversal after cryptic retirement posts, while Todd Bowles says the Buccaneers are supporting him fully.",
+   "published": "2026-12-30T23:18:52Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+   "url": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+   "summary": "Chinese air taxi company Ehang on Wednesday received an air operator certificate from Sri Lanka, the first outside of China.",
+   "published": "2026-12-30T23:13:14Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+   "summary": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
+   "published": "2026-12-30T23:00:58Z",
    "source": "New York Times"
+  },
+  {
+   "title": "From ‘unequivocally’ untouchable to suspended without pay: Lightning pull the plug on Nikita Kucherov",
+   "url": "https://www.foxnews.com/outkick-sports/unequivocally-untouchable-suspended-without-pay-lightning-pull-plug-nikita-kucherov",
+   "summary": "Tampa Bay Lightning suspend Nikita Kucherov without pay as GM Julien BriseBois seeks a trade, ending the star's decade-long run with the club.",
+   "published": "2026-12-30T23:00:29Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+   "url": "https://www.wsj.com/world/americas/u-s-attack-threatens-the-fragile-lifeline-from-america-to-cuba-649bc797?mod=rss_worldnews",
+   "summary": "As flights pause and Havana vows to cut ties, fears grow over the cash, medicine and travel flowing from Miami.",
+   "published": "2026-12-30T23:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "NFL hands out punishment to Packers' Zaire Franklin for late leg twist that injured Bears star RB: report",
+   "url": "https://www.foxnews.com/outkick-sports/nfl-hands-punishment-packers-zaire-franklin-late-leg-twist-injured-bears-star-rb-report",
+   "summary": "The NFL has reportedly fined Green Bay Packers linebacker Zaire Franklin $17,911 for his late leg twist of Chicago Bears running back Kyle Monangai.",
+   "published": "2026-12-30T22:50:09Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+   "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+   "published": "2026-12-30T22:44:09Z",
+   "source": "NPR"
+  },
+  {
+   "title": "New York City tightens security in Times Square ahead of New Year's Eve celebrations",
+   "url": "https://www.cbsnews.com/video/nyc-tightens-security-in-times-square-ahead-of-new-years-eve-celebrations/",
+   "summary": "Roughly 1 million people are expected to gather in the Times Square area on Thursday for New Year's Eve. CBS News' Anna Schecter breaks down the security preparations that are underway.",
+   "published": "2026-12-30T22:40:36Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
+   "url": "https://www.foxnews.com/outkick-sports/lebron-james-celebrate-42nd-birthday-vs-suns-amid-record-24th-nba-season-76ers-look-end-title-drought",
+   "summary": "LeBron James broke his own record as the oldest NBA player with a triple-double, powering the Philadelphia Sixers past the Sacramento Kings at 41.",
+   "published": "2026-12-30T22:39:19Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Plane problems wreak havoc across country amid holiday travel rush",
+   "url": "https://www.cbsnews.com/video/plane-problems-wreak-havoc-across-country-amid-holiday-travel-rush/",
+   "summary": "Multiple U.S. airports faced plane incidents amid the holiday travel rush. At New York's LaGuardia Airport, a Frontier flight was evacuated due to a bomb threat. And a plane at Chicago's O'Hare Airport had to return to its gate due to a fire. CBS News' Lana Zak reports.",
+   "published": "2026-12-30T22:38:58Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Where the Russia-Ukraine war stands as Trump holds call with Putin amid prisoner exchange",
+   "url": "https://www.cbsnews.com/video/where-the-russia-ukraine-war-stands-as-trump-holds-call-with-putin-amid-prisoner-exchange/",
+   "summary": "President Trump spoke with Russian President Vladimir Putin Wednesday ahead of a planned prisoner exchange between Russia and Ukraine. CBS News' Chapman Bell reports and retired U.S. Navy Vice Admiral Robert Murrett joins with analysis.",
+   "published": "2026-12-30T22:38:08Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "published": "2026-12-30T22:31:45Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Questions remain about Cuba's weapons capability",
+   "url": "https://www.cbsnews.com/video/questions-remain-about-cubas-weapons-capability/",
+   "summary": "As the Trump administration continues to defend its strikes against Cuba, questions persist about whether Cuba's weapons actually posed an imminent threat to the U.S. Sarah Kreps, John L. Wetherill professor of the Department of Government at Cornell University, joins CBS News to discuss.",
+   "published": "2026-12-30T22:31:00Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
+   "url": "https://www.foxnews.com/media/carville-demands-dems-impeach-trump-pronto-he-destroy-country-despite-previous-skepticism",
+   "summary": "James Carville said Democrats must impeach Donald Trump \"pronto\" and rally Republicans in the Senate, warning the country cannot last two more years under him.",
+   "published": "2026-12-30T22:24:24Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
+   "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
+   "summary": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.",
+   "published": "2026-12-30T21:52:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "WATCH: Boy reunites with firefighters who saved him from Brooklyn building collapse",
+   "url": "https://abcnews.com/video/139267646/",
+   "summary": "Pablo Alvarez, 9, reunited with FDNY firefighters who rescued him and his family from a Brooklyn building collapse on Nov. 11. Alvarez said he dreams of becoming a firefighter.",
+   "published": "2026-12-30T21:23:18Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+   "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+   "published": "2026-12-30T21:03:27Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "summary": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+   "published": "2026-12-30T20:58:41Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "12 Trend Predictions for Life in 2027",
+   "url": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+   "summary": "What we’ll eat, wear and worry about next year.",
+   "published": "2026-12-30T20:54:21Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Family reunites with heroes who pulled them from rubble of Brooklyn building collapse",
+   "url": "https://abcnews.com/US/brooklyn-building-collapse-alvarez-family-including-children-reunite/story?id=139260082",
+   "summary": "First responders reunited with a Brooklyn family they rescued from the rubble of a deadly building collapse in November that killed eight people.",
+   "published": "2026-12-30T20:46:13Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+   "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+   "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+   "published": "2026-12-30T20:10:28Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "California will ring in the New Year with heavy rain and snow",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+   "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+   "published": "2026-12-30T19:57:31Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Prediction market traders are split on rate outlook for 2027",
+   "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+   "summary": "Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.",
+   "published": "2026-12-30T19:47:49Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "White House sends war powers notification on Cuba to Congress",
+   "url": "https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663",
+   "summary": "The White House sent formal written notification to congressional leaders about Monday's strikes in Cuba, sent in keeping with the War Powers Resolution of 1973.",
+   "published": "2026-12-30T19:18:28Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+   "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+   "published": "2026-12-30T19:17:46Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "WATCH: Rob Gronkowski shares 'Dick Clark's New Year's Rockin' Eve' preview",
+   "url": "https://abcnews.com/video/139258309/",
+   "summary": "The former NFL star, known as \"Gronk,\" is co-hosting the New Year's show with dancer and singer Julianne Hough from Las Vegas.",
+   "published": "2026-12-30T19:11:03Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
+   "published": "2026-12-30T18:49:24Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "High in the Himalayas, Engineers Tackle a Plumbing Puzzle to Avert Deadly Floods",
+   "url": "https://www.wsj.com/world/asia/high-in-the-himalayas-engineers-tackle-a-plumbing-puzzle-to-avert-deadly-floods-70739308?mod=rss_worldnews",
+   "summary": "After a deluge that killed thousands, Nepal has embarked on a risky project to lower four glacial lakes.",
+   "published": "2026-12-30T18:49:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Meta's AI chief apologizes for using slur to describe humans",
+   "url": "https://www.nbcnews.com/now/video/meta-s-ai-chief-apologizes-for-using-slur-to-describe-humans-276097605788",
+   "summary": "Meta's AI chief Alexandr Wang has apologized after a New York Times report revealed that he used a slur to describe humans when speaking about the future of artificial intelligence and the human race at a private event last summer.",
+   "published": "2026-12-30T18:39:47Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "summary": "In disclosing a hack related to its Gemini models, Alphabet chose to go the SEC route.",
+   "published": "2026-12-30T18:24:15Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+   "url": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+   "summary": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+   "published": "2026-12-30T18:18:42Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Six Decades After Cuban Missile Crisis, Rising Tension Returns to Guantanamo Bay",
+   "url": "https://www.wsj.com/arts-culture/books/six-decades-after-cuban-missile-crisis-rising-tension-returns-to-guantanamo-bay-9e1f5a3a?mod=rss_worldnews",
+   "summary": "“Mayberry with palm trees” has a bowling alley, suburban-style homes and high school alums shaped by a nuclear standoff.",
+   "published": "2026-12-30T18:14:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+   "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+   "published": "2026-12-30T18:09:22Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+   "published": "2026-12-30T18:02:06Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+   "url": "https://www.cnbc.com/2026/12/30/the-market-is-shifting-away-from-growth-stocks-heres-what-to-watch-in-2027.html",
+   "summary": "Todd Gordon examines the shift from growth to value stocks and the key factors that could determine whether the trend continues in 2027.",
+   "published": "2026-12-30T18:00:01Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Restaurant bankruptcies hit record high in 2026",
+   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+   "published": "2026-12-30T17:39:28Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Millions Across U.S. Brace for Historic Winter Storms",
+   "url": "https://www.today.com/video/millions-across-u-s-brace-for-historic-winter-storms-276096069547",
+   "summary": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan…",
+   "published": "2026-12-30T17:34:50Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+   "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+   "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
+   "published": "2026-12-30T17:31:40Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+   "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+   "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+   "published": "2026-12-30T17:27:28Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "summary": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+   "published": "2026-12-30T17:16:54Z",
+   "source": "NPR"
   },
   {
    "title": "WATCH: Baby hippo's special debut",
@@ -47,74 +355,18 @@
    "source": "ABC News"
   },
   {
-   "title": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
-   "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
-   "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
-   "published": "2026-12-30T16:55:31Z",
-   "source": "CBS News"
+   "title": "Judge weighs motions about jurors and spectators ahead of Lindsay Clancy's retrial",
+   "url": "https://www.nbcnews.com/video/judge-weighs-motions-about-jurors-and-spectators-ahead-of-lindsay-clancy-s-retrial-276092997650",
+   "summary": "A judge heard motions from prosecutors and defense attorneys for Lindsay Clancy ahead of her retrial. NBC News' Steven Romo and legal analyst Misty Marris have details on the judge's decisions about jurors and spectators and what comes next in the judicial process.",
+   "published": "2026-12-30T16:36:23Z",
+   "source": "NBC News"
   },
   {
-   "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
-   "url": "https://www.foxnews.com/deals/fox-news-deals-newsletter-december-30",
-   "summary": "From a mini chainsaw to a cozy heated blanket, these reader favorites are still up for grabs — and they’re all on sale.",
-   "published": "2026-12-30T16:45:45Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Fallout grows from U.S. strikes on Cuba",
-   "url": "https://www.cbsnews.com/video/fallout-grows-from-u-s-strikes-on-cuba/",
-   "summary": "President Trump continued to defend the U.S. strikes on Cuba amid international backlash. During a U.N. Security Council emergency meeting, U.S. Ambassador to the U.N. Mike Waltz said Trump was \"damn right to give that order\" to attack. CBS News contributor Elliot Ackerman joins to discuss.",
-   "published": "2026-12-30T16:42:19Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes",
-   "url": "https://www.foxnews.com/media/mike-waltz-clashes-cnn-host-laughable-idea-cuba-wasnt-threat-before-strikes",
-   "summary": "U.N. Ambassador Mike Waltz called the idea that Cuba's drones were purely defensive \"laughable,\" citing a State Department report spanning decades on CNN.",
-   "published": "2026-12-30T16:40:02Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Cyclist calls cops on driver, then dashcam changes everything",
-   "url": "https://www.foxnews.com/tech/cyclist-calls-cops-driver-dash-cam-changes-everything",
-   "summary": "Dashcam footage helped Park City's Pierce Kempton get his $130 traffic ticket dismissed after cyclist Gary Peacock opened his car door three times.",
-   "published": "2026-12-30T16:36:58Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Person missing in water off San Diego after boat tries to avoid Coast Guard",
-   "url": "https://www.cbsnews.com/news/person-missing-water-off-san-diego-near-border-boat-tries-avoid-coast-guard/",
-   "summary": "The Coast Guard said it has stopped searching for a person who went missing in waters off San Diego, after their boat tried to avoid law enforcement while crossing the maritime border.",
-   "published": "2026-12-30T16:36:39Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Ukraine, Russia swap hundreds more prisoners after deadly strikes",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/",
-   "summary": "Ukraine and Russia swap hundreds more prisoners ahead of a holiday truce after airstrikes knock out power and water supplies in Kyiv.",
-   "published": "2026-12-30T16:34:22Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells",
-   "url": "https://www.foxnews.com/deals/bowflex-adjustable-dumbbells-deal",
-   "summary": "BowFlex SelectTech 552 adjustable dumbbells are $71 off for the New Year, dropping to their lowest price of the year with 15 weight settings.",
-   "published": "2026-12-30T16:33:41Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Investors brace for Fed minutes that could give insight on inflation battle",
-   "url": "https://www.cbsnews.com/video/investors-brace-for-fed-minutes-that-could-give-insight-on-inflation-battle/",
-   "summary": "The Federal Reserve on Wednesday is expected to release its minutes from its most recent policy meeting, which could give some insight on how it plans to tackle inflation in 2027. CBS News contributor J.D. Durkin joins to discuss.",
-   "published": "2026-12-30T16:32:05Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
-   "url": "https://www.foxnews.com/us/lawyer-oregon-cop-killed-woman-traveling-holidays-says-key-facts-havent-released",
-   "summary": "Burns Police officer Dustin Beers' lawyer says key facts in the Katie Timmerman shooting remain undisclosed as the Oregon State Police probe continues.",
-   "published": "2026-12-30T16:27:54Z",
-   "source": "Fox News"
+   "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+   "summary": "Havana's crude imports this year have cratered with the exception of some Russian supplies entering the island nation in March, according to the Kpler data.",
+   "published": "2026-12-30T16:35:48Z",
+   "source": "CNBC"
   },
   {
    "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -124,55 +376,6 @@
    "source": "BBC World"
   },
   {
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-   "published": "2026-12-30T16:26:04Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
-   "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-   "published": "2026-12-30T16:25:19Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-   "summary": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-   "published": "2026-12-30T16:20:44Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Snap to pay up to $500 million, revamp Snapchat in major settlement",
-   "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/",
-   "summary": "Settlement with 38 states requires Snapchat's parent company to blur nudity for teen users, implement daily time limits and make other changes.",
-   "published": "2026-12-30T16:20:06Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Russia, Ukraine conduct massive prisoner swap ahead of New Year ceasefire",
-   "url": "https://www.cbsnews.com/video/russia-ukraine-conduct-massive-prisoner-swap-ahead-of-new-year-ceasefire/",
-   "summary": "Russia and Ukraine conducted a major prisoner swap on Wednesday, hours after Moscow launched deadly airstrikes. CBS News' Leigh Kiniry has more.",
-   "published": "2026-12-30T16:19:37Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
-   "url": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html",
-   "summary": "Kering CEO Luca de Meo apologized on Wednesday in an online video for calling Gucci's wealthiest clients \"crazies\" one could \"milk like cows.\"",
-   "published": "2026-12-30T16:18:18Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Lindsay Clancy jury will not be sequestered during retrial, judge rules",
-   "url": "https://www.cbsnews.com/news/lindsay-clancy-trial-hearing-livestreaming/",
-   "summary": "The jury will not be sequestered when Lindsay Clancy stands trial for a second time in Massachusetts, a judge ruled on Wednesday.",
-   "published": "2026-12-30T16:17:28Z",
-   "source": "CBS News"
-  },
-  {
    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
    "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
@@ -180,25 +383,11 @@
    "source": "BBC World"
   },
   {
-   "title": "Restaurant bankruptcies hit record high in 2026",
-   "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-   "summary": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
-   "published": "2026-12-30T16:05:16Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
-   "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-   "summary": "Kim Jong Un vowed to expand North Korea's nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington.",
-   "published": "2026-12-30T16:04:25Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-   "url": "https://www.cnbc.com/2026/12/30/tom-lee-fed-outlook-sp-500-2027.html",
-   "summary": "Fundstrat’s Tom Lee sees fading tariff and oil pressures giving the Fed room to soften its stance. He targets 8,900 for the S&P 500 by year-end 2027.",
-   "published": "2026-12-30T15:35:46Z",
-   "source": "CNBC"
+   "title": "Your ‘mystery virus’ probably isn’t a mystery after all",
+   "url": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971",
+   "summary": "Adenoviruses can cause a wide range of symptoms, from colds and gastrointestinal problems to pink eye. Nearly 50 different types infect humans.",
+   "published": "2026-12-30T16:03:55Z",
+   "source": "NBC News"
   },
   {
    "title": "Bishop says more than 30 Christians beheaded in Mozambique",
@@ -208,39 +397,11 @@
    "source": "BBC World"
   },
   {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "published": "2026-12-30T15:32:19Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
-   "url": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-   "summary": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
-   "published": "2026-12-30T15:31:37Z",
-   "source": "New York Times"
-  },
-  {
    "title": "27 ways to change your life in 2027",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027",
    "summary": "A roundup of ideas on how to stretch and grow this year. Maybe you want to improve your agility, be more optimistic or be a better neighbor. We've got clear and practical advice on how to get there.",
    "published": "2026-12-30T15:18:47Z",
    "source": "NPR"
-  },
-  {
-   "title": "Gucci faces backlash after execs say customers were 'ripped off,' milked 'like cows'",
-   "url": "https://abcnews.com/Business/wireStory/gucci-faces-backlash-after-executives-customers-ripped-off-139256697",
-   "summary": "Gucci and its parent company Kering are facing backlash after leaked videos showed executives making contentious remarks about luxury customers",
-   "published": "2026-12-30T15:05:50Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-   "url": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-   "summary": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-   "published": "2026-12-30T14:46:48Z",
-   "source": "New York Times"
   },
   {
    "title": "WATCH: Study documents all the bugs living in our homes",
@@ -253,21 +414,7 @@
    "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
    "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
    "summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-   "published": "2026-12-30T13:54:41Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-   "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-   "summary": "JD Vance's 2028 presidential election polling lead has narrowed amid the Iran war, GOP midterm losses and divisions within Donald Trump's MAGA movement.",
-   "published": "2026-12-30T13:48:53Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-   "url": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-   "summary": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-   "published": "2026-12-30T13:33:52Z",
+   "published": "2026-12-30T13:54:42Z",
    "source": "New York Times"
   },
   {
@@ -285,13 +432,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Meta AI Chief Apologizes for Calling Humans ‘Stupid,’ Using Slur",
-   "url": "https://www.today.com/video/meta-ai-chief-apologizes-over-leaked-remarks-from-private-event-276083269550",
-   "summary": "Meta’s AI chief, Alexandr Wang, is apologizing for remarks he made at a private event in which he reportedly used a slur to disparage human intelligence. The New York Times reported that it obtained audio of Wang referring to humans as “stupid” on the recording along with other offensive terms.",
-   "published": "2026-12-30T13:20:38Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
    "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
    "summary": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
@@ -299,39 +439,11 @@
    "source": "NPR"
   },
   {
-   "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-   "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-   "summary": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-   "published": "2026-12-30T12:31:35Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "Trump Remains Defiant as Key Allies Condemn US Strike on Cuba",
-   "url": "https://www.today.com/video/democrats-vow-to-vote-on-new-war-powers-resolution-next-week-276079685558",
-   "summary": "President Donald Trump is standing by the strikes on Cuba even as the attack draws fiery criticism from key allies. Meanwhile, Democrats are promising to vote on a new war powers resolution when they take control of Congress. NBC’s Monica Alba reports for TODAY.",
-   "published": "2026-12-30T12:28:14Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Storm expected to drench California; Yosemite to temporarily close",
-   "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
-   "summary": "Yosemite park said it would close Wednesday morning and reopen on Friday.",
-   "published": "2026-12-30T12:20:46Z",
-   "source": "ABC News"
-  },
-  {
    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
    "published": "2026-12-30T12:19:32Z",
    "source": "NPR"
-  },
-  {
-   "title": "Millions Across US Brace for Historic Winter Storms",
-   "url": "https://www.today.com/video/millions-across-us-brace-for-historic-winter-storms-276077637918",
-   "summary": "Severe weather is impacting millions across the country with the West Coast bracing for a major washout as punishing rain, heavy snow and dangerous flooding threaten communities. While areas in the East Coast are facing a winter storm of their own. NBC’s Steve Patterson reports and TODAY’s Dylan…",
-   "published": "2026-12-30T12:12:08Z",
-   "source": "NBC News"
   },
   {
    "title": "In 2026, filmmaking turned to the artifice of storytelling",
@@ -348,62 +460,6 @@
    "source": "NBC News"
   },
   {
-   "title": "Turkey Ships Out Russian Missile System That Blocked It From Buying F-35s",
-   "url": "https://www.wsj.com/world/turkey-ships-out-russian-missile-system-that-blocked-it-from-buying-f-35s-0748675d?mod=rss_worldnews",
-   "summary": "The decision follows years of tension between Washington and Ankara over Turkey’s possession of the S-400.",
-   "published": "2026-12-30T10:56:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "published": "2026-12-30T10:47:35Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "Five moments that defined the U.S.-Cuba relationship",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-   "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-   "published": "2026-12-30T10:45:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
-   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
-   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
-   "published": "2026-12-30T10:19:31Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
-   "url": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
-   "summary": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
-   "published": "2026-12-30T10:18:27Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "How the social safety net has shrunk under Trump",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-   "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-   "published": "2026-12-30T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
-   "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
-   "published": "2026-12-30T10:00:00Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
-   "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
-   "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
-   "published": "2026-12-30T10:00:00Z",
-   "source": "NPR"
-  },
-  {
    "title": "Kim Rebukes U.S. for Strike on Cuba but Praises Trump",
    "url": "https://www.wsj.com/world/asia/kim-rebukes-u-s-for-strike-on-cuba-but-praises-trump-d30442ef?mod=rss_worldnews",
    "summary": "The North Korean leader left the door open to a meeting with President Trump but set the bar high.",
@@ -411,53 +467,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
-   "published": "2026-12-30T08:25:19Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-   "published": "2026-12-30T06:44:35Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
-   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-   "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
-   "published": "2026-12-30T05:43:07Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "WATCH: Video shows terrifying close call between train and car in Rochester, New York",
-   "url": "https://abcnews.com/video/139246684/",
-   "summary": "A driver made a wrong turn and became stuck on the railroad, police say, just as a train was barreling down the tracks. The driver and two passengers were able to escape seconds before the collision.",
-   "published": "2026-12-30T05:08:51Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "The Military Empire Behind Cuba’s Economy Is Unraveling Under U.S. Pressure",
-   "url": "https://www.wsj.com/world/americas/the-military-empire-behind-cubas-economy-is-unraveling-under-u-s-pressure-94d953fb?mod=rss_worldnews",
-   "summary": "The secretive conglomerate that bankrolls Cuba’s armed forces is facing a cash squeeze.",
-   "published": "2026-12-30T03:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "How Elon Musk Became a One-Man Superpower in the Ukraine War",
-   "url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?mod=rss_worldnews",
-   "summary": "The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor.",
-   "published": "2026-12-30T02:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Trump’s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
-   "url": "https://www.wsj.com/world/trumps-strike-on-cuba-has-made-it-harder-to-negotiate-the-deal-he-wants-95f5d015?mod=rss_worldnews",
-   "summary": "The U.S. attack is the latest and most significant challenge to unlocking a deal with the island’s communist leadership.",
-   "published": "2026-12-30T02:00:00Z",
-   "source": "Wall Street Journal"
+   "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+   "url": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+   "summary": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
+   "published": "2026-12-29T22:04:05Z",
+   "source": "New York Times"
   },
   {
    "title": "Energy & Utilities Roundup: Market Talk",
@@ -467,13 +481,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-   "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-   "published": "2026-12-29T21:34:32Z",
-   "source": "BBC World"
-  },
-  {
    "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
    "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=rss_worldnews",
    "summary": "Oil futures fell as continued oil flows out of the Persian Gulf tempered concerns about Iran’s stepped up attacks on shipping and rejection of direct talks with the U.S. to end the Middle East conflict.",
@@ -481,17 +488,10 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "WATCH: Which stars will dominate the Grammys in 2027?",
-   "url": "https://abcnews.com/video/139230731/",
-   "summary": "The countdown to music’s biggest night has officially begun, and Chris Connelly has everything you need to know ahead of the 2027 Grammy Awards.",
-   "published": "2026-12-29T15:59:00Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-   "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
-   "summary": "BEIJING — China’s top diplomat on Tuesday hailed a “historic and landmark year” in U.S.-China relations, as President Donald Trump’s comments on Taiwan signal a possible shift in longtime U.S. policy on the Beijing-claimed island.",
-   "published": "2026-12-29T12:43:36Z",
+   "title": "Chowlelujah! Pope Leo welcomes a Chow Chow puppy, Max, to the Vatican",
+   "url": "https://www.nbcnews.com/world/pope-leo-xiv/chowlelujah-pope-leo-welcomes-chow-chow-puppy-max-vatican-household-rcna616879",
+   "summary": "The Vatican confirmed that Pope Leo XIV has welcomed a puppy to the household after Italian media created a stir by posting photos of a cream-colored chow chow.",
+   "published": "2026-12-29T18:29:08Z",
    "source": "NBC News"
   },
   {
@@ -516,5 +516,5 @@
    "source": "NBC News"
   }
  ],
- "updated": "2026-12-30T17:08:50Z"
+ "updated": "2026-12-30T23:46:38Z"
 }
