@@ -5,7 +5,6 @@
   "ABC News",
   "CNBC",
   "Fox News",
-  "ESPN",
   "BBC World",
   "NPR",
   "New York Times",
@@ -13,151 +12,305 @@
  ],
  "headlines": [
   {
-   "title": "JetBlue flight lands in Florida with nose gear up",
-   "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-   "summary": "",
-   "published": "2027-01-01T23:50:34Z",
-   "source": "CNBC"
+   "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+   "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
+   "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
+   "published": "2027-01-02T17:01:14Z",
+   "source": "Fox News"
   },
   {
-   "title": "Iran live updates: US hits Iran with missile, aerial and drone strikes, Trump says",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "summary": "\"Iran is misbehaving,\" Trump said on New Year's Eve.",
-   "published": "2027-01-01T23:49:13Z",
-   "source": "ABC News"
-  },
-  {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "summary": "",
-   "published": "2027-01-01T23:48:43Z",
-   "source": "CNBC"
-  },
-  {
-   "title": "U.S. launches renewed airstrikes on Iran, President Trump confirms",
+   "title": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
-   "published": "2027-01-01T23:44:59Z",
+   "published": "2027-01-02T06:23:13Z",
    "source": "CBS News"
   },
   {
-   "title": "Dunleavy: Porzingis' no-show was 'lowbrow move,' put Warriors in tough spot",
-   "url": "https://www.espn.com/nba/story/_/id/50940501/warriors-gm-says-kristaps-porzingis-no-show-was-low-brow",
-   "summary": "Warriors GM Mike Dunleavy said center Kristaps Porzingis' preseason disappearance was a \"lowbrow move\" that put the Warriors in a difficult spot.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Giants claim QB Wentz off waivers; McCarthy out at least 4 games after IR move",
-   "url": "https://www.espn.com/nfl/story/_/id/50940355/sourcesgiants-claim-carson-wentz-waivers-vikings",
-   "summary": "The Giants claimed quarterback Carson Wentz off waivers Friday and sent J.J. McCarthy to IR, meaning he must miss at least four games.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Rose Bowl forced to move to Saturday due to persistent storms",
-   "url": "https://www.espn.com/college-football/story/_/id/50939406/persistent-storm-forces-rose-bowl-move-saturday",
-   "summary": "Heavy rains, flooding and a tornado warning plaguing the Los Angeles area, including Pasadena, have forced the Rose Bowl to be postponed to Saturday.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Lions' Campbell: 'Full movement' in extremities, responding in 'incredible ways'",
-   "url": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
-   "summary": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Baylor's Gifford apologizes: 'Fell short' with apparent kick of Missouri WR",
-   "url": "https://www.espn.com/college-football/story/_/id/50939551/baylor-micah-gifford-apologizes-role-brawl",
-   "summary": "Baylor's Micah Gifford posted an apology after he was seen appearing to kick Missouri wide receiver Shaun Terry II in the head during a bowl brawl, as sources say the safety is entering the transfer portal.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Wizards coach hasn't spoken with Draymond Green since trade",
-   "url": "https://www.espn.com/nba/story/_/id/50940715/wizards-coach-spoken-draymond-green-trade",
-   "summary": "Wizards interim coach Adam Caporn said he has not spoken with Draymond Green, whose status remains unclear after he was traded to Washington in",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Iowa's Ferentz: Pivotal fake gone bad was 'mishap' due to miscommunication",
-   "url": "https://www.espn.com/college-football/story/_/id/50941179/kirk-ferentz-failed-fake-iowa-cfp-loss-was-mishap",
-   "summary": "Iowa coach Kirk Ferentz said the second fake attempt vs. Notre Dame on Friday was a \"mishap\" and was never supposed to happen.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "New Warrior Davis hoping to pull off \"something special' with Golden State",
-   "url": "https://www.espn.com/nba/story/_/id/50940995/anthony-davis-aiming-do-special-warriors",
-   "summary": "Anthony Davis says he \"can't wait\" for Saturday's debut with the Warriors and is excited to do \"something special\" with Golden State.",
-   "published": "2027-01-01T23:43:41Z",
-   "source": "ESPN"
-  },
-  {
-   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-   "published": "2027-01-01T23:42:46Z",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "published": "2027-01-02T06:21:36Z",
    "source": "BBC World"
   },
   {
-   "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
-   "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
-   "summary": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
-   "published": "2027-01-01T23:42:11Z",
-   "source": "New York Times"
+   "title": "U.S. releases report on Iran's \"efforts to target US officials\"",
+   "url": "https://www.cbsnews.com/news/trump-new-iran-strikes-white-house-declassifies-report/",
+   "summary": "The Trump administration released an intelligence analysis that alleged Iran is \"expanding its efforts to target US officials, military sites, and US and allied interests globally.\" It doesn't allege any specific future plot against the U.S.",
+   "published": "2027-01-02T05:52:24Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "summary": "In part, Trump cited \"rapid development of chemical weapons\" by Iran.",
+   "published": "2027-01-02T05:35:20Z",
+   "source": "ABC News"
   },
   {
    "title": "JetBlue plane makes emergency landing at FLL after hydraulic issue",
    "url": "https://www.cbsnews.com/news/fort-lauderdale-airport-jetblue-flight-emergency-landing-jan-1-2027/",
    "summary": "Fort Lauderdale-Hollywood International Airport is closed until further notice, officials say.",
-   "published": "2027-01-01T23:41:28Z",
+   "published": "2027-01-02T05:03:39Z",
    "source": "CBS News"
   },
   {
-   "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
-   "url": "https://www.foxnews.com/outkick-sports/kristaps-porzingis-fires-back-mike-dunleavy-jr-criticizes-absence-warriors-season",
-   "summary": "Warriors GM Mike Dunleavy Jr. ripped Kristaps Porzingis for never playing, calling it a low-brow move as Porzingis cites health and retirement.",
-   "published": "2027-01-01T23:29:24Z",
+   "title": "Massive Strikes in Iran and Trump’s Unclear End Game",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
+   "summary": "President Trump took the nation back to war against Iran without explaining how this round will achieve what previous bombing did not.",
+   "published": "2027-01-02T05:03:33Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+   "url": "https://www.foxnews.com/world/key-khamenei-adviser-saeed-jalili-killed-surgical-targeting-amid-us-israeli-strikes",
+   "summary": "Saeed Jalili, Iran's former chief nuclear negotiator, died alongside his wife and son in a U.S.-Israeli strike on Tehran, state media confirmed Saturday.",
+   "published": "2027-01-02T04:16:13Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Massive storm ramps up in Southern California",
+   "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+   "published": "2027-01-02T04:01:35Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Rep. Ro Khanna says Trump articles of impeachment will be filed on Jan. 3",
+   "url": "https://www.nbcnews.com/politics/congress/ro-khanna-trump-articles-impeachment-iran-cuba-rcna617428",
+   "summary": "Democratic lawmakers plan to file articles of impeachment against President Donald Trump on Sunday, the first day of the new Congress.",
+   "published": "2027-01-02T04:00:43Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "The Los Angeles Flood Control System Confronts a Deluge",
+   "url": "https://www.nytimes.com/2027/01/01/weather/los-angeles-flood-control-dams.html",
+   "summary": "The system can hold vast amounts, and what it cannot is channeled to the aquifer.",
+   "published": "2027-01-02T03:45:05Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+   "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+   "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+   "published": "2027-01-02T03:38:24Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Congressional Democrats Vow to Curb Trump’s Use of Military Force",
+   "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html",
+   "summary": "“The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in,” Senator Chuck Schumer said in a statement.",
+   "published": "2027-01-02T03:37:19Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+   "url": "https://www.foxnews.com/politics/mother-all-bombs-unleashed-iran-trump-warns-conflict-far-over",
+   "summary": "Donald Trump says the Iran campaign is \"not finished by a long shot\" as the U.S. drops the MOAB, the \"mother of all bombs,\" in a dramatic escalation.",
+   "published": "2027-01-02T03:29:27Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+   "published": "2027-01-02T03:28:53Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+   "summary": "Five passengers were taken to a hospital after the pilots declared an emergency and the plane landed with its nose gear up at the Fort Lauderdale-Hollywood International Airport on Friday evening.",
+   "published": "2027-01-02T03:13:26Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+   "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+   "summary": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+   "published": "2027-01-02T03:00:56Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "The Game of Chicken at the Center of France’s Election",
+   "url": "https://www.wsj.com/world/europe/the-game-of-chicken-at-the-center-of-frances-election-d28981ef?mod=rss_worldnews",
+   "summary": "Candidates from the political establishment have a shot at winning the presidency—if enough of them agree to drop out.",
+   "published": "2027-01-02T03:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Russia Wants to Crush Ukraine’s Economy. Businesses Are Putting Up a Fight.",
+   "url": "https://www.wsj.com/world/russia-wants-to-crush-ukraines-economy-businesses-are-putting-up-a-fight-ec5de204?mod=rss_worldnews",
+   "summary": "Supermarkets and shopping centers represent a new first line of defense against the Kremlin’s efforts to break Ukrainian morale.",
+   "published": "2027-01-02T03:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Storm Brings Fresh Devastation to Altadena, Hit Hard by Wildfires",
+   "url": "https://www.nytimes.com/2027/01/01/weather/california-floods-fire-altadena.html",
+   "summary": "After half of the area’s homes were razed by fire, torrential rains and a tornado tore through the area and turned construction sites into mud.",
+   "published": "2027-01-02T02:56:43Z",
+   "source": "New York Times"
+  },
+  {
+   "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+   "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+   "summary": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+   "published": "2027-01-02T02:54:48Z",
    "source": "Fox News"
   },
   {
    "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
    "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
    "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
-   "published": "2027-01-01T23:29:00Z",
+   "published": "2027-01-02T02:51:43Z",
    "source": "CBS News"
   },
   {
-   "title": "Fort Lauderdale airport closes after JetBlue flight lands with collapsed nose gear",
-   "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
-   "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport.",
-   "published": "2027-01-01T23:25:32Z",
-   "source": "ABC News"
+   "title": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+   "url": "https://www.cbsnews.com/video/lawmakers-react-to-us-and-israels-new-strikes-on-iran/",
+   "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year. Retired Navy Vice Admiral Robert Murrett joins CBS News to discuss and Dov Lieber reports.",
+   "published": "2027-01-02T02:48:32Z",
+   "source": "CBS News"
   },
   {
-   "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
-   "url": "https://www.foxnews.com/travel/decayed-relic-washes-up-beach-sparking-bomb-squad-rush-fresh-warnings",
-   "summary": "Prompting an HM Coastguard call to explosive ordnance disposal specialists, a suspected historic shell washed up on an unusual spot, Southend Beach in Essex.",
-   "published": "2027-01-01T23:20:28Z",
-   "source": "Fox News"
+   "title": "Facing a New Political Order, Trump Shows That He Can Still Set the Agenda",
+   "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-war-power.html",
+   "summary": "Missiles began falling on Iran roughly 36 hours before a new Democratic Congress takes over on Capitol Hill, setting the stage for a clash over who is really in charge in Washington for the next two years.",
+   "published": "2027-01-02T02:39:09Z",
+   "source": "New York Times"
   },
   {
-   "title": "Ground stop ordered after JetBlue flight crash lands at Florida airport",
-   "url": "https://www.nbcnews.com/news/us-news/ground-stop-ordered-jetblue-flight-crash-lands-florida-airport-rcna617413",
-   "summary": "A Florida airport was closed Friday after a JetBlue plane landed with its nose gear up, officials said.",
-   "published": "2027-01-01T23:19:04Z",
+   "title": "Eisenkot says strikes alongside U.S. are focused on Iran's nuclear and military capabilities",
+   "url": "https://www.nbcnews.com/now/video/eisenkot-says-strikes-alongside-u-s-are-focused-on-iran-s-nuclear-and-military-capabilities-276186693776",
+   "summary": "Israeli Prime Minister Gadi Eisenkot said in a statement that the strikes on Iran alongside the U.S. were \"aimed at inflicting significant, long-term damage on the Iranian regime’s nuclear and military capabilities.\" NBC News' Matt Bradley reports.",
+   "published": "2027-01-02T02:34:13Z",
    "source": "NBC News"
   },
   {
-   "title": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
-   "url": "https://www.foxnews.com/entertainment/frankie-vallis-brother-says-he-knew-legend-failing-one-final-conversations-together",
-   "summary": "Bobby Valli reveals his heartbreaking final conversation with brother Frankie Valli, telling the Four Seasons legend he loved him before his death at 92.",
-   "published": "2027-01-01T23:17:51Z",
+   "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+   "published": "2027-01-02T02:33:52Z",
+   "source": "BBC World"
+  },
+  {
+   "title": "Trump alleges that Iran was trying to develop chemical weapons",
+   "url": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
+   "summary": "President Trump alleges that that Iran was trying to rapidly develop chemical weapons and planning terrorist attacks. NBC News' Gabe Gutierrez discusses the questions that Democrats in Congress will bring in response to the president's justifications to the attacks.",
+   "published": "2027-01-02T02:01:03Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "Why Trump’s Show of Force Won’t Rebuild America’s Global Dominance",
+   "url": "https://www.wsj.com/world/trump-cuba-iran-83d862f6?mod=rss_worldnews",
+   "summary": "The attack on Cuba hasn’t changed the quagmire in Iran or replenished U.S. stockpiles, as an emboldened Beijing and Moscow prepare to test American resolve.",
+   "published": "2027-01-02T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+   "url": "https://www.wsj.com/world/americas/cubas-drone-program-reflects-its-rulers-evolving-guerrilla-mindset-ce17f209?mod=rss_worldnews",
+   "summary": "Cuban officials and military experts say unmanned weapons are part of a doctrine of asymmetric warfare against an invasion.",
+   "published": "2027-01-02T02:00:00Z",
+   "source": "Wall Street Journal"
+  },
+  {
+   "title": "Man charged in NYC truck explosion that injured 8, sources say",
+   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+   "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+   "published": "2027-01-02T01:57:33Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Checking in on the doctor who adopted a little heart patient, then found homes for his siblings",
+   "url": "https://www.cbsnews.com/video/checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings/",
+   "summary": "Anesthesiologist Amy Beethe and her husband adopted a little boy who showed up alone for a major heart procedure. Nine months later, the boy and his five siblings are all in loving homes. Steve Hartman has an update on this heartwarming story.",
+   "published": "2027-01-02T01:55:37Z",
+   "source": "CBS News"
+  },
+  {
+   "title": "Trump says the U.S. has launched airstrikes against Iran",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "published": "2027-01-02T01:47:44Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "JetBlue flight lands with collapsed nose gear, temporarily closing airport",
+   "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+   "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport on Friday.",
+   "published": "2027-01-02T01:31:07Z",
+   "source": "ABC News"
+  },
+  {
+   "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
+   "url": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
+   "summary": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
+   "published": "2027-01-02T01:26:32Z",
    "source": "Fox News"
+  },
+  {
+   "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
+   "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
+   "published": "2027-01-02T01:13:46Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+   "url": "https://www.foxnews.com/world/israeli-warplanes-target-irans-supreme-leader-mojtaba-khameneis-mashhad-bunker-other-top-regime-officials",
+   "summary": "Operation True Alliance opened with a reported strike targeting Mojtaba Khamenei in Mashhad as explosions rang out and his fate stayed unknown.",
+   "published": "2027-01-02T01:11:40Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "Georgia didn’t even need to be perfect to crush BYU’s playoff dreams, and that should terrify everyone left",
+   "url": "https://www.foxnews.com/outkick-sports/georgia-didnt-even-need-perfect-crush-byus-playoff-dreams-should-terrify-everyone-left",
+   "summary": "The Georgia Bulldogs overcame turnovers and a Gunner Stockton interception to smother BYU in Atlanta, with Kirby Smart's team now eyeing a Miami semifinal.",
+   "published": "2027-01-02T00:38:43Z",
+   "source": "Fox News"
+  },
+  {
+   "title": "NBC News correspondent reports from air raid bunker in Tel Aviv amid Iran retaliatory strikes",
+   "url": "https://www.nbcnews.com/video/nbc-news-correspondent-reports-from-air-raid-bunker-in-tel-aviv-amid-iran-retaliatory-strikes-276183109846",
+   "summary": "NBC News correspondent Matt Bradley reports from an air raid bunker in Tel Aviv after Iran launched retaliatory strikes and discusses the renewed wartime alliance between the U.S. and Israel under new Prime Minister Gadi Eisenkot.",
+   "published": "2027-01-02T00:36:35Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "U.S. and Israel launch major new attacks on Iran",
+   "url": "https://www.nbcnews.com/nightly-news/video/u-s-and-israel-launch-major-new-attacks-on-iran-276183621503",
+   "summary": "President Trump says the United States launched a major new attack on Iran. Israel’s military says it joined the U.S. in conducting the strikes, as sirens were heard throughout that country. NBC News’ Gabe Gutierrez & Matt Bradley report.",
+   "published": "2027-01-02T00:14:51Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "JetBlue flight lands in Florida with nose gear up",
+   "url": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
+   "summary": "",
+   "published": "2027-01-02T00:01:54Z",
+   "source": "CNBC"
+  },
+  {
+   "title": "Israel anticipating a retaliatory attack from Iran after new U.S. strikes",
+   "url": "https://www.nbcnews.com/video/israel-anticipating-a-retaliatory-attack-from-iran-after-new-u-s-strikes-276183109563",
+   "summary": "Israel is anticipating a retaliatory attack from Iran after the U.S. launched strikes alongside the IDF, though there is currently no indication of an attack. NBC News' Matt Bradley has more on what the scene is like after the strikes on Iran.",
+   "published": "2027-01-01T23:49:16Z",
+   "source": "NBC News"
+  },
+  {
+   "title": "The U.S. and Israel have launched new strikes against Iran",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+   "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+   "published": "2027-01-01T23:48:46Z",
+   "source": "NPR"
+  },
+  {
+   "title": "Special Report: U.S. and Israel launched multiple strikes against Iran per a U.S. official",
+   "url": "https://www.nbcnews.com/video/u-s-and-israel-launched-multiple-strikes-against-iran-per-a-u-s-official-276182085520",
+   "summary": "The United States and Israel launched multiple strikes against Iran, a U.S. official confirmed to NBC News. It comes after explosions were reported across the Islamic Republic. NBC News' Yamiche Alcindor, Matt Bradley and Gordon Lubold discuss President Trump's statement alongside the political and…",
+   "published": "2027-01-01T23:35:16Z",
+   "source": "NBC News"
   },
   {
    "title": "U.S. and Israel Launch Airstrikes Against Iran",
@@ -167,67 +320,11 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
-   "url": "https://www.foxnews.com/outkick-sports/lions-linebacker-jack-campbell-delivers-positive-update-neck-injury-left-teammates-tears",
-   "summary": "Detroit Lions linebacker Jack Campbell says he has full movement and mobility in all extremities two months after a neck injury left him on a stretcher.",
-   "published": "2027-01-01T23:16:00Z",
-   "source": "Fox News"
-  },
-  {
    "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
    "url": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
    "summary": "Iranian state media reported explosions across the nation early Saturday, as tensions between the U.S. and Iran have ratcheted up.",
    "published": "2027-01-01T23:13:07Z",
    "source": "CNBC"
-  },
-  {
-   "title": "From Fiona the hippo to Punch the monkey: Remembering the animals of 2026",
-   "url": "https://www.cbsnews.com/video/from-fiona-the-hippo-to-punch-the-monkey-remembering-the-animals-of-2026/",
-   "summary": "From Fiona, the hippo known for surviving her premature birth, to the viral Japanese macaque Punch, we lost some beloved animals in 2026. CBS News' Juliette Goodrich remembers them and others who are still with us.",
-   "published": "2027-01-01T23:11:52Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
-   "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
-   "summary": "Michelle Randolph rang in the New Year with an Instagram bikini photo, showing toned abs ahead of \"Landman\" season three premiere on Paramount +.",
-   "published": "2027-01-01T23:03:00Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
-   "url": "https://www.foxnews.com/outkick-sports/giants-claim-carson-wentz-waivers-adding-another-ex-vikings-qb-jj-mccarthy-thumb-injury",
-   "summary": "Carson Wentz joined the New York Giants off waivers after J.J. McCarthy's fractured thumb, as Jameis Winston gets another shot to chase the NFC East title.",
-   "published": "2027-01-01T23:02:28Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
-   "url": "https://www.foxnews.com/outkick-sports/tom-brady-pledges-make-ultra-rare-fernando-mendoza-card-most-valuable-all-time",
-   "summary": "GOAT Tom Brady shared a rare 1/1 Topps NOW autographed Fernando Mendoza card, the first the rookie signed after going first overall in the 2026 Draft.",
-   "published": "2027-01-01T23:00:04Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
-   "url": "https://www.foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran",
-   "summary": "Donald Trump ordered new strikes on Iran days after hosting Israeli Prime Minister Gadi Eisenkot, who warned chemical weapons use would exact a price.",
-   "published": "2027-01-01T22:59:50Z",
-   "source": "Fox News"
-  },
-  {
-   "title": "These new laws took effect on January 1. Here's what they do.",
-   "url": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/",
-   "summary": "CBS News' Errol Barnett breaks down some of the more than 1,400 new laws that took effect on Friday, Jan. 1, 2027.",
-   "published": "2027-01-01T22:42:14Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Watch: Extreme weather events of 2026",
-   "url": "https://www.cbsnews.com/video/extreme-weather-events-of-2026/",
-   "summary": "CBS meteorologist Jessica Burch recaps the more than $20 billion weather disasters the U.S. faced in 2026 and previews what is in the forecast for 2027.",
-   "published": "2027-01-01T22:30:11Z",
-   "source": "CBS News"
   },
   {
    "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -237,74 +334,18 @@
    "source": "BBC World"
   },
   {
-   "title": "Relive the most intense crime stories of 2026 from Lindsay Clancy to Nancy Guthrie",
-   "url": "https://www.cbsnews.com/video/relive-the-most-intense-crime-stories-of-2026-from-lindsay-clancy-to-nancy-guthrie/",
-   "summary": "There were many high-profile crime investigations in 2026, from Lindsay Clancy's triple murder trial for the killings of her children to the disappearance of Nancy Guthrie. CBS News' Reed Cowan looks back at some of them.",
-   "published": "2027-01-01T22:15:22Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "A look back at how AI shaped 2026",
-   "url": "https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/",
-   "summary": "Artificial intelligence was everywhere in 2026. CBS News' Mugo Odigwe looks back at some of the biggest AI stories of the past year, from Anthropic's IPO to Jensen Huang's Senate testimony.",
-   "published": "2027-01-01T22:08:13Z",
-   "source": "CBS News"
-  },
-  {
-   "title": "Tornadoes Are Unusual in Southern California. It’s Had Two This Week.",
-   "url": "https://www.nytimes.com/2027/01/01/weather/tornadoes-southern-california-rare.html",
-   "summary": "“This isn’t Tornado Alley, you know,” said one meteorologist in Los Angeles.",
-   "published": "2027-01-01T22:04:40Z",
-   "source": "New York Times"
-  },
-  {
-   "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
-   "url": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
-   "summary": "People up and down the state are facing days of heavy rain and snow.",
-   "published": "2027-01-01T21:50:26Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
    "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
    "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
-   "published": "2027-01-01T21:28:26Z",
+   "published": "2027-01-01T21:28:27Z",
    "source": "New York Times"
   },
   {
-   "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
-   "url": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-new-year-ceasefire-ends-rcna617335",
-   "summary": "Minutes after the end of a U.S.-brokered New Year ceasefire, which both sides accused the other of violating, missile alerts were reported across Ukraine.",
-   "published": "2027-01-01T21:27:18Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Rose Bowl game, parade postponed due to severe weather in Southern California",
-   "url": "https://www.nbcnews.com/now/video/rose-bowl-game-parade-postponed-due-to-severe-weather-in-southern-california-276177989542",
-   "summary": "The Rose Bowl Game was postponed until Saturday after a dangerous winter storm pummeled parts of California, flooding streets and causing tornadoes. NBC News' Andres Gutierrez has the latest details.",
-   "published": "2027-01-01T21:22:49Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Truck explosion in New York City injures eight people",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-   "published": "2027-01-01T20:38:39Z",
-   "source": "BBC World"
-  },
-  {
-   "title": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
-   "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
-   "summary": "Top US intel officials told lawmakers Cuba's ability to threaten US interests remains, cited concern over it \"moving forward rapidly\" with developing drone capabilities.",
-   "published": "2027-01-01T20:21:27Z",
+   "title": "'Making a Murderer' subject gets life prison sentence commuted",
+   "url": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507",
+   "summary": "He was convicted of rape and murder as a teenager.",
+   "published": "2027-01-01T20:50:30Z",
    "source": "ABC News"
-  },
-  {
-   "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
-   "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-   "summary": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-   "published": "2027-01-01T18:46:27Z",
-   "source": "New York Times"
   },
   {
    "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
@@ -321,25 +362,11 @@
    "source": "BBC World"
   },
   {
-   "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
-   "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
-   "summary": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
-   "published": "2027-01-01T18:15:09Z",
-   "source": "New York Times"
-  },
-  {
    "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
    "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
    "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
    "published": "2027-01-01T17:37:50Z",
    "source": "BBC World"
-  },
-  {
-   "title": "Eight injured after truck explodes in New York City, fire official says",
-   "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
-   "summary": "Eight people were injured after a box truck exploded in downtown Manhattan around 11:30 a.m. on Friday, officials said, shattering the windows of nearby apartment buildings and scattering debris.",
-   "published": "2027-01-01T17:32:57Z",
-   "source": "NBC News"
   },
   {
    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
@@ -377,13 +404,6 @@
    "source": "BBC World"
   },
   {
-   "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
-   "url": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
-   "summary": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
-   "published": "2027-01-01T16:54:45Z",
-   "source": "New York Times"
-  },
-  {
    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
    "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
@@ -405,13 +425,6 @@
    "source": "CNBC"
   },
   {
-   "title": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
-   "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
-   "summary": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
-   "published": "2027-01-01T12:52:29Z",
-   "source": "NBC News"
-  },
-  {
    "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
    "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
    "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
@@ -426,13 +439,6 @@
    "source": "NPR"
   },
   {
-   "title": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-   "published": "2027-01-01T11:47:07Z",
-   "source": "BBC World"
-  },
-  {
    "title": "WATCH: New York rings in the New Year with ball drop and fireworks",
    "url": "https://abcnews.com/video/139295728/",
    "summary": "Crowds gathered in New York City's Times Square to celebrate the New Year with a ball drop and fireworks.",
@@ -444,27 +450,6 @@
    "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
    "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
    "published": "2027-01-01T09:17:40Z",
-   "source": "NPR"
-  },
-  {
-   "title": "New year, new chapter",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
-   "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-   "published": "2027-01-01T09:17:05Z",
-   "source": "NPR"
-  },
-  {
-   "title": "Morning news brief",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
-   "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
-   "published": "2027-01-01T09:03:42Z",
-   "source": "NPR"
-  },
-  {
-   "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-   "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
-   "published": "2027-01-01T05:22:10Z",
    "source": "NPR"
   },
   {
@@ -482,20 +467,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "In Ukraine’s Kill Zone, a Soldier’s Medic Is Whoever Happens to Be Next to Him",
-   "url": "https://www.wsj.com/world/europe/in-ukraines-kill-zone-a-soldiers-medic-is-whoever-happens-to-be-next-to-him-5b36f6f8?mod=rss_worldnews",
-   "summary": "The war’s sprawling no man’s land has transformed battlefield medicine, with medics using drones and phones to carry out procedures remotely.",
-   "published": "2027-01-01T01:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
-   "title": "Before the U.S. Strike, Cuba’s Tourism Industry Was Already in Free Fall",
-   "url": "https://www.wsj.com/world/americas/before-the-u-s-strike-cubas-tourism-industry-was-already-in-free-fall-48d1ce60?mod=rss_worldnews",
-   "summary": "A lifeline for Cubans and a key source of cash for the regime, tourism had fallen nearly 90% from its 2018 peak.",
-   "published": "2027-01-01T00:00:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "Trump hikes Canada auto tariffs to 35%",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
@@ -503,25 +474,11 @@
    "source": "CNBC"
   },
   {
-   "title": "This Year’s Biggest News Stories, From Artificial Intelligence to the Iran War to America’s 250th, as Told by WSJ",
-   "url": "https://www.wsj.com/business/biggest-news-stories-2026-artificial-intelligence-iran-war-ee625352?mod=rss_worldnews",
-   "summary": "The world outdid itself, again, with triumph and tragedy. Here’s a timeline of some of the most important news stories, including some of the year’s best photos.",
-   "published": "2026-12-31T22:28:00Z",
-   "source": "Wall Street Journal"
-  },
-  {
    "title": "WATCH: A look at the New Year's traditions Americans enjoy year after year",
    "url": "https://abcnews.com/video/139284554/",
    "summary": "As we head into a New Year, Americans gather with loved ones to ring in 2027 with customs old and new.",
    "published": "2026-12-31T21:36:28Z",
    "source": "ABC News"
-  },
-  {
-   "title": "When It Comes to the Economy, 2026 Wasn’t as Bad as You Think",
-   "url": "https://www.wsj.com/world/asia/when-it-comes-to-the-economy-2026-wasnt-as-bad-as-you-think-67158dd4?mod=rss_worldnews",
-   "summary": "Plus, Trump considers new Iran strikes, and an alleged North Korean scammer is arrested.",
-   "published": "2026-12-31T20:55:00Z",
-   "source": "Wall Street Journal"
   },
   {
    "title": "WATCH: 'The Year': Celebrating the champions of 2026",
@@ -552,20 +509,6 @@
    "source": "Wall Street Journal"
   },
   {
-   "title": "Your ‘mystery virus’ probably isn’t a mystery after all",
-   "url": "https://www.nbcnews.com/health/cold-and-flu/adenovirus-mystery-virus-cold-flu-season-rcna616971",
-   "summary": "Adenoviruses can cause a wide range of symptoms, from colds and gastrointestinal problems to pink eye. Nearly 50 different types infect humans.",
-   "published": "2026-12-30T16:03:55Z",
-   "source": "NBC News"
-  },
-  {
-   "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
-   "url": "https://www.nbcnews.com/select/shopping/nordstrom-half-yearly-sale-sale-of-the-week-2026-rcna616801",
-   "summary": "Save on luggage, cookware, skin care and more from brands like Samsonite, Le Creuset and Kiehl’s during Nordstrom’s major end-of-year sale.",
-   "published": "2026-12-29T12:00:42Z",
-   "source": "NBC News"
-  },
-  {
    "title": "LIVE: ABC News Live",
    "url": "https://abcnews.com/video/41463246/",
    "summary": "24/7 coverage of breaking news and live events",
@@ -573,5 +516,5 @@
    "source": "ABC News"
   }
  ],
- "updated": "2027-01-01T23:52:17Z"
+ "updated": "2027-01-02T06:46:03Z"
 }
